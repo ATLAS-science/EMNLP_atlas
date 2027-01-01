@@ -1,0 +1,96 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Video Highlights Detection and Summarization with Lag-Calibration based on Concept-Emotion Mapping of Crowdsourced Time-Sync Comments,Qing Ping; Chaomei Chen,,,newsum2017.txt
+1,2017,paper,Multimedia Summary Generation from Online Conversations: Current Approaches and Future Directions,Enamul Hoque; Giuseppe Carenini,,,newsum2017.txt
+1,2017,paper,Low-Resource Neural Headline Generation,Ottokar Tilk; Tanel Alumäe,,,newsum2017.txt
+1,2017,paper,Towards Improving Abstractive Summarization via Entailment Generation,Ramakanth Pasunuru; Han Guo; Mohit Bansal,,,newsum2017.txt
+1,2017,paper,Coarse-to-Fine Attention Models for Document Summarization,Jeffrey Ling; Alexander Rush,,,newsum2017.txt
+1,2017,paper,Automatic Community Creation for Abstractive Spoken Conversations Summarization,Karan Singla; Evgeny Stepanov; Ali Orkan Bayer; Giuseppe Carenini; Giuseppe Riccardi,,,newsum2017.txt
+1,2017,paper,Combining Graph Degeneracy and Submodularity for Unsupervised Extractive Summarization,Antoine Tixier; Polykarpos Meladianos; Michalis Vazirgiannis,,,newsum2017.txt
+1,2017,paper,TL;DR: Mining Reddit to Learn Automatic Summarization,Michael Völske; Martin Potthast; Shahbaz Syed; Benno Stein,,,newsum2017.txt
+1,2017,paper,Topic Model Stability for Hierarchical Summarization,John Miller; Kathleen McCoy,,,newsum2017.txt
+1,2017,paper,Learning to Score System Summaries for Better Content Selection Evaluation,Maxime Peyrard; Teresa Botschen; Iryna Gurevych,,,newsum2017.txt
+1,2017,paper,Revisiting the Centroid-based Method: A Strong Baseline for Multi-Document Summarization,Demian Gholipour Ghalandari,,,newsum2017.txt
+1,2017,paper,Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset,Piji Li; Lidong Bing; Wai Lam,,,newsum2017.txt
+1,2017,paper,A Pilot Study of Domain Adaptation Effect for Neural Abstractive Summarization,Xinyu Hua; Lu Wang,,,newsum2017.txt
+1,2017,session,Organizers,,,,newsum2017.txt
+1,2017,talk,Organizing committee,Lu Wang (organizer); Jackie Chi Kit Cheung (organizer); Giuseppe Carenini (organizer); Fei Liu (organizer),Organizers,,newsum2017.txt
+2,2019,paper,Answering Naturally: Factoid to Full length Answer Generation,Vaishali Pal; Manish Shrivastava; Irshad Bhat,,,newsum2019.txt
+2,2019,paper,Summary Level Training of Sentence Rewriting for Abstractive Summarization,Sanghwan Bae; Taeuk Kim; Jihoon Kim; Sang-goo Lee,,,newsum2019.txt
+2,2019,paper,Abstractive Timeline Summarization,Julius Steen; Katja Markert,,,newsum2019.txt
+2,2019,paper,Learning to Create Sentence Semantic Relation Graphs for Multi-Document Summarization,Diego Antognini; Boi Faltings,,,newsum2019.txt
+2,2019,paper,Unsupervised Aspect-Based Multi-Document Abstractive Summarization,Maximin Coavoux; Hady Elsahar; Matthias Gallé,,,newsum2019.txt
+2,2019,paper,BillSum: A Corpus for Automatic Summarization of US Legislation,Anastassia Kornilova; Vladimir Eidelman,,,newsum2019.txt
+2,2019,paper,An Editorial Network for Enhanced Document Summarization,Edward Moroshko; Guy Feigenblat; Haggai Roitman; David Konopnicki,,,newsum2019.txt
+2,2019,paper,Towards Annotating and Creating Summary Highlights at Sub-sentence Level,Kristjan Arumae; Parminder Bhatia; Fei Liu,,,newsum2019.txt
+2,2019,paper,SAMSum Corpus: A Human-annotated Dialogue Dataset for Abstractive Summarization,Bogdan Gliwa; Iwona Mochol; Maciej Biesek; Aleksander Wawer,,,newsum2019.txt
+2,2019,paper,A Closer Look at Data Bias in Neural Extractive Summarization Models,Ming Zhong; Danqing Wang; Pengfei Liu; Xipeng Qiu; Xuanjing Huang,,,newsum2019.txt
+2,2019,paper,Global Voices: Crossing Borders in Automatic News Summarization,Khanh Nguyen; Hal Daumé III,,,newsum2019.txt
+2,2019,paper,Multi-Document Summarization with Determinantal Point Processes and Contextualized Representations,Sangwoo Cho; Chen Li; Dong Yu; Hassan Foroosh; Fei Liu,,,newsum2019.txt
+2,2019,paper,Analyzing Sentence Fusion in Abstractive Summarization,Logan Lebanoff; John Muchovej; Franck Dernoncourt; Doo Soon Kim; Seokhwan Kim; Walter Chang; Fei Liu,,,newsum2019.txt
+2,2019,paper,Summarizing Relationships for Interactive Concept Map Browsers,Abram Handler; Premkumar Ganeshkumar; Brendan O’Connor; Mohamed AlTantawy,,,newsum2019.txt
+2,2019,paper,Exploiting Discourse-Level Segmentation for Extractive Summarization,Zhengyuan Liu; Nancy Chen,,,newsum2019.txt
+2,2019,session,Talks and panels,,,,newsum2019.txt
+2,2019,invited,Invited talk,Nanyun Peng,Talks and panels,,newsum2019.txt
+2,2019,invited,Invited talk,Ido Dagan,Talks and panels,,newsum2019.txt
+2,2019,invited,Invited talk,Wenjie Li,Talks and panels,,newsum2019.txt
+2,2019,invited,Invited talk,Manabu Okumura,Talks and panels,,newsum2019.txt
+2,2019,session,Organizers,,,,newsum2019.txt
+2,2019,talk,Organizing committee,Lu Wang (organizer); Jackie Chi Kit Cheung (organizer); Giuseppe Carenini (organizer); Fei Liu (organizer),Organizers,,newsum2019.txt
+3,2021,paper,Sentence-level Planning for Especially Abstractive Summarization,Andreas Marfurt; James Henderson,,,newsum2021.txt
+3,2021,paper,Template-aware Attention Model for Earnings Call Report Generation,Yangchen Huang; Prashant K. Dhingra; Seyed Danial Mohseni Taheri,,,newsum2021.txt
+3,2021,paper,Knowledge and Keywords Augmented Abstractive Sentence Summarization,Shuo Guan,,,newsum2021.txt
+3,2021,paper,Rewards with Negative Examples for Reinforced Topic-Focused Abstractive Summarization,Khalil Mrini; Can Liu; Markus Dreyer,,,newsum2021.txt
+3,2021,paper,A Novel Wikipedia based Dataset for Monolingual and Cross-Lingual Summarization,Mehwish Fatima; Michael Strube,,,newsum2021.txt
+3,2021,paper,"Evaluation of Summarization Systems across Gender, Age, and Race",Anna Jørgensen; Anders Søgaard,,,newsum2021.txt
+3,2021,paper,Evaluation of Abstractive Summarisation Models with Machine Translation in Deliberative Processes,Miguel Arana-Catania; Rob Procter; Yulan He; Maria Liakata,,,newsum2021.txt
+3,2021,paper,Capturing Speaker Incorrectness: Speaker-Focused Post-Correction for Abstractive Dialogue Summarization,Dongyub Lee; Jungwoo Lim; Taesun Whang; Chanhee Lee; Seungwoo Cho; Mingun Park; Heuiseok Lim,,,newsum2021.txt
+3,2021,paper,Measuring Similarity of Opinion-bearing Sentences,Wenyi Tay; Xiuzhen Zhang; Stephen Wan; Sarvnaz Karimi,,,newsum2021.txt
+3,2021,paper,EASE: Extractive-Abstractive Summarization End-to-End using the Information Bottleneck Principle,Haoran Li; Arash Einolghozati; Srinivasan Iyer; Bhargavi Paranjape; Yashar Mehdad; Sonal Gupta; Marjan Ghazvininejad,,,newsum2021.txt
+3,2021,paper,Context or No Context? A preliminary exploration of human-in-the-loop approach for Incremental Temporal Summarization in meetings,Nicole Beckage; Shachi H Kumar; Saurav Sahay; Ramesh Manuvinakurike,,,newsum2021.txt
+3,2021,paper,Are We Summarizing the Right Way? A Survey of Dialogue Summarization Data Sets,Don Tuggener; Margot Mieskes; Jan Deriu; Mark Cieliebak,,,newsum2021.txt
+3,2021,paper,Modeling Endorsement for Multi-Document Abstractive Summarization,Logan Lebanoff; Bingqing Wang; Zhe Feng; Fei Liu,,,newsum2021.txt
+3,2021,paper,SUBSUME: A Dataset for Subjective Summary Extraction from Wikipedia Documents,Nishant Yadav; Matteo Brucato; Anna Fariha; Oscar Youngquist; Julian Killingback; Alexandra Meliou; Peter Haas,,,newsum2021.txt
+3,2021,paper,TLDR9+: A Large Scale Resource for Extreme Summarization of Social Media Posts,Sajad Sotudeh; Hanieh Deilamsalehy; Franck Dernoncourt; Nazli Goharian,,,newsum2021.txt
+3,2021,paper,A New Dataset and Efficient Baselines for Document-level Text Simplification in German,Annette Rios; Nicolas Spring; Tannon Kew; Marek Kostrzewa; Andreas Säuberli; Mathias Müller; Sarah Ebling,,,newsum2021.txt
+3,2021,session,Talks and panels,,,,newsum2021.txt
+3,2021,invited,Invited talk,Shashi Narayan,Talks and panels,,newsum2021.txt
+3,2021,invited,Invited talk,Asli Celikyilmaz,Talks and panels,,newsum2021.txt
+3,2021,invited,Invited talk,Sebastian Gehrmann,Talks and panels,,newsum2021.txt
+3,2021,session,Organizers,,,,newsum2021.txt
+3,2021,talk,Organizing committee,Giuseppe Carenini (organizer); Jackie Chi Kit Cheung (organizer); Yue Dong (organizer); Fei Liu (organizer); Lu Wang (organizer),Organizers,,newsum2021.txt
+4,2023,paper,Is ChatGPT a Good NLG Evaluator? A Preliminary Study,Jiaan Wang; Yunlong Liang; Fandong Meng; Zengkui Sun; Haoxiang Shi; Zhixu Li; Jinan Xu; Jianfeng Qu; Jie Zhou,,,newsum2023.txt
+4,2023,paper,Zero-Shot Cross-Lingual Summarization via Large Language Models,Jiaan Wang; Yunlong Liang; Fandong Meng; Beiqi Zou; Zhixu Li; Jianfeng Qu; Jie Zhou,,,newsum2023.txt
+4,2023,paper,SimCSum: Joint Learning of Simplification and Cross-lingual Summarization for Cross-lingual Science Journalism,Mehwish Fatima; Tim Kolber; Katja Markert; Michael Strube,,,newsum2023.txt
+4,2023,paper,"Extract, Select and Rewrite: A Modular Sentence Summarization Method",Shuo Guan; Vishakh Padmakumar,,,newsum2023.txt
+4,2023,paper,Summarization-based Data Augmentation for Document Classification,Yueguan Wang; Naoki Yoshinaga,,,newsum2023.txt
+4,2023,paper,In-context Learning of Large Language Models for Controlled Dialogue Summarization: A Holistic Benchmark and Empirical Analysis,Yuting Tang; Ratish Puduppully; Zhengyuan Liu; Nancy Chen,,,newsum2023.txt
+4,2023,paper,From Sparse to Dense: GPT-4 Summarization with Chain of Density Prompting,Griffin Adams; Alexander R. Fabbri; Faisal Ladhak; Eric Lehman; Noémie Elhadad,,,newsum2023.txt
+4,2023,paper,Generating Extractive and Abstractive Summaries in Parallel from Scientific Articles Incorporating Citing Statements,Sudipta Singha Roy; Robert E. Mercer,,,newsum2023.txt
+4,2023,paper,Supervising the Centroid Baseline for Extractive Multi-Document Summarization,Simão Gonçalves; Gonçalo Correia; Diogo Pernes; Afonso Mendes,,,newsum2023.txt
+4,2023,paper,DebateKG – Automatic Policy Debate Case Creation with Semantic Knowledge Graphs,Allen Roush; David Mezzetti,,,newsum2023.txt
+4,2023,paper,Unsupervised Opinion Summarization Using Approximate Geodesics,Somnath Basu Roy Chowdhury; Nicholas Monath; Kumar Dubey; Amr Ahmed; Snigdha Chaturvedi,,,newsum2023.txt
+4,2023,paper,Analyzing Multi-Sentence Aggregation in Abstractive Summarization via the Shapley Value,Jingyi He; Meng Cao; Jackie Chi Kit Cheung,,,newsum2023.txt
+4,2023,paper,Improving Multi-Stage Long Document Summarization with Enhanced Coarse Summarizer,Jinhyeong Lim; Hyun-Je Song,,,newsum2023.txt
+4,2023,session,Organizers,,,,newsum2023.txt
+4,2023,talk,Organizing committee,Yue Dong (organizer); Wen Xiao (organizer); Lu Wang (organizer); Fei Liu (organizer); Giuseppe Carenini (organizer),Organizers,,newsum2023.txt
+5,2025,paper,LLM-as-a-Judge Failures at Automating the Identification of Poor Quality Outputs in Free-Form Texts,Zongxia Li; Xiyang Wu; Ishani Mondal; Alexa Siu; Jordan Boyd-Graber; Ani Nenkova,,,newsum2025.txt
+5,2025,paper,Hierarchical Attention Adapter for Abstractive Dialogue Summarization,Raymond Li; Chuyuan Li; Gabriel Murray; Giuseppe Carenini,,,newsum2025.txt
+5,2025,paper,CS-Sum: A Benchmark for Code-Switching Dialogue Summarization and the Limits of Large Language Models,Sathya Krishnan Suresh; Tanmay Surana; Lim Zhi Hao; Eng Siong Chng,,,newsum2025.txt
+5,2025,paper,Beyond Paraphrasing: Analyzing Summarization Abstractiveness and Reasoning,Nathan Zeweniuk; Ori Ernst; Jackie Chi Kit Cheung,,,newsum2025.txt
+5,2025,paper,Improving Aspect-Based Summarization via Contrastive Learning with Anchored Negative Examples,Elizabeth Palmieri; Yangfeng Ji,,,newsum2025.txt
+5,2025,paper,REFER: Mitigating Bias in Opinion Summarisation via Frequency Framed Prompting,Nannan Huang; Haytham M. Fayek; Xiuzhen Zhang,,,newsum2025.txt
+5,2025,paper,DACP: Domain-Adaptive Continual Pre-Training of Large Language Models for Phone Conversation Summarization,Xue-Yong Fu; Elena Khasanova; Md Tahmid Rahman Laskar; Harsh Saini; Shashi Bhushan Tn,,,newsum2025.txt
+5,2025,paper,From Keyterms to Context: Exploring Topic Description Generation in Scientific Corpora,Pierre Achkar; Satiyabooshan Murugaboopathy; Anne Kreuter; Tim Gollub; Martin Potthast; Yuri Campbell,,,newsum2025.txt
+5,2025,paper,HalluTree: Explainable Multi-Hop Hallucination Detection for Abstractive Summarization,Daniel Orshansky; Oskar Oomen; Naaisha Agarwal; Ryan Lagasse,,,newsum2025.txt
+5,2025,paper,Multi2: Multi-Agent Test-Time Scalable Framework for Multi-Document Processing,Juntai Cao; Xiang Zhang; Raymond Li; Jiaqi Wei; Chuyuan Li; Shafiq Joty; Giuseppe Carenini,,,newsum2025.txt
+5,2025,paper,Bridging Multimodal and Video Summarization: A Unified Survey,Haopeng Zhang,,,newsum2025.txt
+5,2025,paper,AdvSumm: Adversarial Training for Bias Mitigation in Text Summarization,Mukur Gupta; Nikhil Reddy Varimalla; Nicholas Deas; Melanie Subbiah; Kathleen McKeown,,,newsum2025.txt
+5,2025,paper,QA-prompting: Improving Summarization with Large Language Models using Question-Answering,Neelabh Sinha,,,newsum2025.txt
+5,2025,session,Talks and panels,,,,newsum2025.txt
+5,2025,invited,Invited talk,Arman Cohan,Talks and panels,,newsum2025.txt
+5,2025,invited,Invited talk,Greg Durrett,Talks and panels,,newsum2025.txt
+5,2025,invited,Invited talk,Alexander R. Fabbri,Talks and panels,,newsum2025.txt
+5,2025,invited,Invited talk,Mirella Lapata,Talks and panels,,newsum2025.txt
+5,2025,invited,Invited talk,Jey Han Lau,Talks and panels,,newsum2025.txt
+5,2025,session,Organizers,,,,newsum2025.txt
+5,2025,talk,Organizing committee,Yue Dong (organizer); Wen Xiao (organizer); Haopeng Zhang (organizer); Rui Zhang (organizer); Ori Ernst (organizer); Lu Wang (organizer); Fei Liu (organizer),Organizers,,newsum2025.txt

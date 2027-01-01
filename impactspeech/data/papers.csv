@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,A Probe Shift Is Not a Fairness Fix: The Limits of Representation Steering in Speech Models,Nicolas Bourrel; Abderrahmane Issam; Gerasimos Spanakis,,,impactspeech2026.txt
+1,2026,paper,AIP-Speech: Auditing Speech LLM Robustness to Background Interference,Aiden Dsouza; Shreyansh Mishra; Yashraj Suneja; Rohan Swain; Samyak Borkar; Arjun Jaishankar; Tanmay Urade,,,impactspeech2026.txt
+1,2026,paper,Can Large Audio-Language Models Ignore Multilingual Distractors? An Evaluation of Their Selective Auditory Attention Capabilities,Heejoon Koo,,,impactspeech2026.txt
+1,2026,paper,Early Warning for Target-Speaker Extraction: Reliability under Distribution and Failure-Definition Shift,Shubham Sharma; Manik Gupta,,,impactspeech2026.txt
+1,2026,paper,Evaluating Bias in Phoneme-Based Automatic Speech Recognition Systems: An Analysis of IPA Transcription Models,Maneesha Rani Saha; Catherine Bao; Neal Patwari,,,impactspeech2026.txt
+1,2026,paper,Lost in Compression: Calibration Bias and the Accent-WER Gap in Speech LLMs,Angad Ripudaman Singh Bajwa,,,impactspeech2026.txt
+1,2026,paper,"Pruning for Efficiency, Paying in Fairness: Demographic Disparities in Pruned Speech-LLMs",Ganesh Pavan Kartikeya Bharadwaj Kolluri; Michael Kampouridis; Ravi Shekhar,,,impactspeech2026.txt
+1,2026,paper,Temporal Taxation Compounds Under Post-Training Compression of Whisper Models,Srishti Ginjala; Eric Fosler-Lussier; Christopher W. Myers; Srinivasan Parthasarathy,,,impactspeech2026.txt
+1,2026,paper,TurkSV-Bench: Assessing Demographic Bias and Preprocessing Effects in Speaker Verification,Ahmet Berkay Kantarcı; Abdulkadir Parlak; Ahmet Karazor,,,impactspeech2026.txt
+1,2026,paper,"What Drives Dialectal Jailbreaks? An Ablation of Surface Form, Cultural Framing, and Strategy Banks",Qingyang Xu,,,impactspeech2026.txt
+1,2026,session,Talks and panels,,,,impactspeech2026.txt
+1,2026,invited,Every Voice Matters: Towards Inclusive Speech LLMs,Marco Matassoni,Talks and panels,,impactspeech2026.txt
+1,2026,invited,Bias before the model: Reference noise as source of unfair speech systems,Jesper Rindom Jensen,Talks and panels,,impactspeech2026.txt
+1,2026,session,Organizers,,,,impactspeech2026.txt
+1,2026,talk,Organizing committee,Ravi Shekhar (organizer); Monorama Swain (organizer); Jagabandhu Mishra (organizer); Sandipan Dhar (organizer); Haralambos Mouratidis (organizer); Matthew Purver (organizer),Organizers,,impactspeech2026.txt

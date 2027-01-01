@@ -1,0 +1,32 @@
+{
+ "year": 1997,
+ "source": "https://aclanthology.org/W97-0300.pdf",
+ "read": "2027-01-01",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Machine Learning and Extracting Information from the Web",
+     "authors": [
+      "Tom Mitchell {Tom Mitchell Dblpibxbega}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "The Lycos System: Practical Information Retrieval",
+     "authors": [
+      "Michael Mauldin {Michael L. Mauldin Dblpcdxbbgf}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcdxbbgf": "23/1165",
+  "Dblpibxbega": "81/1460"
+ }
+}

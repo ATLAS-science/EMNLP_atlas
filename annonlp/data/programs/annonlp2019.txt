@@ -1,0 +1,16 @@
+# AnnoNLP 2019, held with EMNLP 2019
+# source: https://aclanthology.org/volumes/D19-5/ (read 2027-01-01)
+# source: https://aclanthology.org/volumes/D19-59/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Dependency Tree Annotation with Mechanical Turk | Stephen Tratz {Stephen Tratz Dblpdhxgcbh}
+Word Familiarity Rate Estimation Using a Bayesian Linear Mixed Model | Masayuki Asahara {Masayuki Asahara Dblpccxfcej}
+Leveraging syntactic parsing to improve event annotation matching | Camiel Colruyt {Camiel Colruyt Dblpcgaxibei}; Orphée De Clercq {Orphée De Clercq Dblpjgxibfg}; Véronique Hoste {Véronique Hoste Dblphxveroniquehoste}
+A Dataset of Crowdsourced Word Sequences: Collections and Answer Aggregation for Ground Truth Creation | Jiyi Li {Jiyi Li Dblpgjxchjh}; Fumiyo Fukumoto {Fumiyo Fukumoto Dblpfhxbdbi}
+Crowd-sourcing annotation of complex NLU tasks: A case study of argumentative content annotation | Tamar Lavee {Tamar Lavee Dblpbdgxdjfc}; Lili Kotlerman {Lili Kotlerman Dblpeaxihhg}; Matan Orbach {Matan Orbach Dblpbbixfcja}; Yonatan Bilu {Yonatan Bilu Dblpgcxcghi}; Michal Jacovi {Michal Jacovi Dblpddxefjb}; Ranit Aharonov {Ranit Aharonov Dblpcafxjccd}; Noam Slonim {Noam Slonim Dblpgcxhaab}
+Computer Assisted Annotation of Tension Development in TED Talks through Crowdsourcing | Seungwon Yoon {Seungwon Yoon Dblpcfexiabg}; Wonsuk Yang {Wonsuk Yang Dblpcaexcjhd}; Jong C. Park {Jong C. Park Dblphdxfdhg}
+CoSSAT: Code-Switched Speech Annotation Tool | Sanket Shah {Sanket Shah Dblpbixdffc}; Pratik Joshi {Pratik Joshi Dblpcffxfchg}; Sebastin Santy {Sebastin Santy Dblpcbcxfdgi}; Sunayana Sitaram {Sunayana Sitaram Dblpchxhgec}
+@session Talks and panels |
+@invited Invited talk | Edwin Simpson {Edwin Simpson Dblphjxhfie}
+@invited Invited talk | Jordan Boyd-Graber {Jordan Boyd-Graber Dblpfhxfjfa}
+@session Organizers |
+@talk Organizing committee | Silviu Paun {Silviu Paun Dblpcahxaeci} [organizer]; Dirk Hovy {Dirk Hovy Dblpicxibfj} [organizer]

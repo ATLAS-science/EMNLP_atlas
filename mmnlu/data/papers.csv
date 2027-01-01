@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Robust Domain Adaptation for Pre-trained Multilingual Neural Machine Translation Models,Mathieu Grosso; Alexis Mathey; Pirashanth Ratnamogan; William Vanhuffel; Michael Fotso,,,mmnlu2022.txt
+1,2022,paper,Fine-grained Multi-lingual Disentangled Autoencoder for Language-agnostic Representation Learning,Zetian Wu; Zhongkai Sun; Zhengyang Zhao; Sixing Lu; Chengyuan Ma; Chenlei Guo,,,mmnlu2022.txt
+1,2022,paper,Byte-Level Massively Multilingual Semantic Parsing,Massimo Nicosia; Francesco Piccinno,,,mmnlu2022.txt
+1,2022,paper,HIT-SCIR at MMNLU-22: Consistency Regularization for Multilingual Spoken Language Understanding,Bo Zheng; Zhouyang Li; Fuxuan Wei; Qiguang Chen; Libo Qin; Wanxiang Che,,,mmnlu2022.txt
+1,2022,paper,Play música alegre: A Large-Scale Empirical Analysis of Cross-Lingual Phenomena in Voice Assistant Interactions,Donato Crisostomi; Alessandro Manzotti; Enrico Palumbo; Davide Bernardi; Sarah Campbell; Shubham Garg,,,mmnlu2022.txt
+1,2022,paper,Zero-Shot Cross-Lingual Sequence Tagging as Seq2Seq Generation for Joint Intent Classification and Slot Filling,Fei Wang; Kuan-hao Huang; Anoop Kumar; Aram Galstyan; Greg Ver steeg; Kai-wei Chang,,,mmnlu2022.txt
+1,2022,paper,C5L7: A Zero-Shot Algorithm for Intent and Slot Detection in Multilingual Task Oriented Languages,Jiun-hao Jhan; Qingxiaoyang Zhu; Nehal Bengre; Tapas Kanungo,,,mmnlu2022.txt
+1,2022,paper,Machine Translation for Multilingual Intent Detection and Slots Filling,Maxime De Bruyn; Ehsan Lotfi; Jeska Buhmann; Walter Daelemans,,,mmnlu2022.txt
+1,2022,paper,Massively Multilingual Natural Language Understanding 2022 (MMNLU-22) Workshop and Competition,Jack FitzGerald; Christopher Hench; Charith Peris; Kay Rottmann,,,mmnlu2022.txt
+1,2022,session,Talks and panels,,,,mmnlu2022.txt
+1,2022,invited,Fine-grained Multi-lingual Disentangled Autoencoder for Language-Agnostic Representation Learning,Zhongkai Sun,Talks and panels,,mmnlu2022.txt
+1,2022,invited,Towards Efficient Transfer Learning Across Languages,Mahdi Namazifar,Talks and panels,,mmnlu2022.txt
+1,2022,invited,Byte-Level Massively Multilingual Semantic Parsing,Massimo Nicosia,Talks and panels,,mmnlu2022.txt
+1,2022,invited,Machine Translation for Multilingual Intent Detection and Slots Filling,Maxime De Bruyn,Talks and panels,,mmnlu2022.txt
+1,2022,invited,Multilingual NLP for Customer Relationship Management,Géraldine Damnati,Talks and panels,,mmnlu2022.txt
+1,2022,invited,Towards Massively Multilingual Modular Models,Sebastian Ruder,Talks and panels,,mmnlu2022.txt
+1,2022,invited,HIT-SCIR at MMNLU-22: Consistency Regularization for Multilingual Spoken Language Understanding,Bo Zheng,Talks and panels,,mmnlu2022.txt
+1,2022,invited,Massively Multilingual NLP in 1600+ Languages,David Yarowsky,Talks and panels,,mmnlu2022.txt
+1,2022,invited,Learning in the Wild: Modeling Language in Real-World Scenarios,Anna Rumshisky,Talks and panels,,mmnlu2022.txt
+1,2022,invited,Multilingual Information Extraction for Thousands of Types,Heng Ji,Talks and panels,,mmnlu2022.txt
+1,2022,session,Organizers,,,,mmnlu2022.txt
+1,2022,talk,Organizing committee,Jack FitzGerald (organizer); Kay Rottmann (organizer); Julia Hirschberg (organizer); Mohit Bansal (organizer); Anna Rumshisky (organizer); Charith Peris (organizer); Christopher Hench (organizer),Organizers,,mmnlu2022.txt

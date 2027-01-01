@@ -1,0 +1,33 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:ngoc-thang-vu-dblpbaxjcdb,Ngoc Thang Vu,,3,0,0,0,0,0,0,2017,2017,2017,5,0,high,one spelling of the name
+name:adam-lopez-dblpgfxfche,Adam Lopez,,1,0,0,0,0,0,0,2017,2017,2017,4,1,high,one spelling of the name
+name:anastassia-loukina-dblpjaxjcdh,Anastassia Loukina,,1,0,0,0,0,0,0,2017,2017,2017,2,4,high,one spelling of the name
+name:andrew-caines-dblpbcgxihdc,Andrew Caines,,1,0,0,0,0,0,0,2017,2017,2017,2,5,high,one spelling of the name
+name:antonios-anastasopoulos-dblpbeixjehj,Antonios Anastasopoulos,,1,0,0,0,0,0,0,2017,2017,2017,4,1,high,one spelling of the name
+name:aoife-cahill-dblpadxedec,Aoife Cahill,,1,0,0,0,0,0,0,2017,2017,2017,2,4,high,one spelling of the name
+name:arndt-riester-dblphixbhia,Arndt Riester,,1,0,0,0,0,0,0,2017,2017,2017,3,0,high,one spelling of the name
+name:david-chiang-dblpijxcddyb,David Chiang,,1,0,0,0,0,0,0,2017,2017,2017,4,1,high,one spelling of the name
+name:dirk-hovy-dblpicxibfj,Dirk Hovy,,1,0,0,0,0,0,0,2017,2017,2017,3,3,high,one spelling of the name
+name:evgeny-stepanov-dblpfjxihfi,Evgeny Stepanov,,1,0,0,0,0,0,0,2017,2017,2017,3,2,high,one spelling of the name
+name:florian-laws-dblphdxibfg,Florian Laws,,1,0,0,0,0,0,0,2017,2017,2017,3,3,high,one spelling of the name
+name:giuseppe-riccardi-dblpchxbdbd,Giuseppe Riccardi,,1,0,0,0,0,0,0,2017,2017,2017,3,2,high,one spelling of the name
+name:glorianna-jagfeld-dblpbgfxahhg,Glorianna Jagfeld,,1,0,0,0,0,0,0,2017,2017,2017,1,0,high,one spelling of the name
+name:hussein-ghaly-dblpcafxjaib,Hussein Ghaly,,1,0,0,0,0,0,0,2017,2017,2017,1,7,high,one spelling of the name
+name:ina-roesiger,Ina Roesiger,,1,0,0,0,0,0,0,2017,2017,2017,3,0,high,one spelling of the name
+name:laurent-besacier-dblpghxdiib,Laurent Besacier,,1,0,0,0,0,0,0,2017,2017,2017,2,6,high,one spelling of the name
+name:michael-mandel-dblpigxdije,Michael Mandel,,1,0,0,0,0,0,0,2017,2017,2017,1,7,high,one spelling of the name
+name:michael-mccarthy-dblpbffxijca,Michael McCarthy,,1,0,0,0,0,0,0,2017,2017,2017,2,5,high,one spelling of the name
+name:michael-melese-dblpbiexigfj,Michael Melese,,1,0,0,0,0,0,0,2017,2017,2017,2,6,high,one spelling of the name
+name:million-meshesha-dblpifxdcec,Million Meshesha,,1,0,0,0,0,0,0,2017,2017,2017,2,6,high,one spelling of the name
+name:morena-danieli-dblpcdxciff,Morena Danieli,,1,0,0,0,0,0,0,2017,2017,2017,3,2,high,one spelling of the name
+name:moritz-stiefel-dblpcafxjbbb,Moritz Stiefel,,1,0,0,0,0,0,0,2017,2017,2017,1,0,high,one spelling of the name
+name:nitin-madnani-dblphcxfige,Nitin Madnani,,1,0,0,0,0,0,0,2017,2017,2017,2,4,high,one spelling of the name
+name:ole-winther-dblpdgxbfgi,Ole Winther,,1,0,0,0,0,0,0,2017,2017,2017,3,3,high,one spelling of the name
+name:paula-buttery-dblpefxibfg,Paula Buttery,,1,0,0,0,0,0,0,2017,2017,2017,2,5,high,one spelling of the name
+name:rasmus-berg-palm-dblpcadxidhg,Rasmus Berg Palm,,1,0,0,0,0,0,0,2017,2017,2017,3,3,high,one spelling of the name
+name:sabrina-stehwien-dblpbjexbbid,Sabrina Stehwien,,1,0,0,0,0,0,0,2017,2017,2017,3,0,high,one spelling of the name
+name:sameer-bansal-dblpbigxiagj,Sameer Bansal,,1,0,0,0,0,0,0,2017,2017,2017,4,1,high,one spelling of the name
+name:shammur-absar-chowdhury-dblpbeaxchbi,Shammur Absar Chowdhury,,1,0,0,0,0,0,0,2017,2017,2017,3,2,high,one spelling of the name
+name:sharon-goldwater-dblphfxfhjj,Sharon Goldwater,,1,0,0,0,0,0,0,2017,2017,2017,4,1,high,one spelling of the name
+name:nicholas-ruiz-dblpbecxighj,Nicholas Ruiz,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:srinivas-bangalore-dblpjexdfga,Srinivas Bangalore,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"

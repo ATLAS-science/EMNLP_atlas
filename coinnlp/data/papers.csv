@@ -1,0 +1,22 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Cracking the Contextual Commonsense Code: Understanding Commonsense Reasoning Aptitude of Deep Contextual Representations,Jeff Da; Jungo Kasai,,,coinnlp2019.txt
+1,2019,paper,A Hybrid Neural Network Model for Commonsense Reasoning,Pengcheng He; Xiaodong Liu; Weizhu Chen; Jianfeng Gao,,,coinnlp2019.txt
+1,2019,paper,Towards Generalizable Neuro-Symbolic Systems for Commonsense Question Answering,Kaixin Ma; Jonathan Francis; Quanyang Lu; Eric Nyberg; Alessandro Oltramari,,,coinnlp2019.txt
+1,2019,paper,"When Choosing Plausible Alternatives, Clever Hans can be Clever",Pride Kavumba; Naoya Inoue; Benjamin Heinzerling; Keshav Singh; Paul Reisert; Kentaro Inui,,,coinnlp2019.txt
+1,2019,paper,Commonsense about Human Senses: Labeled Data Collection Processes,Ndapa Nakashole,,,coinnlp2019.txt
+1,2019,paper,Extracting Common Inference Patterns from Semi-Structured Explanations,Sebastian Thiem; Peter Jansen,,,coinnlp2019.txt
+1,2019,paper,Commonsense Inference in Natural Language Processing (COIN) - Shared Task Report,Simon Ostermann; Sheng Zhang; Michael Roth; Peter Clark,,,coinnlp2019.txt
+1,2019,paper,KARNA at COIN Shared Task 1: Bidirectional Encoder Representations from Transformers with relational knowledge for machine comprehension with common sense,Yash Jain; Chinmay Singh,,,coinnlp2019.txt
+1,2019,paper,IIT-KGP at COIN 2019: Using pre-trained Language Models for modeling Machine Comprehension,Prakhar Sharma; Sumegh Roychowdhury,,,coinnlp2019.txt
+1,2019,paper,Jeff Da at COIN - Shared Task: BIG MOOD: Relating Transformers to Explicit Commonsense Knowledge,Jeff Da,,,coinnlp2019.txt
+1,2019,paper,Pingan Smart Health and SJTU at COIN - Shared Task: utilizing Pre-trained Language Models and Common-sense Knowledge in Machine Reading Tasks,Xiepeng Li; Zhexi Zhang; Wei Zhu; Zheng Li; Yuan Ni; Peng Gao; Junchi Yan; Guotong Xie,,,coinnlp2019.txt
+1,2019,paper,BLCU-NLP at COIN-Shared Task1: Stagewise Fine-tuning BERT for Commonsense Inference in Everyday Narrations,Chunhua Liu; Dong Yu,,,coinnlp2019.txt
+1,2019,paper,Commonsense inference in human-robot communication,Aliaksandr Huminski; Yan Bin Ng; Kenneth Kwok; Francis Bond,,,coinnlp2019.txt
+1,2019,paper,Diversity-aware Event Prediction based on a Conditional Variational Autoencoder with Reconstruction,Hirokazu Kiyomaru; Kazumasa Omura; Yugo Murawaki; Daisuke Kawahara; Sadao Kurohashi,,,coinnlp2019.txt
+1,2019,paper,Can a Gorilla Ride a Camel? Learning Semantic Plausibility from Text,Ian Porada; Kaheer Suleman; Jackie Chi Kit Cheung,,,coinnlp2019.txt
+1,2019,paper,How Pre-trained Word Representations Capture Commonsense Physical Comparisons,Pranav Goel; Shi Feng; Jordan Boyd-Graber,,,coinnlp2019.txt
+1,2019,session,Talks and panels,,,,coinnlp2019.txt
+1,2019,invited,Invited talk,Yejin Choi,Talks and panels,,coinnlp2019.txt
+1,2019,invited,Invited talk,Michael Witbrock,Talks and panels,,coinnlp2019.txt
+1,2019,session,Organizers,,,,coinnlp2019.txt
+1,2019,talk,Organizing committee,Simon Ostermann (organizer); Sheng Zhang (organizer); Michael Roth (organizer); Peter Clark (organizer),Organizers,,coinnlp2019.txt

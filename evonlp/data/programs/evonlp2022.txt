@@ -1,0 +1,19 @@
+# EvoNLP 2022, held with EMNLP 2022
+# source: https://aclanthology.org/volumes/2022.evonlp-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+MLLabs-LIG at TempoWiC 2022: A Generative Approach for Examining Temporal Meaning Shift | Chenyang Lyu {Chenyang Lyu Dblpceixbggd}; Yongxin Zhou {Yongxin Zhou Dblpzxyongxinzhoue}; Tianbo Ji {Tianbo Ji Dblpcchxijih}
+Using Deep Mixture-of-Experts to Detect Word Meaning Shift for TempoWiC | Ze Chen {Ze Chen Dblpbfxebie}; Kangxu Wang {Kangxu Wang Dblpdcfxddgd}; Zijian Cai {Zijian Cai Dblpdbdxfbgd}; Jiewen Zheng {Jiewen Zheng Dblpbjbxgfgd}; Jiarong He {Jiarong He Dblpdbexjhbi}; Max Gao {Max Gao Dblpddbxgcgi}; Jason Zhang {Jason Zhang Dblphfxejad}
+Using Two Losses and Two Datasets Simultaneously to Improve TempoWiC Accuracy | Mohammad Javad Pirhadi {Mohammad Javad Pirhadi Dblpddgxdgib}; Motahhare Mirzaei {Motahhare Mirzaei Dblpddgxccih}; Sauleh Eetemadi {Sauleh Eetemadi Dblpbfdxjgbf}
+Class Incremental Learning for Intent Classification with Limited or No Old Data | Debjit Paul {Debjit Paul Dblpcdixbegh}; Daniil Sorokin {Daniil Sorokin Dblpcafxjaaa}; Judith Gaspers {Judith Gaspers Dblpcfxbbbaf}
+CC-Top: Constrained Clustering for Dynamic Topic Discovery | Jann Goschenhofer {Jann Goschenhofer Dblpcdjxigbi}; Pranav Ragupathy {Pranav Ragupathy Dblpdfjxjjjj}; Christian Heumann {Christian Heumann Dblpbaxiech}; Bernd Bischl {Bernd Bischl Dblpeixfdcg}; Matthias Aßenmacher {Matthias Aßenmacher Dblpcfgxajei}
+HSE at TempoWiC: Detecting Meaning Shift in Social Media with Diachronic Language Models | Elizaveta Tukhtina {Elizaveta Tukhtina Dblpdcbxaehf}; Kseniia Kashleva {Kseniia Kashleva Dblpdcbxaefi}; Svetlana Vydrina {Svetlana Vydrina Dblpdcbxaejj}
+Leveraging time-dependent lexical features for offensive language detection | Barbara McGillivray {Barbara McGillivray Dblpbaxibgc}; Malithi Alahapperuma {Malithi Alahapperuma Dblpdjjxabff}; Jonathan Cook; Chiara Di Bonaventura {Chiara Di Bonaventura Dblpdcgxagij}; Albert Meroño-Peñuela {Albert Meroño-Peñuela Dblpbcjxjejg}; Gareth Tyson {Gareth Tyson Dblpifxif}; Steven Wilson {Steven Wilson Dblpbgdxgchj}
+Temporal Word Meaning Disambiguation using TimeLMs | Mihir Godbole {Mihir Godbole Dblpddbxcgei}; Parth Dandavate {Parth Dandavate Dblpddbxccih}; Aditya Kane {Aditya Kane Dblpdbhxaidi}
+@session Talks and panels |
+@invited Knowledge-rich NLP models in a dynamic real world | Eunsol Choi {Eunsol Choi Dblpbbgxchgfyb}
+@invited What can we learn from language change? | Jacob Eisenstein {Jacob Eisenstein Dblpicxcdaf}
+@invited Automatic Question Answering over Temporal News Collections | Adam Jatowt {Adam Jatowt Dblpjxadamjatowt}
+@invited Going from Continual Learning Algorithms to Continual Learning Systems | Ozan Sener {Ozan Sener Dblpbcfxbjij}
+@invited Takeaways from a systematic study of 75K models on Hugging Face | Nazneen Fatema Rajani {Nazneen Fatema Rajani Dblpbggxbhcj}
+@session Organizers |
+@talk Organizing committee | Francesco Barbieri {Francesco Barbieri Dblpbegxebjd} [organizer]; Jose Camacho-Collados {Jose Camacho-Collados Dblpbgfxahja} [organizer]; Bhuwan Dhingra {Bhuwan Dhingra Dblpbiaxfgjc} [organizer]; Luis Espinosa-Anke {Luis Espinosa-Anke Dblpbeaxdeja} [organizer]; Elena Gribovskaya {Elena Gribovskaya Dblpdgxdeij} [organizer]; Angeliki Lazaridou {Angeliki Lazaridou Dblphjxjgfg} [organizer]; Daniel Loureiro {Daniel Loureiro Dblpgdxcadi} [organizer]; Leonardo Neves {Leonardo Neves Dblpbiaxcfhb} [organizer]

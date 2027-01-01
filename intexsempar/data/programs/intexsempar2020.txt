@@ -1,0 +1,11 @@
+# IntEx-SemPar 2020, held with EMNLP 2020
+# source: https://aclanthology.org/volumes/2020.intexsempar-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+QA2Explanation: Generating and Evaluating Explanations for Question Answering Systems over Knowledge Graph | Saeedeh Shekarpour {Saeedeh Shekarpour Dblphgxhhdi}; Abhishek Nadgeri {Abhishek Nadgeri Dblpcejxgehj}; Kuldeep Singh {Kuldeep Singh Dblpibxefdayb}
+Uncertainty and Traffic-Aware Active Learning for Semantic Parsing | Priyanka Sen {Priyanka Sen Dblpcgcxdecc}; Emine Yilmaz {Emine Yilmaz Dblpdgxdcha}
+Improving Sequence-to-Sequence Semantic Parser for Task Oriented Dialog | Chaoting Xuan {Chaoting Xuan Dblpbfxhchc}
+Learning Adaptive Language Interfaces through Decomposition | Siddharth Karamcheti {Siddharth Karamcheti Dblpbjjxbjcc}; Dorsa Sadigh {Dorsa Sadigh Dblpbbhxdbhe}; Percy Liang {Percy Liang Dblpaexbhab}
+ColloQL: Robust Text-to-SQL Over Search Queries | Karthik Radhakrishnan {Karthik Radhakrishnan Dblpchhxahea}; Arvind Srikantan {Arvind Srikantan Dblpbhaxeiai}; Xi Victoria Lin {Xi Victoria Lin Dblpcbfxfcge}
+Natural Language Response Generation from SQL with Generalization and Back-translation | Saptarashmi Bandyopadhyay {Saptarashmi Bandyopadhyay Dblpbjaxbhia}; Tianyang Zhao
+@session Organizers |
+@talk Organizing committee | Ben Bogin {Ben Bogin Dblpcacxcade} [organizer]; Srinivasan Iyer [organizer]; Xi Victoria Lin {Xi Victoria Lin Dblpcbfxfcge} [organizer]; Dragomir Radev {Dragomir Radev Dblprxdragomirrradev} [organizer]; Alane Suhr {Alane Suhr Dblpcadxjdag} [organizer]; Panupong [organizer]; Caiming Xiong {Caiming Xiong Dblpiaxhcic} [organizer]; Pengcheng Yin {Pengcheng Yin Dblpbdaxhdif} [organizer]; Tao Yu {Tao Yu Dblpghxbabeyj} [organizer]; Rui Zhang {Rui Zhang Dblpgaxcfdgydh} [organizer]; Victor Zhong {Victor Zhong Dblpbicxijdb} [organizer]

@@ -1,0 +1,26 @@
+# NewSum 2019, held with EMNLP 2019
+# source: https://aclanthology.org/volumes/D19-5/ (read 2027-01-01)
+# source: https://aclanthology.org/volumes/D19-54/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Answering Naturally: Factoid to Full length Answer Generation | Vaishali Pal {Vaishali Pal Dblpcfixafee}; Manish Shrivastava {Manish Shrivastava Dblpgfxdiib}; Irshad Bhat {Irshad Bhat Dblpccixgagf}
+Summary Level Training of Sentence Rewriting for Abstractive Summarization | Sanghwan Bae {Sanghwan Bae Dblpcchxdebb}; Taeuk Kim {Taeuk Kim Dblpcafxdbba}; Jihoon Kim {Jihoon Kim Dblpfbxeaga}; Sang-goo Lee {Sang-goo Lee Dblpghxffbb}
+Abstractive Timeline Summarization | Julius Steen {Julius Steen Dblpbiexiigh}; Katja Markert {Katja Markert Dblphaxcehg}
+Learning to Create Sentence Semantic Relation Graphs for Multi-Document Summarization | Diego Antognini {Diego Antognini Dblpcagxhegh}; Boi Faltings {Boi Faltings Dblpfxboifaltings}
+Unsupervised Aspect-Based Multi-Document Abstractive Summarization | Maximin Coavoux {Maximin Coavoux Dblpbiexdhci}; Hady Elsahar {Hady Elsahar Dblpbeexghdj}; Matthias Gallé {Matthias Gallé Dblpjjxhjah}
+BillSum: A Corpus for Automatic Summarization of US Legislation | Anastassia Kornilova {Anastassia Kornilova Dblpccaxecee}; Vladimir Eidelman {Vladimir Eidelman Dblpfixibfj}
+An Editorial Network for Enhanced Document Summarization | Edward Moroshko {Edward Moroshko Dblpbbjxfjac}; Guy Feigenblat {Guy Feigenblat Dblpdexhcdi}; Haggai Roitman {Haggai Roitman Dblpjexedjg}; David Konopnicki {David Konopnicki Dblpkxdavidkonopnicki}
+Towards Annotating and Creating Summary Highlights at Sub-sentence Level | Kristjan Arumae {Kristjan Arumae Dblpcabxfcdd}; Parminder Bhatia {Parminder Bhatia Dblpbgixigbf}; Fei Liu {Fei Liu Dblpgexbdfaye}
+SAMSum Corpus: A Human-annotated Dialogue Dataset for Abstractive Summarization | Bogdan Gliwa {Bogdan Gliwa Dblpbcaxhddj}; Iwona Mochol {Iwona Mochol Dblpcfexcgee}; Maciej Biesek {Maciej Biesek Dblpcfexchaj}; Aleksander Wawer {Aleksander Wawer Dblpgcxdfea}
+A Closer Look at Data Bias in Neural Extractive Summarization Models | Ming Zhong {Ming Zhong Dblpjcxccjcyf}; Danqing Wang {Danqing Wang Dblpccgxgfce}; Pengfei Liu {Pengfei Liu Dblpdexddibyd}; Xipeng Qiu {Xipeng Qiu Dblpgjxbdjf}; Xuanjing Huang {Xuanjing Huang Dblpafxghdfyb}
+Global Voices: Crossing Borders in Automatic News Summarization | Khanh Nguyen {Khanh Nguyen Dblpfdxghjb}; Hal Daumé III {Hal Daumé III Dblphhxcifg}
+Multi-Document Summarization with Determinantal Point Processes and Contextualized Representations | Sangwoo Cho {Sangwoo Cho Dblphfxbiei}; Chen Li {Chen Li Dblpfdxefcg}; Dong Yu {Dong Yu Dblphbxefjiyb}; Hassan Foroosh {Hassan Foroosh Dblpffxbbbj}; Fei Liu {Fei Liu Dblpgexbdfaye}
+Analyzing Sentence Fusion in Abstractive Summarization | Logan Lebanoff {Logan Lebanoff Dblpcccxcibc}; John Muchovej {John Muchovej Dblpcejxjedh}; Franck Dernoncourt {Franck Dernoncourt Dblpbdcxeaed}; Doo Soon Kim {Doo Soon Kim Dblpddxecch}; Seokhwan Kim {Seokhwan Kim Dblpacxcjia}; Walter Chang {Walter Chang Dblpbjxcdjc}; Fei Liu {Fei Liu Dblpgexbdfaye}
+Summarizing Relationships for Interactive Concept Map Browsers | Abram Handler {Abram Handler Dblpbicxcfib}; Premkumar Ganeshkumar {Premkumar Ganeshkumar Dblpccaxcafd}; Brendan O’Connor {Brendan O’Connor Dblpbaxbeib}; Mohamed AlTantawy {Mohamed AlTantawy Dblphhxhjii}
+Exploiting Discourse-Level Segmentation for Extractive Summarization | Zhengyuan Liu {Zhengyuan Liu Dblpccjxjcdg}; Nancy Chen {Nancy Chen Dblpiexihgb}
+@session Talks and panels |
+@invited Invited talk | Nanyun Peng {Nanyun Peng Dblpbbhxeadg}
+@invited Invited talk | Ido Dagan {Ido Dagan Dblpjfxcie}
+@invited Invited talk | Wenjie Li {Wenjie Li Dblpddxdjjjyc}
+@invited Invited talk | Manabu Okumura {Manabu Okumura Dblphjxbcf}
+@session Organizers |
+@talk Organizing committee | Lu Wang [organizer]; Jackie Chi Kit Cheung {Jackie Chi Kit Cheung Dblpaaxjabc} [organizer]; Giuseppe Carenini {Giuseppe Carenini Dblpdaxdjje} [organizer]; Fei Liu {Fei Liu Dblpgexbdfaye} [organizer]

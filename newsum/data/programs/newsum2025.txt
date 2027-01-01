@@ -1,0 +1,24 @@
+# NewSum 2025, held with EMNLP 2025
+# source: https://aclanthology.org/volumes/2025.newsum-main/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+LLM-as-a-Judge Failures at Automating the Identification of Poor Quality Outputs in Free-Form Texts | Zongxia Li {Zongxia Li Dblpdafxdijc}; Xiyang Wu {Xiyang Wu Dblpchhxjeei}; Ishani Mondal {Ishani Mondal Dblpcffxiejd}; Alexa Siu {Alexa Siu Dblpbhdxhagh}; Jordan Boyd-Graber {Jordan Boyd-Graber Dblpfhxfjfa}; Ani Nenkova {Ani Nenkova Dblpfixijg}
+Hierarchical Attention Adapter for Abstractive Dialogue Summarization | Raymond Li {Raymond Li Dblpcbxhacf}; Chuyuan Li {Chuyuan Li Dblpcggxcbjg}; Gabriel Murray {Gabriel Murray Dblpgjxejgb}; Giuseppe Carenini {Giuseppe Carenini Dblpdaxdjje}
+CS-Sum: A Benchmark for Code-Switching Dialogue Summarization and the Limits of Large Language Models | Sathya Krishnan Suresh {Sathya Krishnan Suresh Dblpdhgxaidf}; Tanmay Surana {Tanmay Surana Dblpdcjxfdac}; Lim Zhi Hao {Lim Zhi Hao Dblpeaixbgie}; Eng Siong Chng {Eng Siong Chng Dblpcxchngengsiong}
+Beyond Paraphrasing: Analyzing Summarization Abstractiveness and Reasoning | Nathan Zeweniuk; Ori Ernst {Ori Ernst Dblpcbhxdffc}; Jackie CK Cheung {Jackie Chi Kit Cheung Dblpaaxjabc}
+Improving Aspect-Based Summarization via Contrastive Learning with Anchored Negative Examples | Elizabeth Palmieri; Yangfeng Ji {Yangfeng Ji Dblpjexidcd}
+REFER: Mitigating Bias in Opinion Summarisation via Frequency Framed Prompting | Nannan Huang {Nannan Huang Dblpcchxaajc}; Haytham M. Fayek {Haytham M. Fayek Dblpbeexbfah}; Xiuzhen Zhang {Xiuzhen Zhang Dblpcaxcjebyb}
+DACP: Domain-Adaptive Continual Pre-Training of Large Language Models for Phone Conversation Summarization | Xue-Yong Fu {Xue-Yong Fu Dblpdadxejge}; Elena Khasanova {Elena Khasanova Dblpcjjxfhfi}; Md Tahmid Rahman Laskar {Md Tahmid Rahman Laskar Dblpcfaxgcjc}; Harsh Saini {Harsh Saini Dblpbfdxidag}; Shashi Bhushan Tn {Shashi Bhushan Tn Dblpccgxdija}
+From Keyterms to Context: Exploring Topic Description Generation in Scientific Corpora | Pierre Achkar {Pierre Achkar Dblpeacxggce}; Satiyabooshan Murugaboopathy {Satiyabooshan Murugaboopathy Dblpddixgeia}; Anne Kreuter {Anne Kreuter Dblpdbexgfcc}; Tim Gollub {Tim Gollub Dblpbhxbaeea}; Martin Potthast {Martin Potthast Dblpihxgfhd}; Yuri Campbell {Yuri Campbell Dblpddxchbc}
+HalluTree: Explainable Multi-Hop Hallucination Detection for Abstractive Summarization | Daniel Orshansky; Oskar Oomen; Naaisha Agarwal {Naaisha Agarwal Dblpebdxciih}; Ryan Lagasse {Ryan Lagasse Dblpeahxigeb}
+Multi2: Multi-Agent Test-Time Scalable Framework for Multi-Document Processing | Juntai Cao {Juntai Cao Dblpdjbxfjbd}; Xiang Zhang {Xiang Zhang Dblpjbxedfd}; Raymond Li {Raymond Li Dblpcbxhacf}; Jiaqi Wei {Jiaqi Wei Dblpcbcxhcdf}; Chuyuan Li {Chuyuan Li Dblpcggxcbjg}; Shafiq Joty {Shafiq Joty Dblpgcxcahi}; Giuseppe Carenini {Giuseppe Carenini Dblpdaxdjje}
+Bridging Multimodal and Video Summarization: A Unified Survey | Haopeng Zhang {Haopeng Zhang Dblpcfgxfbdg}
+AdvSumm: Adversarial Training for Bias Mitigation in Text Summarization | Mukur Gupta {Mukur Gupta Dblpcjfxihff}; Nikhil Reddy Varimalla {Nikhil Reddy Varimalla Dblpcfjxcfid}; Nicholas Deas {Nicholas Deas Dblpdacxhgaj}; Melanie Subbiah {Melanie Subbiah Dblpcggxdchh}; Kathleen McKeown {Kathleen McKeown Dblpmxkathleenmckeown}
+QA-prompting: Improving Summarization with Large Language Models using Question-Answering | Neelabh Sinha {Neelabh Sinha Dblpdaexcidg}
+@session Talks and panels |
+@invited Invited talk | Arman Cohan {Arman Cohan Dblpbgaxbhch}
+@invited Invited talk | Greg Durrett {Greg Durrett Dblpgjxhjgi}
+@invited Invited talk | Alexander R. Fabbri {Alex Fabbri Dblpcadxifdj}
+@invited Invited talk | Mirella Lapata {Mirella Lapata Dblpfjxghab}
+@invited Invited talk | Jey Han Lau {Jey Han Lau Dblpdcxjabe}
+@session Organizers |
+@talk Organizing committee | Yue Dong [organizer]; Wen Xiao {Wen Xiao Dblphbxccai} [organizer]; Haopeng Zhang [organizer]; Rui Zhang [organizer]; Ori Ernst {Ori Ernst Dblpcbhxdffc} [organizer]; Lu Wang [organizer]; Fei Liu [organizer]

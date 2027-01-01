@@ -1,0 +1,15 @@
+# FuturED 2024, held with EMNLP 2024
+# source: https://aclanthology.org/volumes/2024.futured-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+BERTrend: Neural Topic Modeling for Emerging Trends Detection | Allaa Boutaleb {Allaa Boutaleb Dblpdjdxbaah}; Jerome Picault {Jerome Picault Dblpdexeibc}; Guillaume Grosjean {Guillaume Grosjean Dblpdjdxbfdf}
+An Incremental Clustering Baseline for Event Detection on Twitter | Marjolaine Ray {Marjolaine Ray Dblpcbcxhfaj}; Qi Wang {Qi Wang Dblpbjxbjce}; Frédérique Mélanie-Becquet {Frédérique Mélanie-Becquet Dblpbgfxahfc}; Thierry Poibeau {Thierry Poibeau Dblpajxehae}; Béatrice Mazoyer {Béatrice Mazoyer Dblpcbgxhcba}
+DEGREEˆ2: Efficient Extraction of Multiple Events Using Language Models | Philip Blair {Philip Blair Dblpbjaxhgdb}; Kfir Bar {Kfir Bar Dblpcdxigai}
+MUMOSA, Interactive Dashboard for MUlti-MOdal Situation Awareness | Stephanie M. Lukin {Stephanie M. Lukin Dblpgdxbbcjj}; Shawn Bowser {Shawn Bowser Dblpeaixcaej}; Reece Suchocki {Reece Suchocki Dblpdebxbfee}; Douglas Summers-Stay {Douglas Summers-Stay Dblpbgxjfbd}; Francis Ferraro {Francis Ferraro Dblpjdxbahib}; Cynthia Matuszek {Cynthia Matuszek Dblpcbxdbbd}; Clare Voss {Clare Voss Dblpebxdhjc}
+Reasoning and Tools for Human-Level Forecasting | Elvis Hsieh {Elvis Hsieh Dblpdgjxeajf}; Preston Fu {Preston Fu Dblpdigxdedf}; Jonathan Chen {Jonathan Chen Dblpifxjbef}
+A Comprehensive Survey on Document-Level Information Extraction | Hanwen Zheng {Hanwen Zheng Dblpdcbxhiii}; Sijia Wang {Sijia Wang Dblpdaxbadfc}; Lifu Huang {Lifu Huang Dblpbchxaahc}
+Generative Approaches to Event Extraction: Survey and Outlook | Étienne Simon {Étienne Simon Dblpbghxdhie}; Helene Olsen {Helene Olsen Dblpdgcxfaja}; Huiling You {Huiling You Dblpcijxhbca}; Samia Touileb {Samia Touileb Dblpbeixefcg}; Lilja Øvrelid {Lilja Øvrelid Dblpadxghjh}; Erik Velldal {Erik Velldal Dblpaexicbi}
+@session Talks and panels |
+@invited Event Detection: Something Olde and Something New | Heng Ji {Heng Ji Dblpgbxceaiyb}
+@invited Detecting pivotal shifts during complex wildfires: hazards, incident response, community impacts and community response | Lise St. Denis {Lise St. Denis Dblpbeexfegg}
+@session Organizers |
+@talk Organizing committee | Joel Tetreault {Joel Tetreault Dblpeaxefbi} [organizer]; Thien Huu Nguyen {Thien Huu Nguyen Dblpbhxjeah} [organizer]; Hemank Lamba {Hemank Lamba Dblpbcaxifad} [organizer]; Amanda Hughes {Amanda Hughes Dblpedhxfihi} [organizer]

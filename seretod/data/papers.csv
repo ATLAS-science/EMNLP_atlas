@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Oh My Mistake!: Toward Realistic Dialogue State Tracking including Turnback Utterances,Takyoung Kim; Yukyung Lee; Hoonsang Yoon; Pilsung Kang; Junseong Bang; Misuk Kim,,,seretod2022.txt
+1,2022,paper,A GlobalPointer based Robust Approach for Information Extraction from Dialog Transcripts,Yanbo J. Wang; Sheng Chen; Hengxing Cai; Wei Wei; Kuo Yan; Zhe Sun; Hui Qin; Yuming Li; Xiaochen Cai,,,seretod2022.txt
+1,2022,paper,A Token-pair Framework for Information Extraction from Dialog Transcripts in SereTOD Challenge,Chenyue Wang; Xiangxing Kong; Mengzuo Huang; Feng Li; Jian Xing; Weidong Zhang; Wuhe Zou,,,seretod2022.txt
+1,2022,paper,Prompt Learning for Domain Adaptation in Task-Oriented Dialogue,Makesh Narsimhan Sreedhar; Christopher Parisien,,,seretod2022.txt
+1,2022,paper,Disentangling Confidence Score Distribution for Out-of-Domain Intent Detection with Energy-Based Learning,Yanan Wu; Zhiyuan Zeng; Keqing He; Yutao Mou; Pei Wang; Yuanmeng Yan; Weiran Xu,,,seretod2022.txt
+1,2022,paper,Semi-Supervised Knowledge-Grounded Pre-training for Task-Oriented Dialog Systems,Weihao Zeng; Keqing He; Zechen Wang; Dayuan Fu; Guanting Dong; Ruotong Geng; Pei Wang; Jingang Wang; Chaobo Sun; Wei Wu; Weiran Xu,,,seretod2022.txt
+1,2022,paper,CMCC: A Comprehensive and Large-Scale Human-Human Dataset for Dialogue Systems,Yi Huang; Xiaoting Wu; Si Chen; Wei Hu; Qing Zhu; Junlan Feng; Chao Deng; Zhijian Ou; Jiangjiang Zhao,,,seretod2022.txt
+1,2022,paper,State-Aware Adversarial Training for Utterance-Level Dialogue Generation,Yi Huang; Xiaoting Wu; Wei Hu; Junlan Feng; Chao Deng,,,seretod2022.txt
+1,2022,paper,Information Extraction and Human-Robot Dialogue towards Real-life Tasks A Baseline Study with the MobileCS Dataset,Hong Liu; Hao Peng; Zhijian Ou; Juanzi Li; Yi Huang; Junlan Feng,,,seretod2022.txt
+1,2022,paper,A Generative User Simulator with GPT-based Architecture and Goal State Tracking for Reinforced Multi-Domain Dialog Systems,Hong Liu; Yucheng Cai; Zhijian Ou; Yi Huang; Junlan Feng,,,seretod2022.txt
+1,2022,paper,Offline-to-Online Co-Evolutional User Simulator and Dialogue System,Dafeng Chi; Yuzheng Zhuang; Yao Mu; Bin Wang; Jianzhu Bao; Yasheng Wang; Yuhan Dong; Xin Jiang; Qun Liu; Jianye Hao,,,seretod2022.txt
+1,2022,session,Talks and panels,,,,seretod2022.txt
+1,2022,invited,Ingesting Knowledge from Diverse Sources to Open Domain Social Conversations,Dilek Hakkani-Tür,Talks and panels,,seretod2022.txt
+1,2022,invited,"Insights on the relationship between usage frequency, user proficiency, and interaction quality for a virtual assistant",Jason D. Williams,Talks and panels,,seretod2022.txt
+1,2022,invited,Responsible & Empathetic Human Robot Interactions,Pascale Fung,Talks and panels,,seretod2022.txt
+1,2022,session,Organizers,,,,seretod2022.txt
+1,2022,talk,Organizing committee,Zhijian Ou (organizer); Junlan Feng (organizer); Juanzi Li (organizer),Organizers,,seretod2022.txt

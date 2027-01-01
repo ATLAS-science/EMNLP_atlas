@@ -1,0 +1,15 @@
+# CI+NLP 2021, held with EMNLP 2021
+# source: https://aclanthology.org/volumes/2021.cinlp-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Causal Augmentation for Causal Sentence Classification | Fiona Anting Tan {Fiona Anting Tan Dblpdaexcgfd}; Devamanyu Hazarika {Devamanyu Hazarika Dblpbiixfihe}; See-Kiong Ng {See-Kiong Ng Dblpaaxfeia}; Soujanya Poria {Soujanya Poria Dblpbbgxejae}; Roger Zimmermann {Roger Zimmermann Dblphjxbeja}
+Text as Causal Mediators: Research Design for Causal Estimates of Differential Treatment of Social Groups via Language Aspects | Katherine A. Keith {Katherine A. Keith Dblpcadxidei}; Douglas Rice {Douglas Rice Dblpdacxadce}; Brendan O’Connor {Brendan O’Connor Dblpbaxbeib}
+Enhancing Model Robustness and Fairness with Causality: A Regularization Approach | Zhao Wang {Zhao Wang Dblpigxjib}; Kai Shu {Kai Shu Dblpbfdxfcgf}; Aron Culotta {Aron Culotta Dblpbhxffb}
+What Makes a Scientific Paper be Accepted for Publication? | Panagiotis Fytas {Panagiotis Fytas Dblpcjaxbcaj}; Georgios Rizos {Georgios Rizos Dblpbhixdgbc}; Lucia Specia {Lucia Specia Dblpcdxcjaa}
+Sensitivity Analysis for Causal Mediation through Text: an Application to Political Polarization | Graham Tierney {Graham Tierney Dblpcjfxiijb}; Alexander Volfovsky {Alexander Volfovsky Dblpbiaxbahc}
+A Survey of Online Hate Speech through the Causal Lens | Antigoni Founta {Antigoni Founta Dblpcbfxddhe}; Lucia Specia {Lucia Specia Dblpcdxcjaa}
+Identifying Causal Influences on Publication Trends and Behavior: A Case Study of the Computational Linguistics Community | Maria Glenski {Maria Glenski Dblpbgexgaed}; Svitlana Volkova {Svitlana Volkova Dblpbjxigaj}
+It’s quality and quantity: the effect of the amount of comments on online suicidal posts | Daniel Low {Daniel Low Dblpjaxeefe}; Kelly Zuromski {Kelly Zuromski Dblpedjxieji}; Daniel Kessler {Daniel Kessler Dblpcixcadc}; Satrajit S. Ghosh {Satrajit S. Ghosh Dblpcgxbbdja}; Matthew K. Nock {Matthew K. Nock Dblpccfxjgji}; Walter Dempsey {Walter Dempsey Dblpbcgxbgjd}
+@session Talks and panels |
+@invited Invited talk | Susan Athey {Susan Athey Dblpfjxgadc}
+@session Organizers |
+@talk Organizing committee | Amir Feder {Amir Feder Dblpcbexdgae} [organizer]; Katherine A. Keith {Katherine A. Keith Dblpcadxidei} [organizer]; Emaad Manzoor {Emaad Manzoor Dblpbhgxfbdf} [organizer]; Reid Pryzant {Reid Pryzant Dblpcafxdjig} [organizer]; Dhanya Sridhar {Dhanya Sridhar Dblpbggxbhfc} [organizer]; Zach Wood-Doughty {Zach Wood-Doughty Dblpcbexbdci} [organizer]; Jacob Eisenstein {Jacob Eisenstein Dblpicxcdaf} [organizer]; Justin Grimmer {Justin Grimmer Dblpbgfxahic} [organizer]; Roi Reichart {Roi Reichart Dblpjgxfecj} [organizer]; Molly Roberts {Molly Roberts Dblpcfjxcfdf} [organizer]; Uri Shalit {Uri Shalit Dblpihxhaej} [organizer]; Brandon Stewart {Brandon Stewart Dblpbdgxigij} [organizer]; Victor Veitch {Victor Veitch Dblpbghxfgfa} [organizer]; Diyi Yang {Diyi Yang Dblphaxbbbef} [organizer]

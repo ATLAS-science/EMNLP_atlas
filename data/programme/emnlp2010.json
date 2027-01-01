@@ -1,0 +1,892 @@
+{
+ "year": 2010,
+ "source": "https://aclanthology.org/D10-1000.pdf",
+ "read": "2027-01-01",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talk 1",
+   "chairs": [
+    "Hang Li {Hang Li Dblpidxffgayb}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Why do we call it decoding?",
+     "authors": [
+      "Kevin Knight {Kevin Knight Dblphhxbgba}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited Talk 2",
+   "chairs": [
+    "David Yarowsky {David Yarowsky Dblpcfxdiaf}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Unsupervised feature learning and Deep Learning",
+     "authors": [
+      "Andrew Ng {Andrew Ng Dblpnxandrewyng}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited Talk 3",
+   "chairs": [
+    "Ken Church {Kenneth Church Dblpcxkennethwardchurch}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Challenges in running a commercial search engine",
+     "authors": [
+      "Amit Singhal {Amit Singhal Dblpsxamitsinghal}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Syntactic Parsing and Machine Learning",
+   "chairs": [
+    "Xavier Carreras {Xavier Carreras Dblpegxebdb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On Dual Decomposition and Linear Programming Relaxations for Natural Language Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Training with Products of Latent Variable Grammars",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Utilizing Extra-Sentential Context for Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Turbo Parsers: Dependency Parsing by Approximate Variational Inference",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sentiment Analysis and Opinion Mining",
+   "chairs": [
+    "Hanna Wallach {Hanna Wallach Dblpiexdjje}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Holistic Sentiment Analysis Across Languages: Multilingual Supervised Latent Dirichlet Allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Jointly Modeling Aspects and Opinions with a MaxEnt-LDA Hybrid",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Summarizing Contrastive Viewpoints in Opinionated Text",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatically Producing Plot Unit Representations for Narrative Text",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Information Retrieval and Question Answering",
+   "chairs": [
+    "Jing Jiang {Jing Jiang Dblpgixbjheyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Handling Noisy Queries in Cross Language FAQ Retrieval",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning the Relative Usefulness of Questions in Community QA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Positional Language Models for Clinical Information Retrieval",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inducing Word Senses to Improve Web Search Result Clustering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation I",
+   "chairs": [
+    "Daniel Marcu {Daniel Marcu Dblpafxfdcg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving Translation via Targeted Paraphrasing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Soft Syntactic Constraints for Hierarchical Phrase-Based Translation Using Latent Syntactic Distributions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Hybrid Morpheme-Word Representation for Machine Translation of Morphologically Rich Languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "“Poetic” Statistical Machine Translation: Rhyme and Meter",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tagging, Chunking and Segmentation",
+   "chairs": [
+    "Sharon Goldwater {Sharon Goldwater Dblphfxfhjj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Graph-Based Semi-Supervised Learning of Structured Tagging Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Better Punctuation Prediction with Dynamic Conditional Random Fields",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Joint Training and Decoding Using Virtual Nodes for Cascaded Segmentation and Tagging Tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Crouching Dirichlet, Hidden Markov Model: Unsupervised POS Tagging with Context Local Tag Generation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Text Mining",
+   "chairs": [
+    "Hal Daumé III {Hal Daumé III Dblphhxcifg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving Gender Classification of Blog Authors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Negative Training Data Can be Harmful to Text Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling Organization in Student Essays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating Models of Latent Document Semantics in the Presence of OCR Errors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning for NLP",
+   "chairs": [
+    "Noah Smith {Noah A. Smith Dblpjaxfcae}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Translingual Document Representations from Discriminative Projections",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Storing the Web in Memory: Space Efficient Language Models with Constant Time Retrieval",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Incremental Decoding for Tree-to-String Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling Perspective Using Adaptor Grammars",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Semantics",
+   "chairs": [
+    "Mark Steedman {Mark Steedman Dblpsxmarksteedman}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Predicting the Semantic Compositionality of Prefix Verbs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Joint Inference for Bilingual Semantic Role Labeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Discovery of Manner Relations and its Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tense Sense Disambiguation: A New Syntactic Polysemy Task",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Information Extraction",
+   "chairs": [
+    "Ellen Riloff {Ellen Riloff Dblprxeriloff}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving Mention Detection Robustness to Noisy Input",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clustering-Based Stratified Seed Sampling for Semi-Supervised Relation Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Discovery of Negative Categories in Lexicon Bootstrapping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Keyphrase Extraction via Topic Decomposition",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Discourse and Dialog",
+   "chairs": [
+    "Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Incorporating Content Structure into Text Analysis Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Conversation Structure in Unsupervised Topic Segmentation for Emails",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Semi-Supervised Approach to Improve Classification of Infrequent Discourse Relations Using Feature Vector Extension",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Game-Theoretic Approach to Generating Spatial Descriptions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation II",
+   "chairs": [
+    "Chris Quirk {Chris Quirk Dblpgdxhbid}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Facilitating Translation Using Source Language Paraphrase Lattices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mining Name Translations from Entity Graph Mapping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-Isomorphic Forest Pair Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discriminative Instance Weighting for Domain Adaptation in Statistical Machine Translation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "NLP Applications",
+   "chairs": [
+    "Manabu Okumura {Manabu Okumura Dblphjxbcf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "NLP on Spoken Documents Without ASR",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fusing Eye Gaze with Speech Recognition Hypotheses to Resolve Exophoric References in Situated Dialogue",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Document Summarization Using A* Search and Discriminative Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Multi-Pass Sieve for Coreference Resolution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Natural Language Generation",
+   "chairs": [
+    "Dragomir Radev {Dragomir Radev Dblprxdragomirrradev}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Simple Domain-Independent Probabilistic Approach to Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Title Generation with Quasi-Synchronous Grammar",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Analysis of Rhythmic Poetry with Applications to Generation and Translation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation III",
+   "chairs": [
+    "David Chiang {David Chiang Dblpijxcddyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Discriminative Word Alignment with a Function Word Reordering Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchical Phrase-Based Translation Grammars Extracted from Alignment Posterior Probabilities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maximum Entropy Based Phrase Reordering for Hierarchical Phrase-Based Translation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Language Resources",
+   "chairs": [
+    "Benjamin Tsou {Benjamin Tsou Dblpedfxggjb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Further Meta-Evaluation of Broad-Coverage Surface Realization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Two Decades of Unsupervised POS Induction: How Far Have We Come?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "We’re Not in Kansas Anymore: Detecting Domain Changes in Streams",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Spotlights",
+   "chairs": [
+    "Jason Eisner {Jason Eisner Dblpdhxdcgd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Fast Fertility Hidden Markov Model for Word Alignment Using MCMC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimum Error Rate Training by Sampling the Translation Lattice",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Statistical Machine Translation with a Factorized Grammar",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discriminative Sample Selection for Statistical Machine Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Effects of Empty Categories on Machine Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SCFG Decoding Without Binarization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Example-Based Paraphrasing for Improved Phrase-Based Statistical Machine Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining Unsupervised and Supervised Alignments for MT: An Empirical Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Top-Down Nearly-Context-Sensitive Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved Fully Unsupervised Parsing with Zoomed Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Parse Selection for HPSG",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Uptraining for Accurate Deterministic Question Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Unified Framework for Scope Learning via Simplified Shallow Semantic Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A New Approach to Lexical Disambiguation of Arabic Text",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What a Parser Can Learn from a Semantic Role Labeler and Vice Versa",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Word Sense Induction & Disambiguation Using Hierarchical Random Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Conversation Entailment: An Empirical Investigation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Necessity of Combining Adaptation Methods",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Training Continuous Space Language Models: Some Practical Issues",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Spotlights",
+   "chairs": [
+    "Andrew McCallum {Andrew McCallum Dblpmxandrewmccallum}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Enhancing Domain Portability of Chinese Segmentation Model Using Chi-Square Statistics and Bootstrapping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Latent-Descriptor Clustering for Unsupervised POS Induction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Probabilistic Morphological Analyzer for Syriac",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lessons Learned in Part-of-Speech Tagging of Conversational Speech",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient Algorithm for Unsupervised Word Segmentation with Branching Entropy and MDL",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fast Decoder for Joint Word Segmentation and POS-Tagging Using a Single Discriminative Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simple Type-Level Unsupervised POS Tagging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Classifying Dialogue Acts in One-on-One Live Chats",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resolving Event Noun Phrases to Their Verbal Mentions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Tree Kernel-Based Unified Framework for Chinese Zero Anaphora Resolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Comma Insertion for Japanese Text Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Unknown Word Techniques to Learn Known Words",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "WikiWars: A New Corpus for Research on Temporal Expressions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PEM: A Paraphrase Evaluation Metric Exploiting Parallel Texts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Assessing Phrase-Based Translation Models with Oracle Decoding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Evaluation of Translation Quality for Distant Language Pairs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Approach of Generating Personalized Views from Normalized Electronic Dictionaries : A Practical Experiment on Arabic Language",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generating Confusion Sets for Context-Sensitive Error Correction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Spotlights",
+   "chairs": [
+    "Philip Resnik {Philip Resnik Dblppxphilipresnik}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Confidence in Structured-Prediction Using Confidence-Weighted Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating the Impact of Alternative Dependency Graph Encodings on Solving Event Extraction Tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enhancing Mention Detection Using Projection via Aligned Corpora",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Domain Adaptation of Rule-Based Annotators for Named-Entity Recognition Tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Collective Cross-Document Relation Extraction Without Labelled Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Detection and Classification of Social Events",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extracting Opinion Targets in a Single and Cross-Domain Setting with Conditional Random Fields",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Level Structured Models for Document-Level Sentiment Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cross Language Text Classification by Model Translation and Semi-Supervised Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SRL-Based Verb Selection for ESL",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Context Comparison of Bursty Events in Web Search and Online Media",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning First-Order Horn Clauses from Web Text",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constraints Based Taxonomic Relation Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Semi-Supervised Method to Learn and Construct Taxonomies Using the Web",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Function-Based Question Classification for General QA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Recurrent Event Queries for Web Search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Staying Informed: Supervised and Semi-Supervised Multi-View Topical Analysis of Ideological Perspective",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Word-Based Dialect Identification with Georeferenced Rules",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster session and Reception",
+   "chairs": [
+    "Ken Church {Kenneth Church Dblpcxkennethwardchurch}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Lexical Semantics",
+   "chairs": [
+    "Kristina Toutanova {Kristina Toutanova Dblpcfxbfca}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Measuring Distributional Similarity in Context",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Mixture Model with Sharing for Lexical Semantics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nouns are Vectors, Adjectives are Matrices: Representing Adjective-Noun Constructions in Semantic Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Practical Linguistic Steganography Using Contextual Synonym Substitution and Vertex Colour Coding",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Syntactic Parsing and Grammar Induction",
+   "chairs": [
+    "Chris Manning {Chris Manning Dblpjcxgcci}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Unsupervised Induction of Tree Substitution Grammars for Dependency Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "It Depends on the Translation: Unsupervised Dependency Parsing via Word Alignment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inducing Probabilistic CCG Grammars from Logical Form with Higher-Order Unification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Universal Linguistic Knowledge to Guide Grammar Induction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "NLP for the Web",
+   "chairs": [
+    "Jianyun Nie {Jian-Yun Nie Dblpnxjianyunnie}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "What’s with the Attitude? Identifying Sentences with Attitude in Online Discussions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hashing-Based Approaches to Spelling Correction of Personal Names",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Identifying Functional Relations in Web Text",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Latent Variable Model for Geographic Lexical Variation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Plenary Session: Fred Jelinek Best Paper Award",
+   "chairs": [
+    "Bob Moore {Bob Moore Dblpgixcffd}",
+    "Jason Eisner {Jason Eisner Dblpdhxdcgd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dual Decomposition for Parsing with Non-Projective Head Automata",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpafxfdcg": "05/5326",
+  "Dblpcfxbfca": "25/1520",
+  "Dblpcfxdiaf": "25/3805",
+  "Dblpcxkennethwardchurch": "c/KennethWardChurch",
+  "Dblpdhxdcgd": "37/3263",
+  "Dblpedfxggjb": "435/6691",
+  "Dblpegxebdb": "46/4131",
+  "Dblpgdxhbid": "63/7183",
+  "Dblpgixbjheyb": "68/1974-1",
+  "Dblpgixcffd": "68/2553",
+  "Dblphfxfhjj": "75/5799",
+  "Dblphhxbgba": "77/1610",
+  "Dblphhxcifg": "77/2856",
+  "Dblphjxbcf": "79/125",
+  "Dblpidxffgayb": "83/5560-1",
+  "Dblpiexdjje": "84/3994",
+  "Dblpijxcddyb": "89/233-1",
+  "Dblpjaxfcae": "90/5204",
+  "Dblpjcxgcci": "92/6228",
+  "Dblpmxandrewmccallum": "m/AndrewMcCallum",
+  "Dblpmxradamihalcea": "m/RadaMihalcea",
+  "Dblpnxandrewyng": "n/AndrewYNg",
+  "Dblpnxjianyunnie": "n/JianYunNie",
+  "Dblppxphilipresnik": "p/PhilipResnik",
+  "Dblprxdragomirrradev": "r/DragomirRRadev",
+  "Dblprxeriloff": "r/ERiloff",
+  "Dblpsxamitsinghal": "s/AmitSinghal",
+  "Dblpsxmarksteedman": "s/MarkSteedman"
+ }
+}

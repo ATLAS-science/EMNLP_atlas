@@ -1,0 +1,75 @@
+# BabyLM 2026, held with EMNLP 2026
+# source: https://aclanthology.org/volumes/2026.babylm-main/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Halved CLM Exposure Mitigates Late-Training Degradation in Small Recurrent Language Models | Yash Maheshwari
+Sentence-Level Foresight in Small Language Models: A Diagnostic Study of Learning Signals and Calibration | Ahmet Rıfat Öztürk; Yağız Ekrem Dalar; Nedim Mutlu Sezer; Feyzi Arda Salihoğlu; Ömer Faruk Aksoy
+Hard-Wiring the Induction Head: The Surprising Effectiveness of Copy Mechanisms in Data-Efficient Language Modelling | Josh Taylor {Josh Taylor Dblpdjgxejed}
+HydraLLM: Adaptive Width Slicing for Elastic Text and Vision-Language Models | Oscar Kemme {Oscar Kemme Dblpefaxdhdb}; Janek Haberer {Janek Haberer Dblpdegxabbi}; Ali Hojjat {Ali Hojjat Dblpdaixahja}; Olaf Landsiedel {Olaf Landsiedel Dblpchxeib}
+Can Child Language Acquisition be Modeled by Linear Causal or Bidirectional Masked Models Trained on Child-Directed Input?: A Comparison of Baby Language Models and Children in Acquiring Wanna Contraction | Haerim Hwang {Haerim Hwang Dblpdiaxjjfi}
+Does Typological Distance Affect Cross-lingual Transfer? | Pengfei Ren {Pengfei Ren Dblpdbxbagbayb}
+What Survives the BabyLM Budget? A Controlled Study of Token Mixers and Generative Objectives | Filipe Laitenberger {Filipe Laitenberger Dblpecaxabjd}; Patrick Haller {Patrick Haller Dblpdacxedjeyc}; Jonas Golde {Jonas Golde Dblpdccxiabc}; Alan Akbik {Alan Akbik Dblpbchxabji}
+Do Association-Reweighted BPE Merge Rules Help Data-Efficient Language Modeling? | Zy Li {Zy Li Dblpdibxdfhc}; Phu Han; Trinh Tran {Trinh Tran Dblpdbaxddhc}; Lam Duong; Andrew Fang {Andrew Fang Dblpdjaxcfhc}
+Retrieval Without Relevance: Prompt Dependence in Small Machine Translation Models | Heesu Kim {Heesu Kim Dblpbijxijaf}; Shota Sato {Shota Sato Dblpibxjcdd}; Mamoru Komachi {Mamoru Komachi Dblpiixcedd}
+When Does Depth Recursion Pay? A Parameter-Matched Study of Weight-Tied Hybrid Transformers on 100M Unique Words | Aditya Sasidhar
+Parameter Golf: What Really Works? | Prashanna Mani Paudel {Prashanna Mani Paudel Dblpeecxfgid}; Shivanand Venkanna Sheshappanavar {Shivanand Venkanna Sheshappanavar Dblpchbxhbeg}
+Prosodic Structure as a Critical Component in Phonemic Language Modelling at BabyLM Scale | Bill K. S. Ku {Bill K. S. Ku Dblpefaxechg}; Janet B. Pierrehumbert {Janet B. Pierrehumbert Dblpgaxfibe}
+Augustinian BabyLM: What Ostensive Definition Can and Cannot Teach a Small Language Model | Lisa Bylinina {Lisa Bylinina Dblpbbgxejhf}
+How Far Is the Training Corpus from Real Infant Input? Auditing BabyLM Against Day-Long Home Recordings, and What an Age-of-Acquisition Curriculum Does Not Buy | Imrul Huda
+Linguistically Inspired Multilingual Pre-Pretraining | Masato Mita {Masato Mita Dblpcbdxbbid}; Max Müller-Eberstein {Max Müller-Eberstein Dblpdabxjehh}; Misaki Yamaguchi; Yohei Oseki {Yohei Oseki Dblpcejxgiic}
+BPE vs. Morphology-Aware Tokenization: A Case Study on Arabic Language Modeling at BabyLM Scale | Mohamed Badawy {Mohamed Badawy Dblpcjfxidhe}; Marion Di Marco {Marion Di Marco Dblpgaxibfe}; Alexander Fraser {Alexander Fraser Dblpbefxidhh}
+Structural priors for data-efficient language learning | Yana Veitsman {Yana Veitsman Dblpdhixbdja}; Jonas Mayer Martins {Jonas Mayer Martins Dblpebhxjbgi}; Jonathan Lautenschlager {Jonathan Lautenschlager Dblpdaexahie}; Lisa Beinborn {Lisa Beinborn Dblpbfexicbg}
+Arabic BabyLM: Effects of Diglossia and Tokenisation | Mozafar Haider; Burcu Can {Burcu Can Dblpicxieca}
+Repetition Without Exclusivity: Scale Sensitivity of Referential Mechanisms in Child-Scale Language Models | Jon-Paul Cacioli {Jon-Paul Cacioli Dblpedcxfdbh}
+Reading Acquisition Order out of BabyLM Representations: Child-Scale Training Produces Developmentally Aligned Semantic Spaces | Chenyi Ding; Zachary Nicholas Houghton {Zachary Nicholas Houghton Dblpdhexbhba}; Masoud Jasbi {Masoud Jasbi Dblpcbcxeeeh}
+Relational Attention for Data-Efficient Language Modeling | Adrian Brasoveanu {Adrian Brasoveanu Dblpdcxbahh}; Ece Takmaz {Ece Takmaz Dblpcdjxeicg}; Jakub Dotlacil {Jakub Dotlacil Dblpbgxiifa}
+Can Translation Bridge the Data Gap for Low-Resource Languages? A Case Study of Hindi and Telugu | Venkata Naga Sai Vishnu Rohit Pulipaka {Venkata Naga Sai Vishnu Rohit Pulipaka Dblpeecxjfgi}; Libby Barak {Libby Barak Dblpacxibfj}
+Causal, Hybrid, and Ternary Transformers under a Restricted Data Budget | Arnav Srivastav {Arnav Srivastav Dblpeefxcidf}
+Can Randomly Permuting the LM Decoding Order Boost Data-Efficiency? | Max Ploner {Max Ploner Dblpdhbxdchi}; Alan Akbik {Alan Akbik Dblpbchxabji}
+When the Weakest Language Keeps Moving: ARMOR-DP for Multilingual BabyLM | Hanyu Liao {Hanyu Liao Dblpbbjxghbj}; Yijing Chen {Yijing Chen Dblpbeexeabh}; Tao Ji {Tao Ji Dblphgxbhhe}
+Cross-Linguistic Effects in Bilingual Phoneme BabyLMs | Nikitas Theodoropoulos {Nikitas Theodoropoulos Dblpdbjxgiaf}; Maria Lymperaiou {Maria Lymperaiou Dblpdcjxeffc}; Giorgos Filandrianos {Giorgos Filandrianos Dblpcjaxffdd}
+TinyLibrary: Do Age-Graded Curricula Help Small Vision-Language Models? | Dheeraj Varghese {Dheeraj Varghese Dblpebcxicee}
+Not All Irregularity Is Equal: Causally Isolating a Rare Failure Mode in Japanese Morphological Inflection | Wen Zhang {Wen Zhang Dblpedxcdgi}
+TRLM: Shared-Weight Recursive Reasoning for Non-Autoregressive Language Generation | Doğa Oytaç
+Right Tool, Right Job: Native-Language Evaluation, Tokenizer Sensitivity, and Methodological Findings from a French-Only BabyLM | Adam Zachary Wasserman {Adam Zachary Wasserman Dblpeehxbddg}; David Beauchemin {David Beauchemin Dblpcffxfcgj}
+What Helped with Huge Data Hurt with Small Data: Standardization, Representational Geometry, and Data Scale | Catherine Finegan-Dollak {Catherine Finegan-Dollak Dblpbggxbhge}
+Compact Multilingual Pre-training under the BabyLM 100M-Word Budget with Regex-Guided Tokenization and Attention Residuals | Yihan Liu {Yihan Liu Dblpbjbxfcdd}; Tongjing Zhang {Tongjing Zhang Dblpdhhxecgb}; Pierre Nugues {Pierre Nugues Dblpgdxcgef}
+Different Corpora, Different Skills? A Paired Study of Small Language Models | Edoardo Vaira; Georgios Chavales; Pierre Nugues {Pierre Nugues Dblpgdxcgef}
+Modeling the Developmental Shift in Telicity Acquisition | Ellie Xia {Ellie Xia Dblpeehxbida}; Parisa Kordjamshidi {Parisa Kordjamshidi Dblphdxdecd}; Alan Hezao Ke {Alan Hezao Ke Dblpeehxbidc}
+Measuring Form and Function in Language Models | Hector Javier Vazquez Martinez {Hector Javier Vazquez Martinez Dblpdfjxghbh}; Charles Yang {Charles Yang Dblpebaxgaef}
+Stories for the Win: Creating and Evaluating a Synthetic Dutch Children’s Storytelling Dataset | Sabijn Perdijk; Gijs Wijnholds {Gijs Wijnholds Dblpcbaxccig}; Suzan Verberne {Suzan Verberne Dblpigxfajf}; Max J. van Duijn {Max J. van Duijn Dblpcfbxdfcj}
+Findings of the Fourth BabyLM Challenge & Workshop: Going Beyond English | Leshem Choshen {Leshem Choshen Dblpcbixfcdh}; Ryan Cotterell {Ryan Cotterell Dblpbegxedgb}; Mustafa Omer Gul {Mustafa Omer Gul Dblpdbixdbdc}; Jaap Jumelet {Jaap Jumelet Dblpccfxhhbb}; Tal Linzen {Tal Linzen Dblpbgjxdedi}; Aaron Mueller {Aaron Mueller Dblpceixhjej}; Suchir Salhan {Suchir Salhan Dblpdjbxgjdh}; Raj Sanjay Shah {Raj Sanjay Shah Dblpcgcxaiag}; Alex Warstadt {Alex Warstadt Dblpccaxfcib}; Ethan Gotlieb Wilcox {Ethan Gotlieb Wilcox Dblpcchxdfaf}
+Exploring Auxiliary Objectives through Multi-Task Learning for Small-Data Language Model Pretraining: A BabyLM 2026 Submission | Alonso Palomino {Alonso Palomino Dblpddbxcefh}
+MoEP+: Enhancing Modular Expert Paths for Data-Efficient Language Modeling | Noor Eidirhn Mustafa {Noor Eidirhn Mustafa Dblpdfxbaabi}; Valdemar Melkersson; Pierre Nugues {Pierre Nugues Dblpgdxcgef}
+Four Kilobytes of Memory: A 10M-Parameter Fixed-State Recurrent LM for BabyLM Strict-Small | Sam Furr
+Weight-Tied Looped Depth for Data-Constrained Pretraining | Sebastian Miles
+OLMo2 with Hybrid MLM-CLM Training for the BabyLM 2026 Multilingual Challenge | Zichao Wei {Zichao Wei Dblpcebxeifh}
+Loop Before You Leap: What Recurrent Depth Can and Cannot Buy in Data-Limited Pretraining | Daichi Hotta; Yohei Kobashi {Yohei Kobashi Dblpebjxiahg}; Takeshi Kojima {Takeshi Kojima Dblpebxbeei}; Yusuke Iwasawa {Yusuke Iwasawa Dblpbbhxhdhh}; Yutaka Matsuo {Yutaka Matsuo Dblpmxymatsuo}
+URCHIN: A Horizontal Spiking Language Model for Data-Constrained Pretraining | Po-Han Chiang {Po-Han Chiang Dblpbfixehje}
+The Impact of Preference Optimization Data Selection: Teaching Practical Life Skills to BabyLM | Barbora Štěpánková {Barbora Štěpánková Dblpcggxajgg}; Vojtěch Lanz {Vojtěch Lanz Dblpdfjxfeed}; Jakub Szymanik {Jakub Szymanik Dblpeaxehdi}
+Subword Segmental BabyLMs: Learning to Tokenise for Sample-Efficient Pretraining | Francois Meyer {Francois Meyer Dblpcdbxfbaa}
+Optimizing Multilingual BabyLM: The Roles of Tokenization, Data Packing, and Curriculum Learning | Fuming Yang {Fuming Yang Dblpcgaxbjeg}; Kai-hao Yang {Kai-hao Yang Dblpccaxbafe}; Hsuan Lien; Lukas Edman {Lukas Edman Dblpcehxgfbe}; Alexander Fraser {Alexander Fraser Dblpbefxidhh}
+Pairing Original Text with Meaning-Preserving Rewrites for Sample-Efficient Small-Data Language Model Pretraining | Shaoxiang Wu {Shaoxiang Wu Dblpdeixfiab}; Alexander Fraser {Alexander Fraser Dblpbefxidhh}; Lukas Edman {Lukas Edman Dblpcehxgfbe}
+Qwenfant: Train Big Character-level BabyLMs on Concise Parallel Text | Lukas Edman {Lukas Edman Dblpcehxgfbe}; Alexander Fraser {Alexander Fraser Dblpbefxidhh}
+Does a Data2vec Auxiliary Help Small Masked Language Models? A BabyLM-2026 Strict-Small Study | Martin Benedikt {Martin Benedikt Dblpbfaxbcge}; Ivan Dostál; Robin Klubarski
+Recursive Transformers for BabyLM 2026 | Serdar Gülbahar {Serdar Gülbahar Dblpeefxfgac}; Alexander Fraser {Alexander Fraser Dblpbefxidhh}; Lukas Edman {Lukas Edman Dblpcehxgfbe}
+Spend the Wasted Epochs: Preference Post-Training from the Saturation Checkpoint for Sample-Efficient Language Modeling | Ujjwal Mishra {Ujjwal Mishra Dblpecfxcdhi}; Sudipta Roy {Sudipta Roy Dblpdajxeaai}
+Exploring Linguistic Parameters in LMs | Cristiano Chesi {Cristiano Chesi Dblpjaxeihi}; Achille Fusco {Achille Fusco Dblpdjdxdfdh}; Albina Mukusheva; Guido Formichi {Guido Formichi Dblpecfxcibd}; Sarah Rossi {Sarah Rossi Dblpdjdxjdcf}; Hanna B. Cygan {Hanna B. Cygan Dblpeadxjjae}; Tommaso Sgrizzi {Tommaso Sgrizzi Dblpdjdxjgfb}; Asya Zanollo {Asya Zanollo Dblpdgcxajie}
+Scaling Compute Instead of Parameters: Exploring Iterative Transformers for Data-Efficient Language Modeling | Wiktor Kamzela {Wiktor Kamzela Dblpebcxieja}; Ondrej Dusek {Ondrej Dusek Dblpbcgxihdj}; Mateusz Lango {Mateusz Lango Dblpbiaxaafj}
+Learning from Correction: Data-Efficient Language Model Training Through Adaptive Teacher-Model Feedback | Sadri Islam {Sadri Islam Dblpebaxeice}; Tagore Rao Kosireddy {Tagore Rao Kosireddy Dblpdjaxbjah}; Kevin Li {Kevin Li Dblpgixbbjf}; Dylan Gaines {Dylan Gaines Dblpcbhxjfcf}
+Miss Universal Grammar: Pretraining BabyLMs with Linguistic and Non-Linguistic Sources | Erika Varis Doggett {Erika Varis Doggett Dblpcegxecdd}; Mary Kennedy {Mary Kennedy Dblpabxhdgf}
+From Puzzle-Solver to Language Model: Recurrent Inductive Bias, Data Scale, and Benchmark Validity in BabyLM | Patrick Haller {Patrick Haller Dblpdacxedjeyc}; Filipe Laitenberger {Filipe Laitenberger Dblpecaxabjd}; Jonas Golde {Jonas Golde Dblpdccxiabc}; Alan Akbik {Alan Akbik Dblpbchxabji}
+Language Allocation and Targeted Data Design for a Multilingual BabyLM | Naoki Mori {Naoki Mori Dblpgbxedej}; Seiji Kyo; Koki Goda
+Feeding BabyLMs Macaroni: Code-Switching Curricula Cause Cross-Lingual Convergence | Dries Rooryck {Dries Rooryck Dblpeehxfcfj}; Alexander Dazhen Cai {Alexander Dazhen Cai Dblpeebxdcbg}; Yonatan Belinkov {Yonatan Belinkov Dblpbdgxihaf}; David Alvarez-Melis {David Alvarez-Melis Dblpbgixicff}; Kianté Brantley {Kianté Brantley Dblpcafxchga}
+XpertGPT: Multi-Scale Sparse Expert Routing for Data-Constrained Language Modeling | Soham Jain; Harsh Singh {Harsh Singh Dblpdexifba}; Divija Dewan; Atul Dev {Atul Dev Dblpeeexfaea}
+BabyConceptLM: Exploring Dynamic Concept Computation under Restricted Language Exposure | Yizhe Xu {Yizhe Xu Dblpcaexehef}; Ming Song {Ming Song Dblpcdxgbbh}; Danni He {Danni He Dblpcegxcgef}; Jianghao Liu {Jianghao Liu Dblpebfxgjaj}; Yitong Wang {Yitong Wang Dblpfixbbb}; Qing Cai {Qing Cai Dblpjdxfidg}
+Introducing Code-Switched Contexts to Cognitively-Inspired Bilingual Model Training | Zhuojing Huang {Zhuojing Huang Dblpedhxcheg}; Luise Pohlmann {Luise Pohlmann Dblpeejxgfff}; Lisa Beinborn {Lisa Beinborn Dblpbfexicbg}
+BabySteps at BabyLM 2026: Stronger Optimization and Causal Baselines for Data-Constrained Pretraining | Siddhi Satheesh; Jorge C Murillo; Yubei Chen {Yubei Chen Dblpdaxbaage}
+Learning What Can Combine and What Can Substitute: Relational Inductive Biases for BabyLM Pretraining | Yuwei Yang {Yuwei Yang Dblpbccxaefi}; Shihao Pu {Shihao Pu Dblpecfxdhdi}; Gefei Feng {Gefei Feng Dblpfexjhaf}; Yiming Yang
+Domain-Based Routing in Mixture-of-Experts Models for BabyLMs | Jeremias Bohn {Jeremias Bohn Dblpdabxiadh}; Sebastian Feiertag; Nicolas Raube {Nicolas Raube Dblpechxbcij}; Emil Schwenger {Emil Schwenger Dblpechxhebe}; Georg Groh {Georg Groh Dblpajxfddf}
+Dense Supervision, Gentle Decay: Curriculum-Guided Rebalancing of ELECTRA-Style RTD and MLM for Small-Data Pretraining | Aftab Hossain Mikat; Tamjid Hasan Fahim {Tamjid Hasan Fahim Dblpefaxcbch}
+Tokens of Meaning: Semantically-Informed Morphological Tokenization in Low-Resource Language Modeling | Juan Diego Rodriguez {Juan Diego Rodriguez Dblpcgfxefeh}
+What Does Input-Dependent Depth Routing Buy in Data-Limited Language Modeling? | Yupei Wang {Yupei Wang Dblpcaixebec}
+Language Exposure Matters: Distribution and Order in Multilingual BabyLM Pre-training | JiWoo Hwang {JiWoo Hwang Dblpefaxdgcg}; Lukas Edman {Lukas Edman Dblpcehxgfbe}; Alexander Fraser {Alexander Fraser Dblpbefxidhh}
+Looped GPT-BERT: Trading Parameters for Computation in Small Language Modeling | Tingshuo Fan {Tingshuo Fan Dblpecaxdhgi}; Hongtao Mu {Hongtao Mu Dblpeegxhige}; Tianyu Zhou {Tianyu Zhou Dblpbdjxiajc}; Hansen Liu {Hansen Liu Dblpcjcxjjhg}; Tao Ji {Tao Ji Dblphgxbhhe}
+@session Organizers |
+@talk Organizing committee | Leshem Choshen {Leshem Choshen Dblpcbixfcdh} [organizer]; Ryan Cotterell {Ryan Cotterell Dblpbegxedgb} [organizer]; Mustafa Omer Gul {Mustafa Omer Gul Dblpdbixdbdc} [organizer]; Jaap Jumelet {Jaap Jumelet Dblpccfxhhbb} [organizer]; Tal Linzen {Tal Linzen Dblpbgjxdedi} [organizer]; Aaron Mueller {Aaron Mueller Dblpceixhjej} [organizer]; Suchir Salhan {Suchir Salhan Dblpdjbxgjdh} [organizer]; Raj Sanjay Shah {Raj Sanjay Shah Dblpcgcxaiag} [organizer]; Alex Warstadt {Alex Warstadt Dblpccaxfcib} [organizer]; Ethan Gotlieb Wilcox {Ethan Gotlieb Wilcox Dblpcchxdfaf} [organizer]

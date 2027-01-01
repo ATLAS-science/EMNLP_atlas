@@ -1,0 +1,27 @@
+# GenBench 2023, held with EMNLP 2023
+# source: https://aclanthology.org/volumes/2023.genbench-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+90% F1 Score in Relation Triple Extraction: Is it Real? | Pratik Saini {Pratik Saini Dblpcbgxjbfd}; Samiran Pal {Samiran Pal Dblpdaaxjebb}; Tapas Nayak {Tapas Nayak Dblpbiexiidd}; Indrajit Bhattacharya {Indrajit Bhattacharya Dblpbxindrajitbhattacharya}
+GenCodeSearchNet: A Benchmark Test Suite for Evaluating Generalization in Programming Language Understanding | Andor Diera {Andor Diera Dblpdbixbbhi}; Abdelhalim Dahou {Abdelhalim Dahou Dblpdbbxfhig}; Lukas Galke {Lukas Galke Dblpcaaxhida}; Fabian Karl {Fabian Karl Dblpcdjxgechyb}; Florian Sihler {Florian Sihler Dblpdacxegec}; Ansgar Scherp {Ansgar Scherp Dblpagxcdia}
+Adapt and Decompose: Efficient Generalization of Text-to-SQL via Domain Adapted Least-To-Most Prompting | Aseem Arora {Aseem Arora Dblpddbxbafj}; Shabbirhussain Bhaisaheb {Shabbirhussain Bhaisaheb Dblpdegxabdh}; Harshit Nigam {Harshit Nigam Dblpdfexgbbd}; Manasi Patwardhan {Manasi Patwardhan Dblpbhhxhdbf}; Lovekesh Vig {Lovekesh Vig Dblpbgxeffj}; Gautam Shroff {Gautam Shroff Dblpfexdcgf}
+Evaluating Neural Language Models as Cognitive Models of Language Acquisition | Héctor Javier Vázquez Martínez {Héctor Javier Vázquez Martínez Dblpdfjxghbh}; Annika Heuser {Annika Heuser Dblpdfjxghcf}; Charles Yang {Charles Yang Dblpejxbfbe}; Jordan Kodner {Jordan Kodner Dblpcbcxedei}
+Robust Code Summarization | Debanjan Mondal {Debanjan Mondal Dblpcfdxaffa}; Abhilasha Lodha {Abhilasha Lodha Dblpdfjxehgg}; Ankita Sahoo {Ankita Sahoo Dblpdfjxeffg}; Beena Kumari {Beena Kumari Dblpbffxfigb}
+Temporal Generalizability in Multimodal Misinformation Detection | Nataliya Stepanova {Nataliya Stepanova Dblpeehxbiha}; Björn Ross {Björn Ross Dblpbjexcefd}
+Robust Generalization Strategies for Morpheme Glossing in an Endangered Language Documentation Context | Michael Ginn {Michael Ginn Dblpdeexbjca}; Alexis Palmer {Alexis Palmer Dblpbhxbeje}
+Walking a Tightrope – Evaluating Large Language Models in High-Risk Domains | Chia-Chien Hung {Chia-Chien Hung Dblpdaexdbdi}; Wiem Ben Rim {Wiem Ben Rim Dblpciaxihgj}; Lindsay Frost {Lindsay Frost Dblpbgaxabbj}; Lars Bruckner {Lars Bruckner Dblpgixfgih}; Carolin Lawrence {Carolin Lawrence Dblpbjbxgafg}
+Latent Feature-based Data Splits to Improve Generalisation Evaluation: A Hate Speech Detection Case Study | Maike Züfle {Maike Züfle Dblpdffxffjb}; Verna Dankers {Verna Dankers Dblpcecxhhbb}; Ivan Titov {Ivan Titov Dblpaixfdjbyb}
+Syntax-Guided Transformers: Elevating Compositional Generalization and Grounding in Multimodal Environments | Danial Kamali {Danial Kamali Dblpdbexhabi}; Parisa Kordjamshidi {Parisa Kordjamshidi Dblphdxdecd}
+mSCAN: A Dataset for Multilingual Compositional Generalisation Evaluation | Amélie Reymond {Amélie Reymond Dblpdhixfhdh}; Shane Steinert-Threlkeld {Shane Steinert-Threlkeld Dblpaixbadha}
+Inductive Bias Is in the Eye of the Beholder | Michael Wilson; Robert Frank
+Blackbird Language Matrices Tasks for Generalization | Paola Merlo {Paola Merlo Dblpjexcjah}; Chunyang Jiang {Chunyang Jiang Dblpccexffgb}; Giuseppe Samo {Giuseppe Samo Dblpcjixcgbd}; Vivi Nastase {Vivi Nastase Dblpafxccja}
+In-Context Learning for Text Classification with Many Labels | Aristides Milios {Aristides Milios Dblpcgaxgagb}; Siva Reddy {Siva Reddy Dblpgexibfd}; Dzmitry Bahdanau {Dzmitry Bahdanau Dblpbfbxgfae}
+GQG: Generalized Quantifier Generalization - A Dataset for Evaluating Quantifier Semantics Understanding in Language Models | Leroy Zhifei Wang {Leroy Zhifei Wang Dblpdbcxeeej}; Shane Steinert-Threlkeld {Shane Steinert-Threlkeld Dblpaixbadha}
+Cross-Lingual Data Augmentation For Thai Question-Answering | Parinthapat Pengpun {Parinthapat Pengpun Dblpdifxjffd}; Can Udomcharoenchaikit {Can Udomcharoenchaikit Dblpcbdxfahf}; Weerayut Buaphet {Weerayut Buaphet Dblpdcaxfgff}; Peerat Limkonchotiwat {Peerat Limkonchotiwat Dblpchixicee}
+On using distribution-based compositionality assessment to evaluate compositional generalisation in machine translation | Anssi Moisio {Anssi Moisio Dblpdbhxbbgj}; Mathias Creutz {Mathias Creutz Dblpfbxbbej}; Mikko Kurimo {Mikko Kurimo Dblpkxmikkokurimo}
+Shifted PAUQ: Distribution shift in text-to-SQL | Oleg Somov {Oleg Somov Dblpddjxddhf}; Elena Tutubalina {Elena Tutubalina Dblpbfdxfffe}
+@session Talks and panels |
+@invited Invited talk | Anna Rogers {Anna Rogers Dblpcadxjegc}
+@invited Invited talk | Adina Williams {Adina Williams Dblpbjjxcbae}
+@invited Invited talk | Tatsunori Hashimoto {Tatsunori Hashimoto Dblpggxhcdc}
+@session Organizers |
+@talk Organizing committee | Dieuwke Hupkes {Dieuwke Hupkes Dblpbiexiidi} [organizer]; Verna Dankers {Verna Dankers Dblpcecxhhbb} [organizer]; Khuyagbaatar Batsuren {Khuyagbaatar Batsuren Dblpbfhxhgcd} [organizer]; Koustuv Sinha {Koustuv Sinha Dblpcbaxaija} [organizer]; Amirhossein Kazemnejad {Amirhossein Kazemnejad Dblpcgixbagh} [organizer]; Christos Christodoulopoulos {Christos Christodoulopoulos Dblpicxbjag} [organizer]; Ryan Cotterell {Ryan Cotterell Dblpbegxedgb} [organizer]; Elia Bruni {Elia Bruni Dblpbixbbaae} [organizer]

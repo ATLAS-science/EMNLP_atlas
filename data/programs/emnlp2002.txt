@@ -1,0 +1,65 @@
+# EMNLP 2002
+# source: https://aclanthology.org/events/emnlp-2002/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2027-01-01)
+# the ids of the authors: https://dblp.org/db/conf/emnlp/ (dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# front matter, left out: Front Matter
+# programme: https://ufal.mff.cuni.cz/~hajic/emnlp02/program.html (read 2027-01-01)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 41 papers of the proceedings placed in their sessions, 1 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Invited Talks | 
+@invited Learning and Inference in Natural Language | Dan Roth {Dan Roth Dblprxdanroth}
+@session Methods | 
+Discriminative Training Methods for Hidden Markov Models: Theory and Experiments with Perceptron Algorithms | Michael Collins {Michael Collins Dblpcjxbdeayb}
+Conditional Structure versus Conditional Estimation in NLP Models | Dan Klein {Dan Klein Dblpjdxgaifyb}; Christopher D. Manning {Christopher D. Manning Dblpmxchristopherdmanning}
+An Incremental Decision List Learner | Joshua Goodman {Joshua Goodman Dblpgxjoshuagoodman}
+@session Word Sense Disambiguation | 
+Modeling Consensus: Classifier Combination for Word Sense Disambiguation | Radu Florian {Radu Florian Dblpjbxggd}; David Yarowsky {David Yarowsky Dblpcfxdiaf}
+Augmented Mixture Models for Lexical Disambiguation | Silviu Cucerzan {Silviu Cucerzan Dblpgixeajh}; David Yarowsky {David Yarowsky Dblpcfxdiaf}
+An Empirical Evaluation of Knowledge Sources and Learning Algorithms for Word Sense Disambiguation | Yoong Keok Lee {Yoong Keok Lee Dblpjbxccii}; Hwee Tou Ng {Hwee Tou Ng Dblpjhxdadh}
+@session Parsing I / Coreference | 
+Parsing and Disfluency Placement | Donald Engel {Donald Engel Dblpcefxecga}; Eugene Charniak {Eugene Charniak Dblpcxecharniak}; Mark Johnson {Mark Johnson Dblphfxggdcyb}
+Combining Sample Selection and Error-Driven Pruning for Machine Learning of Coreference Rules | Vincent Ng {Vincent Ng Dblpghxdbec}; Claire Cardie {Claire Cardie Dblpcxclairecardie}
+Transformational Priors Over Grammars | Jason Eisner {Jason Eisner Dblpdhxdcgd}
+@session Information Extraction | 
+Kernel Methods for Relation Extraction | Dmitry Zelenko {Dmitry Zelenko Dblphfxghid}; Chinatsu Aone {Chinatsu Aone Dblphgxfjff}; Anthony Richardella {Anthony Richardella Dblpcexcehg}
+Thumbs up? Sentiment Classification using Machine Learning Techniques | Bo Pang {Bo Pang Dblpbgxgdeeyb}; Lillian Lee {Lillian Lee Dblplxlillianlee}; Shivakumar Vaithyanathan {Shivakumar Vaithyanathan Dblpibxgbcf}
+@session Machine Translation I | 
+Extensions to HMM-based Statistical Word Alignment Models | Kristina Toutanova {Kristina Toutanova Dblpcfxbfca}; H. Tolga Ilhan {H. Tolga Ilhan Dblpcbdxdeef}; Christopher Manning {Christopher D. Manning Dblpmxchristopherdmanning}
+From Words to Corpora: Recognizing Translation | Noah A. Smith {Noah A. Smith Dblpjaxfcae}
+@session Parsing II | 
+Fast LR parsing Using Rich (Tree Adjoining) Grammars | Carlos A. Prolo {Carlos A. Prolo Dblpbhaxbffh}
+Handling Noisy Training and Testing Data | Don Blaheta {Don Blaheta Dblpiaxbfdi}
+@session Lexicons I | 
+Spectral Clustering for German Verbs | Chris Brew {Chris Brew Dblpidxgghd}; Sabine Schulte im Walde {Sabine Schulte im Walde Dblpbbxfia}
+Exploiting Strong Syntactic Heuristics and Co-Training to Learn Semantic Lexicons | William Phillips {William Phillips Dblpifxgif}; Ellen Riloff {Ellen Riloff Dblprxeriloff}
+@session Machine Translation II | 
+A Phrase-Based,Joint Probability Model for Statistical Machine Translation | Daniel Marcu {Daniel Marcu Dblpafxfdcg}; Daniel Wong {Daniel Wong Dblpdaxejfe}
+Minimum Bayes-Risk Word Alignments of Bilingual Texts | Shankar Kumar {Shankar Kumar Dblpdhxddjg}; William Byrne {Bill Byrne Dblpbxwilliamjbyrne}
+User-Friendly Text Prediction For Translators | George Foster {George Foster Dblpacxbhbc}; Philippe Langlais {Philippe Langlais Dblpggxbbac}; Guy Lapalme {Guy Lapalme Dblpdgxdfjb}
+@session Machine Translation III | 
+Generation of Word Graphs in Statistical Machine Translation | Nicola Ueffing {Nicola Ueffing Dblpiixdjdi}; Franz Josef Och {Franz Och Dblpfexbef}; Hermann Ney {Hermann Ney Dblpnxhermannney}
+Bootstrapping Lexical Choice via Multiple-Sequence Alignment | Regina Barzilay {Regina Barzilay Dblpbxreginabarzilay}; Lillian Lee {Lillian Lee Dblplxlillianlee}
+NLP Found Helpful (at least for one Text Categorization Task) | Carl Sable {Carl Sable Dblpjdxdhfc}; Kathleen McKeown {Kathleen McKeown Dblpmxkathleenmckeown}; Kenneth Church {Kenneth Church Dblpcxkennethwardchurch}
+@session Information Retrieval I | 
+A Hybrid Approach to Natural Language Web Search | Jennifer Chu-Carroll {Jennifer Chu-Carroll Dblpgjxeejc}; John Prager {John Prager Dblpicxegfj}; Yael Ravin {Yael Ravin Dblpigxcifd}; Christian Cesar {Christian Cesar Dblpcbdxdefb}
+A Method for Open-Vocabulary Speech-Driven Text Retrieval | Atsushi Fujii {Atsushi Fujii Dblpbexcbej}; Katunobu Itou {Katunobu Itou Dblpdfxeiif}; Tetsuya Ishikawa {Tetsuya Ishikawa Dblpeexhca}
+Manipulating Large Corpora for Text Classification | Fumiyo Fukumoto {Fumiyo Fukumoto Dblpfhxbdbi}; Yoshimi Suzuki {Yoshimi Suzuki Dblpadxijh}
+@session Machine Translation IV | 
+Processing Comparable Corpora With Bilingual Suffix Trees | Dragos Stefan Munteanu {Dragos Stefan Munteanu Dblpagxfaia}; Daniel Marcu {Daniel Marcu Dblpafxfdcg}
+Phrasal Cohesion and Statistical Machine Translation | Heidi Fox {Heidi Fox Dblpjdxebdb}
+@session Named Entity Recognition | 
+Bootstrapping Named Entity Recognition for Italian Broadcast News | Marcello Federico {Marcello Federico Dblpfxmarcellofederico}; Nicola Bertoldi {Nicola Bertoldi Dblpcaxfaei}; Vanessa Sandrini {Vanessa Sandrini Dblpbexchgb}
+Combining Outputs of Multiple Japanese Named Entity Chunkers by Stacking | Takehito Utsuro {Takehito Utsuro Dblpfcxeijb}; Manabu Sassano {Manabu Sassano Dblphbxfdcf}; Kiyotaka Uchimoto {Kiyotaka Uchimoto Dblpejxbggg}
+@session Lexicons II | 
+Metonymy Resolution as a Classification Task | Katja Markert {Katja Markert Dblphaxcehg}; Malvina Nissim {Malvina Nissim Dblpjbxcdjc}
+A Bootstrapping Method for Learning Semantic Lexicons using Extraction Pattern Contexts | Michael Thelen {Michael Thelen Dblpafxfebe}; Ellen Riloff {Ellen Riloff Dblprxeriloff}
+Ensemble Methods for Automatic Thesaurus Extraction | James Curran {James Curran Dblpbchxabjb}
+@session Language Modeling | 
+Using the Web to Overcome Data Sparseness | Frank Keller {Frank Keller Dblpdaxeihc}; Maria Lapata {Maria Lapata Dblpagxcbge}; Olga Ourioupina {Olga Ourioupina Dblpcbdxdegj}
+The SuperARV Language Model: Investigating the Effectiveness of Tightly Integrating Multiple Knowledge Sources | Wen Wang {Wen Wang Dblpcjxegiayb}; Mary P. Harper {Mary Harper Dblphxmpharper}
+Exploiting Headword Dependency and Predictive Clustering for Language Modeling | Jianfeng Gao {Jianfeng Gao Dblpjcxfddj}; Hisami Suzuki {Hisami Suzuki Dblpjdxehia}; Yang Wen {Yang Wen Dblpbcjxbbcj}
+@session Question Answering / Language Understanding II | 
+An Analysis of the AskMSR Question-Answering System | Eric Brill {Eric Brill Dblpbixdghh}; Susan Dumais {Susan Dumais Dblpdxsusantdumais}; Michele Banko {Michele Banko Dblpdexfaba}
+A Machine-Learning Approach to Introspection in a Question Answering System | Krzysztof Czuba {Krzysztof Czuba Dblpgfxbfg}; John Prager {John Prager Dblpicxegfj}; Jennifer Chu-Carroll {Jennifer Chu-Carroll Dblpgjxeejc}
+Extracting Clauses for Spoken Language Understanding in Conversational Systems | Narendra Gupta {Narendra Gupta Dblpbgxjcjg}; Srinivas Bangalore {Srinivas Bangalore Dblpjexdfga}
+@session Reserve Papers | 
+The Influence of Minimum Edit Distance on Reference Resolution | Michael Strube {Michael Strube Dblpsxmichaelstrubeb}; Stefan Rapp {Stefan Rapp Dblpehxdhga}; Christoph Müller {Christoph Müller Dblpdbxdiaayc}
+Information Extraction from Voicemail Transcripts | Martin Jansche {Martin Jansche Dblpahxibg}; Steven Abney {Steven Abney Dblpcbdxdeif}

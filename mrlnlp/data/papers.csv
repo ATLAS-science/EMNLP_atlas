@@ -1,0 +1,205 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Language Models are Few-shot Multilingual Learners,Genta Indra Winata; Andrea Madotto; Zhaojiang Lin; Rosanne Liu; Jason Yosinski; Pascale Fung,,,mrlnlp2021.txt
+1,2021,paper,Learning Contextualised Cross-lingual Word Embeddings and Alignments for Extremely Low-Resource Languages Using Parallel Corpora,Takashi Wada; Tomoharu Iwata; Yuji Matsumoto; Timothy Baldwin; Jey Han Lau,,,mrlnlp2021.txt
+1,2021,paper,Clustering Monolingual Vocabularies to Improve Cross-Lingual Generalization,Riccardo Bassani; Anders Søgaard; Tejaswini Deoskar,,,mrlnlp2021.txt
+1,2021,paper,Do not neglect related languages: The case of low-resource Occitan cross-lingual word embeddings,Lisa Woller; Viktor Hangya; Alexander Fraser,,,mrlnlp2021.txt
+1,2021,paper,Specializing Multilingual Language Models: An Empirical Study,Ethan C. Chau; Noah A. Smith,,,mrlnlp2021.txt
+1,2021,paper,Learning Cross-lingual Representations for Event Coreference Resolution with Multi-view Alignment and Optimal Transport,Duy Phung; Hieu Minh Tran; Minh Van Nguyen; Thien Huu Nguyen,,,mrlnlp2021.txt
+1,2021,paper,Multilingual and Multilabel Emotion Recognition using Virtual Adversarial Training,Vikram Gupta,,,mrlnlp2021.txt
+1,2021,paper,Analyzing the Effects of Reasoning Types on Cross-Lingual Transfer Performance,Karthikeyan K; Aalok Sathe; Somak Aditya; Monojit Choudhury,,,mrlnlp2021.txt
+1,2021,paper,Identifying the Importance of Content Overlap for Better Cross-lingual Embedding Mappings,Réka Cserháti; Gábor Berend,,,mrlnlp2021.txt
+1,2021,paper,On the Cross-lingual Transferability of Contextualized Sense Embeddings,Kiamehr Rezaee; Daniel Loureiro; Jose Camacho-Collados; Mohammad Taher Pilehvar,,,mrlnlp2021.txt
+1,2021,paper,Small Data? No Problem! Exploring the Viability of Pretrained Multilingual Language Models for Low-resourced Languages,Kelechi Ogueji; Yuxin Zhu; Jimmy Lin,,,mrlnlp2021.txt
+1,2021,paper,Mr. TyDi: A Multi-lingual Benchmark for Dense Retrieval,Xinyu Crystina Zhang; Xueguang Ma; Peng Shi; Jimmy Lin,,,mrlnlp2021.txt
+1,2021,paper,VisualSem: a high-quality knowledge graph for vision and language,Houda Alberts; Ningyuan Huang; Yash Deshpande; Yibo Liu; Kyunghyun Cho; Clara Vania; Iacer Calixto,,,mrlnlp2021.txt
+1,2021,paper,Vyākarana: A Colorless Green Benchmark for Syntactic Evaluation in Indic Languages,Rajaswa Patil; Jasleen Dhillon; Siddhant Mahurkar; Saumitra Kulkarni; Manav Malhotra; Veeky Baths,,,mrlnlp2021.txt
+1,2021,paper,Improving the Diversity of Unsupervised Paraphrasing with Embedding Outputs,Monisha Jegadeesan; Sachin Kumar; John Wieting; Yulia Tsvetkov,,,mrlnlp2021.txt
+1,2021,paper,The Effectiveness of Intermediate-Task Training for Code-Switched Natural Language Understanding,Archiki Prasad; Mohammad Ali Rehan; Shreya Pathak; Preethi Jyothi,,,mrlnlp2021.txt
+1,2021,paper,Shaking Syntactic Trees on the Sesame Street: Multilingual Probing with Controllable Perturbations,Ekaterina Taktasheva; Vladislav Mikhailov; Ekaterina Artemova,,,mrlnlp2021.txt
+1,2021,paper,Multilingual Code-Switching for Zero-Shot Cross-Lingual Intent Prediction and Slot Filling,Jitin Krishnan; Antonios Anastasopoulos; Hemant Purohit; Huzefa Rangwala,,,mrlnlp2021.txt
+1,2021,paper,Analysis of Zero-Shot Crosslingual Learning between English and Korean for Named Entity Recognition,Jongin Kim; Nayoung Choi; Seunghyun Lim; Jungwhan Kim; Soojin Chung; Hyunsoo Woo; Min Song; Jinho D. Choi,,,mrlnlp2021.txt
+1,2021,paper,Regularising Fisher Information Improves Cross-lingual Generalisation,Asa Cooper Stickland; Iain Murray,,,mrlnlp2021.txt
+1,2021,paper,Well-Defined Morphology is Sentence-Level Morphology,Omer Goldman; Reut Tsarfaty,,,mrlnlp2021.txt
+1,2021,paper,Cross-Lingual Training of Dense Retrievers for Document Retrieval,Peng Shi; Rui Zhang; He Bai; Jimmy Lin,,,mrlnlp2021.txt
+1,2021,session,Organizers,,,,mrlnlp2021.txt
+1,2021,talk,Organizing committee,Duygu Ataman (organizer); Alexandra Birch (organizer); Alexis Conneau (organizer); Orhan Firat (organizer); Sebastian Ruder (organizer); Gozde Gul Sahin (organizer),Organizers,,mrlnlp2021.txt
+2,2022,paper,Entity Retrieval from Multilingual Knowledge Graphs,Saher Esmeir; Arthur Câmara; Edgar Meij,,,mrlnlp2022.txt
+2,2022,paper,Few-Shot Cross-Lingual Learning for Event Detection,Luis Guzman Nateras; Viet Lai; Franck Dernoncourt; Thien Huu Nguyen,,,mrlnlp2022.txt
+2,2022,paper,Zero-shot Cross-Lingual Counterfactual Detection via Automatic Extraction and Prediction of Clue Phrases,Asahi Ushio; Danushka Bollegala,,,mrlnlp2022.txt
+2,2022,paper,Zero-shot Cross-Language Transfer of Monolingual Entity Linking Models,Elliot Schumacher; James Mayfield; Mark Dredze,,,mrlnlp2022.txt
+2,2022,paper,Rule-Based Clause-Level Morphology for Multiple Languages,Tillmann Dönicke,,,mrlnlp2022.txt
+2,2022,paper,Comparative Analysis of Cross-lingual Contextualized Word Embeddings,Hossain Shaikh Saadi; Viktor Hangya; Tobias Eder; Alexander Fraser,,,mrlnlp2022.txt
+2,2022,paper,How Language-Dependent is Emotion Detection? Evidence from Multilingual BERT,Luna De Bruyne; Pranaydeep Singh; Orphee De Clercq; Els Lefever; Veronique Hoste,,,mrlnlp2022.txt
+2,2022,paper,MicroBERT: Effective Training of Low-resource Monolingual BERTs through Parameter Reduction and Multitask Learning,Luke Gessler; Amir Zeldes,,,mrlnlp2022.txt
+2,2022,paper,Transformers on Multilingual Clause-Level Morphology,Emre Can Acikgoz; Tilek Chubakov; Muge Kural; Gozde Gul Sahin; Deniz Yuret,,,mrlnlp2022.txt
+2,2022,paper,Impact of Sequence Length and Copying on Clause-Level Inflection,Badr Jaidi; Utkarsh Saboo; Xihan Wu; Garrett Nicolai; Miikka Silfverberg,,,mrlnlp2022.txt
+2,2022,paper,Towards Improved Distantly Supervised Multilingual Named-Entity Recognition for Tweets,Ramy Eskander; Shubhanshu Mishra; Sneha Mehta; Sofia Samaniego; Aria Haghighi,,,mrlnlp2022.txt
+2,2022,paper,Average Is Not Enough: Caveats of Multilingual Evaluation,Matúš Pikuliak; Marian Simko,,,mrlnlp2022.txt
+2,2022,paper,The MRL 2022 Shared Task on Multilingual Clause-level Morphology,Omer Goldman; Francesco Tinner; Hila Gonen; Benjamin Muller; Victoria Basmov; Shadrack Kirimi; Lydia Nishimwe; Benoît Sagot; Djamé Seddah; Reut Tsarfaty; Duygu Ataman,,,mrlnlp2022.txt
+2,2022,session,Talks and panels,,,,mrlnlp2022.txt
+2,2022,invited,Invited talk,Kyunghyun Cho,Talks and panels,,mrlnlp2022.txt
+2,2022,invited,Invited talk,Razvan Pascanu,Talks and panels,,mrlnlp2022.txt
+2,2022,invited,Invited talk,Evelina Fedorenko,Talks and panels,,mrlnlp2022.txt
+2,2022,session,Organizers,,,,mrlnlp2022.txt
+2,2022,talk,Organizing committee,Duygu Ataman (organizer); Hila Gonen (organizer); Sebastian Ruder (organizer); Orhan Firat (organizer); Gozde Gul Sahin (organizer); Jamshidbek Mirzakhalov (organizer),Organizers,,mrlnlp2022.txt
+3,2023,paper,UniBriVL: Robust Audio Representation and Generation of Audio Driven Diffusion Models,Sen Fang; Bowen Gao; Yangjian Wu; TeikToe Teoh,,,mrlnlp2023.txt
+3,2023,paper,Meta-learning For Vision-and-language Cross-lingual Transfer,Hanxu Hu; Frank Keller,,,mrlnlp2023.txt
+3,2023,paper,Counterfactually Probing Language Identity in Multilingual Models,Anirudh Srinivasan; Venkata Subrahmanyan Govindarajan; Kyle Mahowald,,,mrlnlp2023.txt
+3,2023,paper,A General-Purpose Multilingual Document Encoder,Onur Galoğlu Robert Litschko; Robert Litschko; Goran Glavaš,,,mrlnlp2023.txt
+3,2023,paper,Zero-Shot Cross-Lingual Sentiment Classification under Distribution Shift: an Exploratory Study,Maarten De Raedt; Semere Kiros Bitew; Fréderic Godin; Thomas Demeester; Chris Develder,,,mrlnlp2023.txt
+3,2023,paper,To token or not to token: A Comparative Study of Text Representations for Cross-Lingual Transfer,Md Mushfiqur Rahman; Fardin Ahsan Sakib; Fahim Faisal; Antonios Anastasopoulos,,,mrlnlp2023.txt
+3,2023,paper,Adapt and Prune Strategy for Multilingual Speech Foundational Model on Low-resourced Languages,Hyeon Soo Kim; Chung Hyeon Cho; Hyejin Won; Kyung Ho Park,,,mrlnlp2023.txt
+3,2023,paper,Multilingual Word Embeddings for Low-Resource Languages using Anchors and a Chain of Related Languages,Viktor Hangya; Silvia Severini; Radoslav Ralev; Alexander Fraser; Hinrich Schuetze,,,mrlnlp2023.txt
+3,2023,paper,TalaMT: Multilingual Machine Translation for Cabécar-Bribri-Spanish,Alex Jones; Rolando Coto-Solano; Guillermo González Campos,,,mrlnlp2023.txt
+3,2023,paper,Mergen: The First Manchu-Korean Machine Translation Model Trained on Augmented Data,Jean Seo; Sungjoo Byun; Minha Kang; Sangah Lee,,,mrlnlp2023.txt
+3,2023,paper,Improving Cross-Lingual Transfer for Open Information Extraction with Linguistic Feature Projection,Youmi Ma; Bhushan Kotnis; Carolin Lawrence; Goran Glavaš; Naoaki Okazaki,,,mrlnlp2023.txt
+3,2023,paper,Geographic and Geopolitical Biases of Language Models,Fahim Faisal; Antonios Anastasopoulos,,,mrlnlp2023.txt
+3,2023,paper,Task-Based MoE for Multitask Multilingual Machine Translation,Hai Pham; Young Jin Kim; Subhabrata Mukherjee; David P. Woodruff; Barnabas Poczos; Hany Hassan,,,mrlnlp2023.txt
+3,2023,paper,Does the English Matter? Elicit Cross-lingual Abilities of Large Language Models,Leonardo Ranaldi; Giulia Pucci,,,mrlnlp2023.txt
+3,2023,paper,CAPIVARA: Cost-Efficient Approach for Improving Multilingual CLIP Performance on Low-Resource Languages,Gabriel Oliveira dos Santos; Diego Alysson Braga Moreira; Alef Iury Ferreira; Jhessica Silva; Luiz Pereira; Pedro Bueno; Thiago Sousa; Helena Maia; Nádia Da Silva; Esther Colombini; Helio Pedrini; Sandra Avila,,,mrlnlp2023.txt
+3,2023,paper,Code-switching as a cross-lingual Training Signal: an Example with Unsupervised Bilingual Embedding,Felix Gaschi; Ilias El-Baamrani; Barbara Gendron; Parisa Rastin; Yannick Toussaint,,,mrlnlp2023.txt
+3,2023,paper,Learning to translate by learning to communicate,C.M. Downey; Xuhui Zhou; Leo Z. Liu; Shane Steinert-Threlkeld,,,mrlnlp2023.txt
+3,2023,paper,Contrastive Learning for Universal Zero-Shot NLI with Cross-Lingual Sentence Embeddings,Md Kowsher; Md. Shohanur Islam Sobuj; Nusrat Jahan Prottasha; Mohammad Shamsul Arefin; Yasuhiko Morimoto,,,mrlnlp2023.txt
+3,2023,paper,UD-MULTIGENRE – a UD-Based Dataset Enriched with Instance-Level Genre Annotations,Vera Danilova; Sara Stymne,,,mrlnlp2023.txt
+3,2023,paper,Embedding Structure Matters: Comparing Methods to Adapt Multilingual Vocabularies to New Languages,C.M. Downey; Terra Blevins; Nora Goldfine; Shane Steinert-Threlkeld,,,mrlnlp2023.txt
+3,2023,paper,Multi-EuP: The Multilingual European Parliament Dataset for Analysis of Bias in Information Retrieval,Jinrui Yang; Timothy Baldwin; Trevor Cohn,,,mrlnlp2023.txt
+3,2023,paper,Generating Continuations in Multilingual Idiomatic Contexts,Rhitabrat Pokharel; Ameeta Agrawal,,,mrlnlp2023.txt
+3,2023,paper,CUNI Submission to MRL 2023 Shared Task on Multi-lingual Multi-task Information Retrieval,Jindřich Helcl; Jindřich Libovický,,,mrlnlp2023.txt
+3,2023,paper,Findings of the 1st Shared Task on Multi-lingual Multi-task Information Retrieval at MRL 2023,Francesco Tinner; David Ifeoluwa Adelani; Chris Emezue; Mammad Hajili; Omer Goldman; Muhammad Farid Adilazuarda; Muhammad Dehan Al Kautsar; Aziza Mirsaidova; Muge Kural; Dylan Massey; Chiamaka Chukwuneke; Chinedu Mbonu; Damilola Oluwaseun Oloyede; Kayode Olaleye; Jonathan Atala; Benjamin A. Ajibade; Saksham Bassi; Rahul Aralikatte; Najoung Kim; Duygu Ataman,,,mrlnlp2023.txt
+3,2023,session,Talks and panels,,,,mrlnlp2023.txt
+3,2023,invited,Invited talk,Orhan Firat,Talks and panels,,mrlnlp2023.txt
+3,2023,invited,Invited talk,Katharina Kann,Talks and panels,,mrlnlp2023.txt
+3,2023,invited,Invited talk,Sunayana Sitaram,Talks and panels,,mrlnlp2023.txt
+3,2023,session,Organizers,,,,mrlnlp2023.txt
+3,2023,talk,Organizing committee,Duygu Ataman (organizer),Organizers,,mrlnlp2023.txt
+4,2024,paper,SambaLingo: Teaching Large Language Models New Languages,Zoltan Csaki; Bo Li; Jonathan Lingjie Li; Qiantong Xu; Pian Pawakapan; Leon Zhang; Yun Du; Hengyu Zhao; Changran Hu; Urmish Thakker,,,mrlnlp2024.txt
+4,2024,paper,What an Elegant Bridge: Multilingual LLMs are Biased Similarly in Different Languages,Viktor Mihaylov; Aleksandar Shtedritski,,,mrlnlp2024.txt
+4,2024,paper,Adapting Open-Source Generative Large Language Models for Low-Resource Languages: A Case Study for Turkish,Cagri Toraman,,,mrlnlp2024.txt
+4,2024,paper,An Efficient Approach for Studying Cross-Lingual Transfer in Multilingual Language Models,Fahim Faisal; Antonios Anastasopoulos,,,mrlnlp2024.txt
+4,2024,paper,Are You Sure? Rank Them Again: Repeated Ranking For Better Preference Datasets,Peter Devine,,,mrlnlp2024.txt
+4,2024,paper,Tagengo: A Multilingual Chat Dataset,Peter Devine,,,mrlnlp2024.txt
+4,2024,paper,Language and Task Arithmetic with Parameter-Efficient Layers for Zero-Shot Summarization,Alexandra Chronopoulou; Jonas Pfeiffer; Joshua Maynez; Xinyi Wang; Sebastian Ruder; Priyanka Agrawal,,,mrlnlp2024.txt
+4,2024,paper,Modeling Bilingual Sentence Processing: Evaluating RNN and Transformer Architectures for Cross-Language Structural Priming,Demi Zhang; Bushi Xiao; Chao Gao; Sangpil Youm; Bonnie J Dorr,,,mrlnlp2024.txt
+4,2024,paper,Recipe for Zero-shot POS Tagging: Is It Useful in Realistic Scenarios?,Zeno Vandenbulcke; Lukas Vermeire; Miryam de Lhoneux,,,mrlnlp2024.txt
+4,2024,paper,Gender-specific Machine Translation with Large Language Models,Eduardo Sánchez; Pierre Andrews; Pontus Stenetorp; Mikel Artetxe; Marta R. Costa-jussà,,,mrlnlp2024.txt
+4,2024,paper,Jina-ColBERT-v2: A General-Purpose Multilingual Late Interaction Retriever,Rohan Jha; Bo Wang; Michael Günther; Georgios Mastrapas; Saba Sturua; Isabelle Mohr; Andreas Koukounas; Mohammad Kalim Akram; Nan Wang; Han Xiao,,,mrlnlp2024.txt
+4,2024,paper,Cross-Lingual Named Entity Recognition for Low-Resource Languages: A Hindi-Nepali Case Study Using Multilingual BERT Models,Dipendra Yadav; Sumaiya Suravee; Tobias Strauß; Kristina Yordanova,,,mrlnlp2024.txt
+4,2024,paper,Parameter-efficient Adaptation of Multilingual Multimodal Models for Low-resource ASR,Abhishek Gupta; Amruta Parulekar; Sameep Chattopadhyay; Preethi Jyothi,,,mrlnlp2024.txt
+4,2024,paper,Towards Cross-Linguistic Semantic Grounding using Dictionary Graph Analysis,Ethan Eschrich; Zoey Liu,,,mrlnlp2024.txt
+4,2024,paper,Mitigating the Linguistic Gap with Phonemic Representations for Robust Cross-lingual Transfer,Haeji Jung; Changdae Oh; Jooeon Kang; Jimin Sohn; Kyungwoo Song; Jinkyu Kim; David R Mortensen,,,mrlnlp2024.txt
+4,2024,paper,Leveraging Adapters for Improved Cross-lingual Transfer for Low-Resource Creole MT,Marcell Fekete; Ernests Lavrinovics; Nathaniel Romney Robinson; Heather Lent; Raj Dabre; Johannes Bjerva,,,mrlnlp2024.txt
+4,2024,paper,Evaluating Multilingual Long-Context Models for Retrieval and Reasoning,Ameeta Agrawal; Andy Dang; Sina Bagheri Nezhad; Rhitabrat Pokharel; Russell Scheinberg,,,mrlnlp2024.txt
+4,2024,paper,Community OSCAR: A Community Effort for Multilingual Web Data,Manuel Brack; Malte Ostendorff; Pedro Ortiz Suarez; José Javier Saiz; Iñaki Lacunza Castilla; Jorge Palomar-Giner; Alexander Shvets; Patrick Schramowski; Georg Rehm; Marta Villegas; Kristian Kersting,,,mrlnlp2024.txt
+4,2024,paper,Leveraging LLMs for Translating and Classifying Mental Health Data,Konstantinos Skianis; A. Seza Doğruöz; John Pavlopoulos,,,mrlnlp2024.txt
+4,2024,paper,Bridging the Bosphorus: Advancing Turkish Large Language Models through Strategies for Low-Resource Language Adaptation and Benchmarking,Emre Can Acikgoz; Mete Erdogan; Deniz Yuret,,,mrlnlp2024.txt
+4,2024,paper,Unsupervised Text Representation Learning via Instruction-Tuning for Zero-Shot Dense Retrieval,Qiuhai Zeng; Zimeng Qiu; Dae Yon Hwang; Xin He; William M. Campbell,,,mrlnlp2024.txt
+4,2024,paper,Language Bias in Multilingual Information Retrieval: The Nature of the Beast and Mitigation Methods,Jinrui Yang; Fan Jiang; Timothy Baldwin,,,mrlnlp2024.txt
+4,2024,paper,Representational Isomorphism and Alignment of Multilingual Large Language Models,Di Wu; Yibin Lei; Andrew Yates; Christof Monz,,,mrlnlp2024.txt
+4,2024,paper,Generalization Measures for Zero-Shot Cross-Lingual Transfer,Saksham Bassi; Duygu Ataman; Kyunghyun Cho,,,mrlnlp2024.txt
+4,2024,paper,Detecting and Translating Language Ambiguity with Multilingual LLMs,Behrang Mehrparvar; Sandro Pezzelle,,,mrlnlp2024.txt
+4,2024,paper,MLT-DR: Multi-Lingual/Task Demonstration Retrieval An Attempt towards Generalized Retriever for In-Context Learning,Kazuma Hashimoto; Arjun Reddy Akula; Karthik Raman; Michael Bendersky,,,mrlnlp2024.txt
+4,2024,paper,McGill NLP Group Submission to the MRL 2024 Shared Task: Ensembling Enhances Effectiveness of Multilingual Small LMs,Senyu Li; Hao Yu; Jessica Ojo; David Ifeoluwa Adelani,,,mrlnlp2024.txt
+4,2024,paper,CUNI and LMU Submission to the MRL 2024 Shared Task on Multi-lingual Multi-task Information Retrieval,Katharina Hämmerl; Andrei-Alexandru Manea; Gianluca Vico; Jindřich Helcl; Jindřich Libovický,,,mrlnlp2024.txt
+4,2024,paper,Findings of the 2nd Shared Task on Multi-lingual Multi-task Information Retrieval at MRL 2024,Francesco Tinner; Raghav Mantri; Mammad Hajili; Chiamaka Chukwuneke; Dylan Massey; Benjamin A. Ajibade; Bilge Deniz Kocak; Abolade Dawud; Jonathan Atala; Hale Sirin; Kayode Olaleye; Anar Rzayev; Jafar Isbarov; Dursun Dashdamirov; David Ifeoluwa Adelani; Duygu Ataman,,,mrlnlp2024.txt
+4,2024,session,Talks and panels,,,,mrlnlp2024.txt
+4,2024,invited,Invited talk,Karen Livescu,Talks and panels,,mrlnlp2024.txt
+4,2024,invited,Invited talk,Hila Gonen,Talks and panels,,mrlnlp2024.txt
+4,2024,invited,Invited talk,Sebastian Ruder,Talks and panels,,mrlnlp2024.txt
+4,2024,session,Organizers,,,,mrlnlp2024.txt
+4,2024,talk,Organizing committee,Jonne Sälevä (organizer); Abraham Owodunni (organizer),Organizers,,mrlnlp2024.txt
+5,2025,paper,No Language Data Left Behind: A Cross-Cultural Study of CJK Language Datasets in the Hugging Face Ecosystem,Dasol Choi; Woomyoung Park; Youngsook Song,,,mrlnlp2025.txt
+5,2025,paper,Cross-Document Cross-Lingual NLI via RST-Enhanced Graph Fusion and Interpretability Prediction,Mengying Yuan; WenHao Wang; Zixuan Wang; Yujie Huang; Kangli Wei; Fei Li; Chong Teng; Donghong Ji,,,mrlnlp2025.txt
+5,2025,paper,Universal Patterns of Grammatical Gender in Multilingual Large Language Models,Andrea Schröter; Ali Basirat,,,mrlnlp2025.txt
+5,2025,paper,Cross-lingual Transfer Dynamics in BLOOMZ: Insights into Multilingual Generalization,Sabyasachi Samantaray; Preethi Jyothi,,,mrlnlp2025.txt
+5,2025,paper,CoCo-CoLa: Evaluating and Improving Language Adherence in Multilingual LLMs,Elnaz Rahmati; Alireza Salkhordeh Ziabari; Morteza Dehghani,,,mrlnlp2025.txt
+5,2025,paper,"Understand, Solve and Translate: Bridging the Multilingual Mathematical Reasoning Gap",Hyunwoo Ko; Guijin Son; Dasol Choi,,,mrlnlp2025.txt
+5,2025,paper,Unlocking LLM Safeguards for Low-Resource Languages via Reasoning and Alignment with Minimal Training Data,Zhuowei Chen; Bowei Zhang; Nankai Lin; Tian Hou; Lianxi Wang,,,mrlnlp2025.txt
+5,2025,paper,Meta-Pretraining for Zero-Shot Cross-Lingual Named Entity Recognition in Low-Resource Philippine Languages,David Demitri Africa; Suchir Salhan; Yuval Weiss; Paula Buttery; Richard Diehl Martinez,,,mrlnlp2025.txt
+5,2025,paper,Extended Abstract for “Linguistic Universals”: Emergent Shared Features in Independent Monolingual Language Models via Sparse Autoencoders,Ej Zhou; Suchir Salhan,,,mrlnlp2025.txt
+5,2025,paper,The Unreasonable Effectiveness of Model Merging for Cross-Lingual Transfer in LLMs,Lucas Bandarkar; Nanyun Peng,,,mrlnlp2025.txt
+5,2025,paper,Reassessing Speech Translation for Low-Resource Languages: Do LLMs Redefine the State-of-the-Art Against Cascaded Models?,Jonah Dauvet; Min Ma; Jessica Ojo; David Ifeoluwa Adelani,,,mrlnlp2025.txt
+5,2025,paper,Quality-Aware Translation Tagging in Multilingual RAG system,Hoyeon Moon; Byeolhee Kim; Nikhil Verma,,,mrlnlp2025.txt
+5,2025,paper,Improving Language Transfer Capability of Decoder-only Architecture in Multilingual Neural Machine Translation,Zhi Qu; Yiran Wang; Chenchen Ding; Hideki Tanaka; Masao Utiyama; Taro Watanabe,,,mrlnlp2025.txt
+5,2025,paper,How Can We Relate Language Modeling to Morphology?,Wessel Poelman; Thomas Bauwens; Miryam de Lhoneux,,,mrlnlp2025.txt
+5,2025,paper,On the Consistency of Multilingual Context Utilization in Retrieval-Augmented Generation,Jirui Qi; Raquel Fernández; Arianna Bisazza,,,mrlnlp2025.txt
+5,2025,paper,CLIRudit: Cross-Lingual Information Retrieval of Scientific Documents,Francisco Valentini; Diego Kozlowski; Vincent Lariviere,,,mrlnlp2025.txt
+5,2025,paper,TenseLoC: Tense Localization and Control in a Multilingual LLM,Ariun-Erdene Tumurchuluun; Yusser Al Ghussin; David Mareček; Josef van Genabith; Koel Dutta Chowdhury,,,mrlnlp2025.txt
+5,2025,paper,Reversible Disentanglement of Meaning and Language Representations from Multilingual Sentence Encoders,Keita Fukushima; Tomoyuki Kajiwara; Takashi Ninomiya,,,mrlnlp2025.txt
+5,2025,paper,Alif: Advancing Urdu Large Language Models via Multilingual Synthetic Data Distillation,Muhammad Ali Shafique; Kanwal Mehreen; Muhammad Arham; Maaz Amjad; Sabur Butt; Hamza Farooq,,,mrlnlp2025.txt
+5,2025,paper,Pragyaan: Designing and Curating High-Quality Cultural Post-Training Datasets for Indian Languages,Neel Prabhanjan Rachamalla; Aravind Konakalla; Gautam Rajeev; Ashish Kulkarni; Chandra Khatri; Shubham Agarwal,,,mrlnlp2025.txt
+5,2025,paper,SOI Matters: Analyzing Multi-Setting Training Dynamics in Pretrained Language Models via Subsets of Interest,Shayan Vassef; Amirhossein Dabiriaghdam; Mohammadreza Bakhtiari; Yadollah Yaghoobzadeh,,,mrlnlp2025.txt
+5,2025,paper,When Scripts Diverge: Strengthening Low-Resource Neural Machine Translation Through Phonetic Cross-Lingual Transfer,Ammon Shurtz; Christian Richardson; Stephen D. Richardson,,,mrlnlp2025.txt
+5,2025,paper,Conditions for Catastrophic Forgetting in Multilingual Translation,Danni Liu; Jan Niehues,,,mrlnlp2025.txt
+5,2025,paper,Monolingual Adapter Networks for Efficient Cross-Lingual Alignment,Pulkit Arya,,,mrlnlp2025.txt
+5,2025,paper,Culturally-Nuanced Story Generation for Reasoning in Low-Resource Languages: The Case of Javanese and Sundanese,Salsabila Zahirah Pranida; Rifo Ahmad Genadi; Fajri Koto,,,mrlnlp2025.txt
+5,2025,paper,Zero-Shot Cross-Lingual Transfer using Prefix-Based Adaptation,Snegha A; Sayambhu Sen; Piyush Singh Pasi; Abhishek Singhania; Preethi Jyothi,,,mrlnlp2025.txt
+5,2025,paper,Exploring the Role of Transliteration in In-Context Learning for Low-resource Languages Written in Non-Latin Scripts,Chunlan Ma; Yihong Liu; Haotian Ye; Hinrich Schuetze,,,mrlnlp2025.txt
+5,2025,paper,Type and Complexity Signals in Multilingual Question Representations,Robin Kokot; Wessel Poelman,,,mrlnlp2025.txt
+5,2025,paper,Entropy2Vec: Crosslingual Language Modeling Entropy as End-to-End Learnable Language Representations,Patrick Amadeus Irawan; Ryandito Diandaru; Belati Jagad Bintang Syuhada; Randy Zakya Suchrady; Alham Fikri Aji; Genta Indra Winata; Fajri Koto; Samuel Cahyawijaya,,,mrlnlp2025.txt
+5,2025,paper,Language Surgery in Multilingual Large Language Models,Joanito Agili Lopo; Muhammad Ravi Shulthan Habibi; Tack Hwa Wong; Muhammad Ilham Ghozali; Fajri Koto; Genta Indra Winata; Peerat Limkonchotiwat; Alham Fikri Aji; Samuel Cahyawijaya,,,mrlnlp2025.txt
+5,2025,paper,Relevant for the Right Reasons? Investigating Lexical Biases in Zero-Shot and Instruction-Tuned Rerankers,Yuchen Mao; Barbara Plank; Robert Litschko,,,mrlnlp2025.txt
+5,2025,paper,Cross-Lingual Knowledge Augmentation for Mitigating Generic Overgeneralization in Multilingual Language Models,Sello Ralethe; Jan Buys,,,mrlnlp2025.txt
+5,2025,paper,What if I ask in alia lingua? Measuring Functional Similarity Across Languages,Debangan Mishra; Arihant Rastogi; Agyeya Singh Negi; Shashwat Goel; Ponnurangam Kumaraguru,,,mrlnlp2025.txt
+5,2025,paper,Multilingual Learning Strategies in Multilingual Large Language Models,Ali Basirat,,,mrlnlp2025.txt
+5,2025,paper,Sub-1B Language Models for Low-Resource Languages: Training Strategies and Insights for Basque,Gorka Urbizu; Ander Corral; Xabier Saralegi; Iñaki San Vicente,,,mrlnlp2025.txt
+5,2025,paper,jina-embeddings-v4: Universal Embeddings for Multimodal Multilingual Retrieval,Michael Günther; Saba Sturua; Mohammad Kalim Akram; Isabelle Mohr; Andrei Ungureanu; Bo Wang; Sedigheh Eslami; Scott Martens; Maximilian Werk; Nan Wang; Han Xiao,,,mrlnlp2025.txt
+5,2025,paper,RoBiologyDataChoiceQA: A Romanian Dataset for improving Biology understanding of Large Language Models,Dragos-Dumitru Ghinea; Adela-Nicoleta Corbeanu; Marius-Adrian Dumitran,,,mrlnlp2025.txt
+5,2025,paper,Mind the (Language) Gap: Towards Probing Numerical and Cross-Lingual Limits of LVLMs,Somraj Gautam; Abhirama Subramanyam Penamakuri; Abhishek Bhandari; Gaurav Harit,,,mrlnlp2025.txt
+5,2025,paper,"Scaling, Simplification, and Adaptation: Lessons from Pretraining on Machine-Translated Text",Dan John Velasco; Matthew Theodore Roque,,,mrlnlp2025.txt
+5,2025,paper,A Federated Approach to Few-Shot Hate Speech Detection for Marginalized Communities,Haotian Ye; Axel Wisiorek; Antonis Maronikolakis; Özge Alaçam; Hinrich Schuetze,,,mrlnlp2025.txt
+5,2025,paper,Training of LLM-Based List-Wise Multilingual Reranker,Hao Yu; David Ifeoluwa Adelani,,,mrlnlp2025.txt
+5,2025,session,Organizers,,,,mrlnlp2025.txt
+5,2025,talk,Organizing committee,David Ifeoluwa Adelani (organizer); Catherine Arnett (organizer); Duygu Ataman (organizer); Tyler A. Chang (organizer); Hila Gonen (organizer); Rahul Raja (organizer); Fabian Schmidt (organizer); David Stap (organizer); Jiayi Wang (organizer),Organizers,,mrlnlp2025.txt
+6,2026,paper,Testing the Assumptions of Active Learning for Translation Tasks with Few Samples,Lorenzo Jaime Yu Flores; Cesare Spinoso-Di Piano; Ori Ernst; David Ifeoluwa Adelani; Jackie Chi Kit Cheung,,,mrlnlp2026.txt
+6,2026,paper,NEDOQwen: Diagnosing and Repairing a Turkish-Centric Small Language Model for Multilingual Evaluation,Ahmet Rıfat Öztürk; Yağız Ekrem Dalar; Nedim Mutlu Sezer; Ömer Faruk Aksoy; Feyzi Arda Salihoğlu,,,mrlnlp2026.txt
+6,2026,paper,"One Image, No Tokens: A Controlled Study of Glyph-Based Chinese Language Modeling",Shuyang Xiang; Hao Guan,,,mrlnlp2026.txt
+6,2026,paper,Subword-Based Comparative Linguistics across 242 Languages Using Wikipedia Glottosets,Iaroslav Chelombitko; Mika Hämäläinen; Aleksey Komissarov,,,mrlnlp2026.txt
+6,2026,paper,Language Coverage Is Not Variety Coverage: Lexical Underrepresentation of Classical Chinese in Multilingual Tokenizers,Lifan Deng,,,mrlnlp2026.txt
+6,2026,paper,"More Capable, Less Faithful: A Multilingual Analysis of Mathematical (Un)Solvability Detection in LLMs",Maria-Eleni Zoumpoulidi; Nikolaos Xiros; Georgios Paraskevopoulos,,,mrlnlp2026.txt
+6,2026,paper,Leaving the English Basin: A Logit-Lens View of Cross-Lingual Emotion Transfer in Multilingual LLMs,Zarina Uvalieva,,,mrlnlp2026.txt
+6,2026,paper,mAceReason-Math: A Dataset of High-quality Multilingual Math Problems Ready for RLVR,Konstantin Dobler; Simon Lehnerer; Federico Scozzafava; Jonathan Janke; Mohamed Ali,,,mrlnlp2026.txt
+6,2026,paper,Paradigms over Surface Cues: Inflection Class Drives Hindi Gender Assignment in Expert-Annotated Noun Paradigms,John Alderete; Yogya Agrawal; Tra My Nguyen; Puja Shah; Aanchan Mohan,,,mrlnlp2026.txt
+6,2026,paper,Why Better Cross-Lingual Alignment Fails for Better Cross-Lingual Transfer: Case of Encoders,Yana Veitsman; Yihong Liu; Hinrich Schuetze,,,mrlnlp2026.txt
+6,2026,paper,"What Improves Akkadian Machine Translation, and What Only Seems To?",Francesco La Rosa; Jaehyuk Choi; King Shun Hanson Siu,,,mrlnlp2026.txt
+6,2026,paper,Wisdom in Unity: The Role of Multilingual Training in Figurative Language Identification in Proverbs,Rama Khalid Alomair; Remas Hezam Alsubaie; Walaa Saif Aleslam Mohammed; Rima Khalid Alsonbul; Mona Saleh Alnajjar; Razan Saeed Aldosari; Haya Al-Ibrahim; Abeer Aldayel,,,mrlnlp2026.txt
+6,2026,paper,Cross-Lingual Gaps in Visual STEM Reasoning: Auditing VLMs Across Six Indian Languages,Swastik R,,,mrlnlp2026.txt
+6,2026,paper,Testing Language Model Sensitivity to Object-Anaphoric Accessibility: Persian ye(k) and English indefinite this,Nikta Yekrang Safakar; Sebastian Padó,,,mrlnlp2026.txt
+6,2026,paper,Loss-Guided Vocabulary Discovery for Multilingual Static Encoders,Boris Malashenko; Ivan Jarsky; Sviatoslav A. Stumpf; Valeria Efimova,,,mrlnlp2026.txt
+6,2026,paper,VaaniCLIP: Cross-Lingual Speech-Text Retrieval for Indic Languages,Vamsi Adari,,,mrlnlp2026.txt
+6,2026,paper,"Natural, Synthetic, or Mixed Supervision for Open-Weight Arabic Grammatical Error Correction",Mohammed Alnuwaiser; Mohammed Albalawi; Thikra Mansoor Alghamdi,,,mrlnlp2026.txt
+6,2026,paper,Geometric Representations of African Languages: A Regional Semantic Hub and Cultural Steering,Muhammad Abdullahi Said; Jonathan P. Shock,,,mrlnlp2026.txt
+6,2026,paper,Does Safety Live in a Shared Multilingual Subspace? Cross-Lingual (Non-)Transfer of the Refusal Direction,Ruiyang Zhang,,,mrlnlp2026.txt
+6,2026,paper,Is TunisianMMLU Actually Tunisian? A Native-Speaker Audit of a Machine-Translated Dialect Benchmark,Fatma Ezzahra Jlali; Marek Šuppa,,,mrlnlp2026.txt
+6,2026,paper,Two Emojis of Difference: What Multilingual Affective Generation Benchmarks Actually Measure,Fardeen Sadab; Adib Sakhawat,,,mrlnlp2026.txt
+6,2026,paper,State Tracking vs. Attention in a Morphologically Rich Low-Resource Language: A Controlled Bangla Case Study with Mamba-3,Sahil al Farib; Momota Ahsana Meem; Sheikh Redwanul Islam; Khan Md. Shams Arefin; Azizur Rahman Anik,,,mrlnlp2026.txt
+6,2026,paper,Beyond Aggregate Loss: Training Dynamics and Language-Specific Scaling Laws for Multilingual Language Models,Renren Jin; Deyi Xiong,,,mrlnlp2026.txt
+6,2026,paper,Evaluating and Debiasing Multilingual Backpack Language Model Representations,Jennifer Jane Ries; Kavya Venkatesh,,,mrlnlp2026.txt
+6,2026,paper,When Cross-Lingual Consistency Is Not Enough: Diagnostics for Low-Resource Political Actor Portrayal,Abdul Razaq Vahidi; Sebastian Padó,,,mrlnlp2026.txt
+6,2026,paper,What Do We Talk About When We Talk About Tokenization?,Gianluca Vico; Jindřich Libovický,,,mrlnlp2026.txt
+6,2026,paper,Where Are Language-Specific Features Represented in Multilingual LLMs? Everywhere,Mikaela Martins; Jonathan Dunn,,,mrlnlp2026.txt
+6,2026,paper,"Typological Features are Multiple-Choice Questions, not Yes/No Questions: Lessons from Typological Feature-Value Embeddings",Tung-Le Pan; Shu-Kai Hsieh,,,mrlnlp2026.txt
+6,2026,paper,"One Meaning, Many Romanizations: Selective Stability of Multilingual Representations under Informal Indic Romanization",Divyajot Singh,,,mrlnlp2026.txt
+6,2026,paper,When Multilingual Embeddings Collapse: Representation Failure and Metric (Un)reliability for Hausa and Fongbe Machine Translation,Mahounan Pericles Adjovi; Roald Eiselen; Prasenjit Mitra,,,mrlnlp2026.txt
+6,2026,paper,Multilingual Datasets for Augmentative and Alternative Communication,Keith Vertanen,,,mrlnlp2026.txt
+6,2026,paper,Whisper-Style Speech Encoders Align Semantically Beyond Phonetic Cues,Ryan Soh-Eun Shim; Domenico de Cristofaro; Chengzhi Martin Hu; Alessandro Vietti; Barbara Plank,,,mrlnlp2026.txt
+6,2026,paper,Cross-Lingual Transfer and Shared Geometry of Deception Probes in LLMs,Matheus Prado Miranda; Marcelo Sartori Locatelli; Virgilio Almeida; Wagner Meira Jr.,,,mrlnlp2026.txt
+6,2026,paper,Does CoT-Pass@k Really Check the CoT? A Multilingual Mathematical Audit,Tarık Tuna Taşaltı; Burcu Hudaverdi; David Semedo,,,mrlnlp2026.txt
+6,2026,paper,Cross-Lingual Transfer of Evil Vectors Is Directionally Asymmetric,Juann Kim; Kang MinKu,,,mrlnlp2026.txt
+6,2026,paper,Interpretable Text-Based Prosodic Boundary Prediction for Hindi Children’s Stories,Sakshi Jadhav; Mansi Dhamne; Preeti Rao,,,mrlnlp2026.txt
+6,2026,paper,Impact of Bilingual Corpus on Pretraining Large Language Models: An Analysis for Turkish,Elif Özge Yılmaz; Melike Uysal; Cagri Toraman,,,mrlnlp2026.txt
+6,2026,paper,RunyaNER: Auxiliary Language Selection for Runyankore NER,Prosper Arineitwe Asiimwe; Francois Meyer; Jan Buys,,,mrlnlp2026.txt
+6,2026,paper,The Cost of Asking in Turkish: Prompt Language Effects on Code LLMs,Mert İncidelen; Melike Kaya; Elif İşbilir; Yunus Santur,,,mrlnlp2026.txt
+6,2026,paper,How Does Continued African Adaptation Reshape Multilingual Representations?,Oluwadarasimi Olowookere-Ajayi; Jesse-Paul Osemeke,,,mrlnlp2026.txt
+6,2026,paper,Pag-refuse: Safety Alignment Transfers Unevenly to Tagalog and Taglish,Albrave Raphael Albayda; Angelica Anne Araneta Naguio,,,mrlnlp2026.txt
+6,2026,paper,When Whisper Italianizes: Measuring and Mitigating Dialect Substitution Bias in Neapolitan ASR,Michael Cacioli,,,mrlnlp2026.txt
+6,2026,paper,A False Positive in Cross-Lingual Unlearning Evaluation,Mohamed Waseem; Mohammed Fawaz,,,mrlnlp2026.txt
+6,2026,paper,Revisiting the Effectiveness of Word-level Tokenization in Language Model Pretraining,Takahiro Shimizu; Tianqi Wang; Jun Suzuki,,,mrlnlp2026.txt
+6,2026,paper,MultiInpaintCOCO: Fine-Grained Visual Understanding in Multiple Languages,Andrei-Alexandru Manea; Jindřich Libovický; Philipp J. Rösch,,,mrlnlp2026.txt
+6,2026,paper,Language Distances are Practical for Equitable Cross-Lingual Transfer,York Hay Ng; Razan Ahsan Rifandi; Aditya Khan; En-Shiun Annie Lee,,,mrlnlp2026.txt
+6,2026,paper,KMMMU: Evaluation of Massive Multi-discipline Multimodal Understanding in Korean Language and Context,Nahyun Lee; Guijin Son; Hyunwoo Ko; Chanyoung Kim; JunYoung An; Kyubeen Han; Youngjae Yu; Il-Youp Kwak,,,mrlnlp2026.txt
+6,2026,paper,UzLitAttr:ABenchmarkforClosed-SetAuthorshipAttributioninUzbek LiteraryTexts,Oybek Eraliev Maripjon Ugli; Azizbek Muhsinov; Jumabek Alikhanov,,,mrlnlp2026.txt
+6,2026,paper,MGhana-ST: A Low-Resource Speech Translation Dataset for Ghanaian Languages and an Analysis of Multilingual Training Trade-offs,Frank Lawrence Nii Adoquaye Acquaye; Eric George Parakal; Jesse Johnson; Kishankumar Bhimani; Jochebed Afua Basil,,,mrlnlp2026.txt
+6,2026,paper,A Research Compass for the Acquisition of Thousands of Low-Resource Languages by AI Models via Form-Focused Study and Usage-Based Linguistic Immersion,Juan Antonio Pérez-Ortiz,,,mrlnlp2026.txt
+6,2026,paper,PAINT: A Framework for Multilingual Pain Representation from Medical Licensing Exams to Real-World Clinical Texts,Boya Zhang; Yuanchao Ma; Jiageng Wu; Krittaphas Chaisutyakorn; Rodrigo Gameiro; Ahram Han; Chien-Yu Huang; Nikhil Jaiswal; Marianna Leite; Miriam Mora-Mau; Jaime Alonso Pineda Moreno; Siena Kathleen V. Placino; Ryohei Yamamoto; Yugang Jia; Jie Yang; Leo Anthony Celi; Douglas Teodoro,,,mrlnlp2026.txt
+6,2026,session,Organizers,,,,mrlnlp2026.txt
+6,2026,talk,Organizing committee,David Ifeoluwa Adelani (organizer); Jesujoba Alabi (organizer); Catherine Arnett (organizer); Tyler Chang (organizer); C.M. Downey (organizer); Omer Goldman (organizer); Senyu Li (organizer); Lester James Validad Miranda (organizer); Jirui Qi (organizer); David Stap (organizer); Genta Indra Winata (organizer); Xinyu Crystina Zhang (organizer),Organizers,,mrlnlp2026.txt

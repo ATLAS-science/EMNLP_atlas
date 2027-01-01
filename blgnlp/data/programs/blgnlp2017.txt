@@ -1,0 +1,15 @@
+# BLGNLP 2017, held with EMNLP 2017
+# source: https://aclanthology.org/volumes/W17-54/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Towards Linguistically Generalizable NLP Systems: A Workshop and Shared Task | Allyson Ettinger {Allyson Ettinger Dblpbgfxahfi}; Sudha Rao {Sudha Rao Dblpbgfxahgj}; Hal Daumé III {Hal Daumé III Dblphhxcifg}; Emily M. Bender {Emily Bender Dblpffxfgdi}
+Analysing Errors of Open Information Extraction Systems | Rudolf Schneider {Rudolf Schneider Dblpbhxgeagyb}; Tom Oberhauser {Tom Oberhauser Dblpcadxidfd}; Tobias Klatt {Tobias Klatt Dblpcadxiddd}; Felix A. Gers {Felix A. Gers Dblphjxcgah}; Alexander Löser {Alexander Löser Dblpdgxjhj}
+Massively Multilingual Neural Grapheme-to-Phoneme Conversion | Ben Peters {Ben Peters Dblpcafxcddi}; Jon Dehdari {Jon Dehdari Dblphfxieca}; Josef van Genabith {Josef van Genabith Dblpicxdeeh}
+BIBI System Description: Building with CNNs and Breaking with Deep Reinforcement Learning | Yitong Li {Yitong Li Dblpbchxacfcyc}; Trevor Cohn {Trevor Cohn Dblpggxegbd}; Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}
+Breaking NLP: Using Morphosyntax, Semantics, Pragmatics and World Knowledge to Fool Sentiment Analysis Systems | Taylor Mahler; Willy Cheung {Willy Cheung Dblpgcxjgie}; Micha Elsner {Micha Elsner Dblpfcxedba}; David King {David King Dblphjxbiej}; Marie-Catherine de Marneffe {Marie-Catherine de Marneffe Dblpdgxgfhi}; Cory Shain {Cory Shain Dblpbjbxgafe}; Symon Stevens-Guille; Michael White {Michael White Dblphgxghgdyb}
+An Adaptable Lexical Simplification Architecture for Major Ibero-Romance Languages | Daniel Ferrés {Daniel Ferrés Dblphjxfaij}; Horacio Saggion {Horacio Saggion Dblpdgxcgii}; Xavier Gómez Guinovart {Xavier Gómez Guinovart Dblpbbfxijab}
+Cross-genre Document Retrieval: Matching between Conversational and Formal Writings | Tomasz Jurczyk {Tomasz Jurczyk Dblpgjxbabe}; Jinho D. Choi {Jinho D. Choi Dblpbhxibfg}
+ACTSA: Annotated Corpus for Telugu Sentiment Analysis | Sandeep Sricharan Mukku {Sandeep Sricharan Mukku Dblpbiexcbif}; Radhika Mamidi {Radhika Mamidi Dblpbdexghhj}
+Strawman: An Ensemble of Deep Bag-of-Ngrams for Sentiment Analysis | Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg}
+Breaking Sentiment Analysis of Movie Reviews | Ieva Staliūnaitė {Ieva Staliūnaitė Dblpccixfgae}; Ben Bonfil {Ben Bonfil Dblpdhfxheib}
+@session Organizers |
+@talk Organizing committee | Emily Bender {Emily Bender Dblpffxfgdi} [organizer]; Hal Daumé III {Hal Daumé III Dblphhxcifg} [organizer]; Allyson Ettinger {Allyson Ettinger Dblpbgfxahfi} [organizer]; Sudha Rao {Sudha Rao Dblpbgfxahgj} [organizer]

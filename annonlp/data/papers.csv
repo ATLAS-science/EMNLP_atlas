@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Dependency Tree Annotation with Mechanical Turk,Stephen Tratz,,,annonlp2019.txt
+1,2019,paper,Word Familiarity Rate Estimation Using a Bayesian Linear Mixed Model,Masayuki Asahara,,,annonlp2019.txt
+1,2019,paper,Leveraging syntactic parsing to improve event annotation matching,Camiel Colruyt; Orphée De Clercq; Véronique Hoste,,,annonlp2019.txt
+1,2019,paper,A Dataset of Crowdsourced Word Sequences: Collections and Answer Aggregation for Ground Truth Creation,Jiyi Li; Fumiyo Fukumoto,,,annonlp2019.txt
+1,2019,paper,Crowd-sourcing annotation of complex NLU tasks: A case study of argumentative content annotation,Tamar Lavee; Lili Kotlerman; Matan Orbach; Yonatan Bilu; Michal Jacovi; Ranit Aharonov; Noam Slonim,,,annonlp2019.txt
+1,2019,paper,Computer Assisted Annotation of Tension Development in TED Talks through Crowdsourcing,Seungwon Yoon; Wonsuk Yang; Jong C. Park,,,annonlp2019.txt
+1,2019,paper,CoSSAT: Code-Switched Speech Annotation Tool,Sanket Shah; Pratik Joshi; Sebastin Santy; Sunayana Sitaram,,,annonlp2019.txt
+1,2019,session,Talks and panels,,,,annonlp2019.txt
+1,2019,invited,Invited talk,Edwin Simpson,Talks and panels,,annonlp2019.txt
+1,2019,invited,Invited talk,Jordan Boyd-Graber,Talks and panels,,annonlp2019.txt
+1,2019,session,Organizers,,,,annonlp2019.txt
+1,2019,talk,Organizing committee,Silviu Paun (organizer); Dirk Hovy (organizer),Organizers,,annonlp2019.txt

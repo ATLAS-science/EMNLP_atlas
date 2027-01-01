@@ -1,0 +1,44 @@
+# EMNLP 1999
+# source: https://aclanthology.org/events/emnlp-1999/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2027-01-01)
+# the ids of the authors: https://dblp.org/db/conf/emnlp/ (dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# front matter, left out: Front Matter
+# programme: https://aclanthology.org/W99-0600.pdf (read 2027-01-01)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 2 papers of the proceedings placed in their sessions, 1 talks only in the programme, 33 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+Text-Translation Alignment: Three Languages Are Better Than Two | Michel Simard {Michel Simard Dblpdfxefda}
+Mapping Multilingual Hierarchies Using Relaxation Labeling | J. Daudé {J. Daudé Dblpcdxejae}; L. Padró {Lluís Padró Dblpfgxfheh}; G. Rigau {German Rigau Dblpggxbefg}
+Improved Alignment Models for Statistical Machine Translation | Franz Josef Och {Franz Och Dblpfexbef}; Christoph Tillmann {Christoph Tillmann Dblpbexcda}; Hermann Ney {Hermann Ney Dblpnxhermannney}
+Cross-Language Information Retrieval for Technical Documents | Atsushi Fujii {Atsushi Fujii Dblpbexcbej}; Tetsuya Ishikawa {Tetsuya Ishikawa Dblpeexhca}
+Boosting Applied to Tagging and PP Attachment | Steven Abney {Steven Abney Dblpcbdxdeif}; Robert E. Schapire {Robert E. Schapire Dblpsxroberteschapire}; Yoram Singer {Yoram Singer Dblpsxyoramsinger}
+Applying Extrasentential Context To Maximum Entropy Based Tagging With A Large Semantic And Syntactic Tagset | Ezra Black {Ezra Black Dblpdfxbiji}; Andrew Finch {Andrew Finch Dblpacxcdfe}; Ruiqiang Zhang {Ruiqiang Zhang Dblpcbdxejbc}
+Improving POS Tagging Using Machine-Learning Techniques | Lluis Marquez {Lluís Màrquez Dblpgcxd}; Horacio Rodriguez {Horacio Rodriguez Dblpgbxdige}; Josep Carmona {Josep Carmona Dblpfcxfdgi}; Josep Montolio {Josep Montolio Dblpcbdxejbd}
+Determining the specificity of nouns from text | Sharon A. Caraballo {Sharon A. Caraballo Dblpicxghfh}; Eugene Charniak {Eugene Charniak Dblpcxecharniak}
+Retrieving Collocations From Korean Text | Seonho Kim {Seonho Kim Dblpfixcgeb}; Zooil Yang {Zooil Yang Dblpcbdxeeec}; Mansuk Song {Mansuk Song Dblpdaxfcfh}; Jung-Ho Ahn {Jung-Ho Ahn Dblphcxbfhc}
+Noun Phrase Coreference as Clustering | Claire Cardie {Claire Cardie Dblpcxclairecardie}; Kiri Wagstaff {Kiri Wagstaff Dblphfxedgg}
+Language Independent Named Entity Recognition Combining Morphological and Contextual Evidence | Silviu Cucerzan {Silviu Cucerzan Dblpgixeajh}; David Yarowsky {David Yarowsky Dblpcfxdiaf}
+Unsupervised Models for Named Entity Classification | Michael Collins {Michael Collins Dblpcjxbdeayb}; Yoram Singer {Yoram Singer Dblpsxyoramsinger}
+Hybrid Disambiguation of Prepositional Phrase Attachment and Interpretation | Sven Hartrumpf {Sven Hartrumpf Dblpccxdgh}
+HMM Specialization with Selective Lexicalization | Jin-Dong Kim {Jin-Dong Kim Dblpdbxcgcc}; Sang-Zoo Lee {Sang-Zoo Lee Dblpjcxbfch}; Hae-Chang Rim {Hae-Chang Rim Dblpgbxefid}
+POS Tags and Decision Trees for Language Modeling | Peter A. Heeman {Peter A. Heeman Dblpbixdjag}
+An Information-Theoretic Empirical Analysis of Dependency-Based Feature Types for Word Prediction Models | Dekai Wu {Dekai Wu Dblpgixdeif}; Jun Zhao {Jun Zhao Dblpehxcacgyb}; Zhifang Sui {Zhifang Sui Dblpccxfide}
+Word Informativeness and Automatic Pitch Accent Modeling | Shimei Pan {Shimei Pan Dblppxshimeipan}; Kathleen R. McKeown {Kathleen McKeown Dblpmxkathleenmckeown}
+Learning Discourse Relations with Active Data Selection | Tadashi Nomoto {Tadashi Nomoto Dblpifxcaia}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+A Learning Approach to Shallow Parsing | Marcia Muñoz {Marcia Muñoz Dblpdixdaae}; Vasin Punyakanok {Vasin Punyakanok Dblpgcxgbca}; Dan Roth {Dan Roth Dblprxdanroth}; Dav Zimak {Dav Zimak Dblpcaxgjcj}
+Guiding a Well-Founded Parser with Corpus Statistics | Amon Seagull {Amon Seagull Dblpbcxbagjb}; Lenhart Schubert {Lenhart Schubert Dblpsxlenhartkschubert}
+Exploiting Diversity in Natural Language Processing: Combining Parsers | John C. Henderson {John C. Henderson Dblpjfxccdf}; Eric Brill {Eric Brill Dblpbixdghh}
+Lexical ambiguity and Information Retrieval revisited | Julio Gonzalo {Julio Gonzalo Dblpfcxdffj}; Anselmo Penas {Anselmo Penas Dblpihxccih}; Felisa Verdejo {Felisa Verdejo Dblpvxmfelisaverdejo}
+Detecting Text Similarity over Short Passages: Exploring Linguistic Feature Combinations via Machine Learning | Vasileios Hatzivassiloglou {Vasileios Hatzivassiloglou Dblpbfxebhf}; Judith L. Klavans {Judith L. Klavans Dblpkxjudithklavans}; Eleazar Eskin {Eleazar Eskin Dblpexeeskin}
+Automatic Construction of Weighted String Similarity Measures | Jorg Tiedemann {Jörg Tiedemann Dblpbfxgha}
+Taking the load off the conference chairs-towards a digital paper-routing assistant | David Yarowsky {David Yarowsky Dblpcfxdiaf}; Radu Florian {Radu Florian Dblpjbxggd}
+PP-Attachment: A Committee Machine Approach | Martha A. Alegre {Martha A. Alegre Dblpgexdjgd}; Josep M. Sopena {Josep M. Sopena Dblpfaxedda}; Agusti Lloberas {Agusti Lloberas Dblpbdxbjgh}
+Cascaded Grammatical Relation Assignment | Sabine Buchholz {Sabine Buchholz Dblpedxgdc}; Jorn Veenstra {Jorn Veenstra Dblphaxcfjf}; Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}
+Automatically Merging Lexicons that have Incompatible Part-of-Speech Categories | Daniel Ka-Leung Chan {Daniel Ka-Leung Chan Dblpcbdxehih}; Dekai Wu {Dekai Wu Dblpgixdeif}
+An Iterative Approach to Estimating Frequencies over a Semantic Hierarchy | Stephen Clark {Stephen Clark Dblpbcxddg}; David Weir {David Weir Dblpaexdicc}
+Using Subcategorization to Resolve Verb Class Ambiguity | Maria Lapata {Mirella Lapata Dblpfjxghab}; Chris Brew {Chris Brew Dblpidxgghd}
+Improving Brill’s POS Tagger for an Agglutinative Language | Beata Megyesi {Beata Megyesi Dblpbhxdbfg}
+Corpus-Based Learning for Noun Phrase Coreference Resolution | Wee Meng Soon {Wee Meng Soon Dblpgdxhjf}; Hwee Tou Ng {Hwee Tou Ng Dblpjhxdadh}; Chung Yong Lim {Chung Yong Lim Dblpibxdheb}
+Corpus-Based Approach for Nominal Compound Analysis for Korean Based on Linguistic and Statistical Information | Juntae Yoon {Juntae Yoon Dblpdexbhaf}; Key-Sun Choi {Key-Sun Choi Dblpjhxgjgj}; Mansuk Song {Mansuk Song Dblpdaxfcfh}
+@session Invited Talks | 
+@invited What’s Happened Since the First SIGDAT Meeting? | Kenneth Ward Church {Kenneth Church Dblpcxkennethwardchurch}
+@invited Why Doesn’t Natural Language Come Naturally? | Richard Schwartz {Richard Schwartz Dblpfhxbgfi}
+@session Panel | 
+@panel The Future of Language Technologies: Research, Development and Marketing | Kenneth W. Church {Kenneth Church Dblpcxkennethwardchurch}; Pierre Isabelle {Pierre Isabelle Dblphdxeach}; Roberto Pieraccini {Roberto Pieraccini Dblphaxbchg}; John Rausch {John Rausch Dblpcbdxeecg}; Keh-Yih Su {Keh-Yih Su Dblpbcxji}; Raphael Wong

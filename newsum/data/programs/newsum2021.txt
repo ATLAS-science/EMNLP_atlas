@@ -1,0 +1,25 @@
+# NewSum 2021, held with EMNLP 2021
+# source: https://aclanthology.org/volumes/2021.newsum-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Sentence-level Planning for Especially Abstractive Summarization | Andreas Marfurt {Andreas Marfurt Dblpbgexgcbe}; James Henderson {James Henderson Dblphxjameshenderson}
+Template-aware Attention Model for Earnings Call Report Generation | Yangchen Huang {Yangchen Huang Dblpcecxbbhi}; Prashant K. Dhingra; Seyed Danial Mohseni Taheri {Seyed Danial Mohseni Taheri Dblpdadxgiad}
+Knowledge and Keywords Augmented Abstractive Sentence Summarization | Shuo Guan {Shuo Guan Dblpcbaxdabh}
+Rewards with Negative Examples for Reinforced Topic-Focused Abstractive Summarization | Khalil Mrini {Khalil Mrini Dblpccaxhgff}; Can Liu; Markus Dreyer {Markus Dreyer Dblpdhxecch}
+A Novel Wikipedia based Dataset for Monolingual and Cross-Lingual Summarization | Mehwish Fatima {Mehwish Fatima Dblpbhexcchj}; Michael Strube {Michael Strube Dblpsxmichaelstrubeb}
+Evaluation of Summarization Systems across Gender, Age, and Race | Anna Jørgensen {Anna Jørgensen Dblpbhixdffc}; Anders Søgaard {Anders Søgaard Dblpdaxchfg}
+Evaluation of Abstractive Summarisation Models with Machine Translation in Deliberative Processes | Miguel Arana-Catania {Miguel Arana-Catania Dblpcigxigjj}; Rob Procter {Rob Procter Dblpghxgfda}; Yulan He {Yulan He Dblphfxfeda}; Maria Liakata {Maria Liakata Dblpgfxgcge}
+Capturing Speaker Incorrectness: Speaker-Focused Post-Correction for Abstractive Dialogue Summarization | Dongyub Lee {Dongyub Lee Dblpcccxcgdi}; Jungwoo Lim {Jungwoo Lim Dblpchhxjbjb}; Taesun Whang {Taesun Whang Dblpcedxhaah}; Chanhee Lee; Seungwoo Cho {Seungwoo Cho Dblpcgexfjig}; Mingun Park; Heuiseok Lim {Heuiseok Lim Dblpbchxeiib}
+Measuring Similarity of Opinion-bearing Sentences | Wenyi Tay {Wenyi Tay Dblpcefxigff}; Xiuzhen Zhang {Xiuzhen Zhang Dblpcaxcjebyb}; Stephen Wan {Stephen Wan Dblpwxstephenwan}; Sarvnaz Karimi {Sarvnaz Karimi Dblpifxbcfj}
+EASE: Extractive-Abstractive Summarization End-to-End using the Information Bottleneck Principle | Haoran Li {Haoran Li Dblpfaxbaadiyh}; Arash Einolghozati {Arash Einolghozati Dblphixjdgf}; Srinivasan Iyer {Srinivasan Iyer Dblphixejciyb}; Bhargavi Paranjape {Bhargavi Paranjape Dblpbiixfjie}; Yashar Mehdad {Yashar Mehdad Dblpcixhfga}; Sonal Gupta {Sonal Gupta Dblpebxdeag}; Marjan Ghazvininejad {Marjan Ghazvininejad Dblpfaxbaibd}
+Context or No Context? A preliminary exploration of human-in-the-loop approach for Incremental Temporal Summarization in meetings | Nicole Beckage {Nicole Beckage Dblpbhgxabdb}; Shachi H Kumar {Shachi H Kumar Dblpbgexhdaj}; Saurav Sahay {Saurav Sahay Dblpbixeaha}; Ramesh Manuvinakurike {Ramesh Manuvinakurike Dblpcjjxgcda}
+Are We Summarizing the Right Way? A Survey of Dialogue Summarization Data Sets | Don Tuggener {Don Tuggener Dblpjixidea}; Margot Mieskes {Margot Mieskes Dblpejxcbhf}; Jan Deriu {Jan Deriu Dblpbhcxajgb}; Mark Cieliebak {Mark Cieliebak Dblpdexbehi}
+Modeling Endorsement for Multi-Document Abstractive Summarization | Logan Lebanoff {Logan Lebanoff Dblpcccxcibc}; Bingqing Wang {Bingqing Wang Dblphfxchjd}; Zhe Feng {Zhe Feng Dblpdgxbfaiyd}; Fei Liu {Fei Liu Dblpgexbdfaye}
+SUBSUME: A Dataset for Subjective Summary Extraction from Wikipedia Documents | Nishant Yadav {Nishant Yadav Dblpcdaxebff}; Matteo Brucato {Matteo Brucato Dblpbeaxdbie}; Anna Fariha {Anna Fariha Dblpcjxbbbjc}; Oscar Youngquist {Oscar Youngquist Dblpcdhxijhf}; Julian Killingback {Julian Killingback Dblpchgxeabj}; Alexandra Meliou {Alexandra Meliou Dblpaexbidf}; Peter Haas
+TLDR9+: A Large Scale Resource for Extreme Summarization of Social Media Posts | Sajad Sotudeh {Sajad Sotudeh Dblpcebxgadf}; Hanieh Deilamsalehy {Hanieh Deilamsalehy Dblpbdgxhhje}; Franck Dernoncourt {Franck Dernoncourt Dblpbdcxeaed}; Nazli Goharian {Nazli Goharian Dblpegxeiig}
+A New Dataset and Efficient Baselines for Document-level Text Simplification in German | Annette Rios {Annette Rios Dblpbcgxihcb}; Nicolas Spring {Nicolas Spring Dblpdagxihea}; Tannon Kew {Tannon Kew Dblpcghxjieh}; Marek Kostrzewa {Marek Kostrzewa Dblpcggxafjj}; Andreas Säuberli {Andreas Säuberli Dblpcggxaifh}; Mathias Müller {Mathias Müller Dblpahxjiaiyc}; Sarah Ebling {Sarah Ebling Dblpbehxdgab}
+@session Talks and panels |
+@invited Invited talk | Shashi Narayan {Shashi Narayan Dblphexiefi}
+@invited Invited talk | Asli Celikyilmaz {Asli Celikyilmaz Dblpbfxdhce}
+@invited Invited talk | Sebastian Gehrmann {Sebastian Gehrmann Dblpbdbxbdhi}
+@session Organizers |
+@talk Organizing committee | Giuseppe Carenini {Giuseppe Carenini Dblpdaxdjje} [organizer]; Jackie Chi Kit Cheung {Jackie Chi Kit Cheung Dblpaaxjabc} [organizer]; Yue Dong {Yue Dong Dblpiexeigyc} [organizer]; Fei Liu {Fei Liu Dblpgexbdfaye} [organizer]; Lu Wang [organizer]

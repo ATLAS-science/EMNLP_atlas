@@ -1,0 +1,325 @@
+{
+ "year": 2002,
+ "source": "https://ufal.mff.cuni.cz/~hajic/emnlp02/program.html",
+ "read": "2027-01-01",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Learning and Inference in Natural Language",
+     "authors": [
+      "Dan Roth {Dan Roth Dblprxdanroth}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Methods",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Discriminative Training Methods for Hidden Markov Models: Theory and Experiments with Perceptron Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conditional Structure versus Conditional Estimation in NLP Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Incremental Decision List Learner",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Word Sense Disambiguation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Modeling Consensus: Classifier Combination for Word Sense Disambiguation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Augmented Mixture Models for Lexical Disambiguation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Empirical Evaluation of Knowledge Sources and Learning Algorithms for Word Sense Disambiguation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parsing I / Coreference",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parsing and Disfluency Placement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining Sample Selection and Error-Driven Pruning for Machine Learning of Coreference Rules",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transformational Priors Over Grammars",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Information Extraction",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Kernel Methods for Relation Extraction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Thumbs up? Sentiment Classification using Machine Learning Techniques",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Extensions to HMM-based Statistical Word Alignment Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From Words to Corpora: Recognizing Translation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parsing II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast LR parsing Using Rich (Tree Adjoining) Grammars",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Handling Noisy Training and Testing Data",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Lexicons I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Spectral Clustering for German Verbs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Strong Syntactic Heuristics and Co-Training to Learn Semantic Lexicons",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Phrase-Based,Joint Probability Model for Statistical Machine Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimum Bayes-Risk Word Alignments of Bilingual Texts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "User-Friendly Text Prediction For Translators",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation III",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Generation of Word Graphs in Statistical Machine Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bootstrapping Lexical Choice via Multiple-Sequence Alignment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NLP Found Helpful (at least for one Text Categorization Task)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Information Retrieval I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Hybrid Approach to Natural Language Web Search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Method for Open-Vocabulary Speech-Driven Text Retrieval",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Manipulating Large Corpora for Text Classification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation IV",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Processing Comparable Corpora With Bilingual Suffix Trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Phrasal Cohesion and Statistical Machine Translation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Named Entity Recognition",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bootstrapping Named Entity Recognition for Italian Broadcast News",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining Outputs of Multiple Japanese Named Entity Chunkers by Stacking",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Lexicons II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Metonymy Resolution as a Classification Task",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Bootstrapping Method for Learning Semantic Lexicons using Extraction Pattern Contexts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ensemble Methods for Automatic Thesaurus Extraction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Language Modeling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using the Web to Overcome Data Sparseness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The SuperARV Language Model: Investigating the Effectiveness of Tightly Integrating Multiple Knowledge Sources",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Headword Dependency and Predictive Clustering for Language Modeling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Question Answering / Language Understanding II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Analysis of the AskMSR Question-Answering System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Machine-Learning Approach to Introspection in a Question Answering System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extracting Clauses for Spoken Language Understanding in Conversational Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reserve Papers",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Influence of Minimum Edit Distance on Reference Resolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Information Extraction from Voicemail Transcripts",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblprxdanroth": "r/DanRoth"
+ }
+}

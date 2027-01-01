@@ -1,0 +1,39 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:nadi-tomeh-dblpjcxbbecf,Nadi Tomeh,,2,0,0,0,0,0,0,2022,2022,2022,4,1,high,one spelling of the name
+name:pierre-holat-dblpbgaxfjfj,Pierre Holat,,2,0,0,0,0,0,0,2022,2022,2022,4,1,high,one spelling of the name
+name:thierry-charnois-dblpcjxcggf,Thierry Charnois,,2,0,0,0,0,0,0,2022,2022,2022,4,1,high,one spelling of the name
+name:urchade-zaratiana-dblpdaexcaci,Urchade Zaratiana,,2,0,0,0,0,0,0,2022,2022,2022,4,1,high,one spelling of the name
+name:albert-gatt-dblpdixddja,Albert Gatt,,1,0,0,0,0,0,0,2022,2022,2022,2,4,high,one spelling of the name
+name:ankit-pal-dblpcgbxjigb,Ankit Pal,,1,0,0,0,0,0,0,2022,2022,2022,0,7,high,one spelling of the name
+name:ashis-samal,Ashis Samal,,1,0,0,0,0,0,0,2022,2022,2022,1,6,high,one spelling of the name
+name:edison-marrese-taylor-dblpbdhxgijj,Edison Marrese-Taylor,,1,0,0,0,0,0,0,2022,2022,2022,4,0,high,one spelling of the name
+name:erica-k-shimomoto-dblpcccxdbec,Erica K. Shimomoto,,1,0,0,0,0,0,0,2022,2022,2022,4,0,high,one spelling of the name
+name:h-andrew-schwartz-dblpegxdeda,H. Andrew Schwartz,,1,0,0,0,0,0,0,2022,2022,2022,2,5,high,one spelling of the name
+name:hassan-shahmohammadi-dblpcigxhagd,Hassan Shahmohammadi,,1,0,0,0,0,0,0,2022,2022,2022,3,3,high,one spelling of the name
+name:hendrik-p-a-lensch-dblpjjxgffc,Hendrik P. A. Lensch,,1,0,0,0,0,0,0,2022,2022,2022,3,3,high,one spelling of the name
+name:hiroya-takamura-dblphfxdgbc,Hiroya Takamura,,1,0,0,0,0,0,0,2022,2022,2022,4,0,high,one spelling of the name
+name:ichiro-kobayashi-dblpdixcehjyb,Ichiro Kobayashi,,1,0,0,0,0,0,0,2022,2022,2022,4,0,high,one spelling of the name
+name:kees-van-deemter-dblpdaxeegf,Kees van Deemter,,1,0,0,0,0,0,0,2022,2022,2022,2,4,high,one spelling of the name
+name:lifu-huang-dblpbchxaahc,Lifu Huang,,1,0,0,0,0,0,0,2022,2022,2022,3,2,high,one spelling of the name
+name:michele-cafagna-dblpcfcxajee,Michele Cafagna,,1,0,0,0,0,0,0,2022,2022,2022,2,4,high,one spelling of the name
+name:mo-yu-dblpdcxheef,Mo Yu,,1,0,0,0,0,0,0,2022,2022,2022,3,2,high,one spelling of the name
+name:niama-elkhbir-dblpddcxahdh,Niama Elkhbir,,1,0,0,0,0,0,0,2022,2022,2022,4,1,high,one spelling of the name
+name:r-harald-baayen-dblpgexdbj,R. Harald Baayen,,1,0,0,0,0,0,0,2022,2022,2022,3,3,high,one spelling of the name
+name:subhashree-tripathy,Subhashree Tripathy,,1,0,0,0,0,0,0,2022,2022,2022,1,6,high,one spelling of the name
+name:vasudha-varadarajan-dblpcfjxagfg,Vasudha Varadarajan,,1,0,0,0,0,0,0,2022,2022,2022,2,5,high,one spelling of the name
+name:wafaa-mohammed-dblpdcgxagea,Wafaa Mohammed,,1,0,0,0,0,0,0,2022,2022,2022,3,3,high,one spelling of the name
+name:xingyu-zhang-dblpdfxifej,Xingyu Zhang,,1,0,0,0,0,0,0,2022,2022,2022,3,2,high,one spelling of the name
+name:youngseo-son-dblpcadxjgef,Youngseo Son,,1,0,0,0,0,0,0,2022,2022,2022,2,5,high,one spelling of the name
+name:yusuke-miyao-dblpdexegh,Yusuke Miyao,,1,0,0,0,0,0,0,2022,2022,2022,4,0,high,one spelling of the name
+name:zijia-jin-dblpdafxgghh,Zijia Jin,,1,0,0,0,0,0,0,2022,2022,2022,3,2,high,one spelling of the name
+name:kewei-tu-dblpccxjbi,Kewei Tu,,0,0,0,0,0,2,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:joyce-chai-dblpcxjoyceychai,Joyce Chai,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:kai-wei-chang-dblpbixceciyb,Kai-Wei Chang,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:lifeng-jin-dblpggxhgah,Lifeng Jin,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:song-chun-zhu-dblpbaxbadbd,Song-Chun Zhu,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:songyang-zhang,Songyang Zhang,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:wenjuan-han-dblpbiixjahb,Wenjuan Han,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:yikang-shen-dblpbfcxiccg,Yikang Shen,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:yoon-kim-dblpahxbfab,Yoon Kim,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:zhouhan-lin-dblpbcbxhjbj,Zhouhan Lin,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:zilong-zheng-dblpcbixfcde,Zilong Zheng,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"

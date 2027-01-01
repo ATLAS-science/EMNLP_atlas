@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,MLLabs-LIG at TempoWiC 2022: A Generative Approach for Examining Temporal Meaning Shift,Chenyang Lyu; Yongxin Zhou; Tianbo Ji,,,evonlp2022.txt
+1,2022,paper,Using Deep Mixture-of-Experts to Detect Word Meaning Shift for TempoWiC,Ze Chen; Kangxu Wang; Zijian Cai; Jiewen Zheng; Jiarong He; Max Gao; Jason Zhang,,,evonlp2022.txt
+1,2022,paper,Using Two Losses and Two Datasets Simultaneously to Improve TempoWiC Accuracy,Mohammad Javad Pirhadi; Motahhare Mirzaei; Sauleh Eetemadi,,,evonlp2022.txt
+1,2022,paper,Class Incremental Learning for Intent Classification with Limited or No Old Data,Debjit Paul; Daniil Sorokin; Judith Gaspers,,,evonlp2022.txt
+1,2022,paper,CC-Top: Constrained Clustering for Dynamic Topic Discovery,Jann Goschenhofer; Pranav Ragupathy; Christian Heumann; Bernd Bischl; Matthias Aßenmacher,,,evonlp2022.txt
+1,2022,paper,HSE at TempoWiC: Detecting Meaning Shift in Social Media with Diachronic Language Models,Elizaveta Tukhtina; Kseniia Kashleva; Svetlana Vydrina,,,evonlp2022.txt
+1,2022,paper,Leveraging time-dependent lexical features for offensive language detection,Barbara McGillivray; Malithi Alahapperuma; Jonathan Cook; Chiara Di Bonaventura; Albert Meroño-Peñuela; Gareth Tyson; Steven Wilson,,,evonlp2022.txt
+1,2022,paper,Temporal Word Meaning Disambiguation using TimeLMs,Mihir Godbole; Parth Dandavate; Aditya Kane,,,evonlp2022.txt
+1,2022,session,Talks and panels,,,,evonlp2022.txt
+1,2022,invited,Knowledge-rich NLP models in a dynamic real world,Eunsol Choi,Talks and panels,,evonlp2022.txt
+1,2022,invited,What can we learn from language change?,Jacob Eisenstein,Talks and panels,,evonlp2022.txt
+1,2022,invited,Automatic Question Answering over Temporal News Collections,Adam Jatowt,Talks and panels,,evonlp2022.txt
+1,2022,invited,Going from Continual Learning Algorithms to Continual Learning Systems,Ozan Sener,Talks and panels,,evonlp2022.txt
+1,2022,invited,Takeaways from a systematic study of 75K models on Hugging Face,Nazneen Fatema Rajani,Talks and panels,,evonlp2022.txt
+1,2022,session,Organizers,,,,evonlp2022.txt
+1,2022,talk,Organizing committee,Francesco Barbieri (organizer); Jose Camacho-Collados (organizer); Bhuwan Dhingra (organizer); Luis Espinosa-Anke (organizer); Elena Gribovskaya (organizer); Angeliki Lazaridou (organizer); Daniel Loureiro (organizer); Leonardo Neves (organizer),Organizers,,evonlp2022.txt

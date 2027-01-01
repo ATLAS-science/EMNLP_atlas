@@ -1,0 +1,44 @@
+# EMNLP 2003
+# source: https://aclanthology.org/events/emnlp-2003/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2027-01-01)
+# the ids of the authors: https://dblp.org/db/conf/emnlp/ (dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# front matter, left out: Front Matter
+# programme: https://www.aclweb.org/mirror/acl2003/emnlp-program.htm (read 2027-01-01)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 28 papers of the proceedings placed in their sessions, 1 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Invited Talks | 
+@invited Deeper Representations for Machine Translation: Ready or Not? | Kevin Knight {Kevin Knight Dblphhxbgba}
+@session Multilingual Methods, and Paraphrasing | 
+A Projection Extension Algorithm for Statistical Machine Translation | Christoph Tillmann {Christoph Tillmann Dblpbexcda}
+Statistical Machine Translation Using Coercive Two-Level Syntactic Transduction | Charles Schafer {Charles Schafer Dblpdbxdecg}; David Yarowsky {David Yarowsky Dblpcfxdiaf}
+Cross-Lingual Lexical Triggers in Statistical Language Modeling | Woosung Kim {Woosung Kim Dblpehxciig}; Sanjeev Khudanpur {Sanjeev Khudanpur Dblphhxejbj}
+Sentence Alignment for Monolingual Comparable Corpora | Regina Barzilay {Regina Barzilay Dblpbxreginabarzilay}; Noemie Elhadad {Noemie Elhadad Dblpjcxgcab}
+@session Predicate-Argument Structure | 
+Antecedent Recovery: Experiments with a Trace Tagger | Péter Dienes {Péter Dienes Dblpbixgcji}; Amit Dubey {Amit Dubey Dblpchxbdhe}
+Use of Deep Linguistic Features for the Recognition and Labeling of Semantic Arguments | John Chen {John Chen Dblphbxbijhyb}; Owen Rambow {Owen Rambow Dblpffxbdda}
+Maximum Entropy Models for FrameNet Classification | Michael Fleischman {Michael Fleischman Dblpdexdfda}; Namhee Kwon {Namhee Kwon Dblpcjxefda}; Eduard Hovy {Eduard Hovy Dblpehxcefe}
+Identifying Semantic Roles Using Combinatory Categorial Grammar | Daniel Gildea {Daniel Gildea Dblpfbxiee}; Julia Hockenmaier {Julia Hockenmaier Dblpgexceei}
+@session New Methods | 
+Variation of Entropy and Parse Trees of Sentences as a Function of the Sentence Number | Dmitriy Genzel {Dmitriy Genzel Dblpccxciib}; Eugene Charniak {Eugene Charniak Dblpcxecharniak}
+A Plethora of Methods for Learning English Countability | Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}; Francis Bond {Francis Bond Dblpgbxbiai}
+A General Framework for Distributional Similarity | Julie Weeds {Julie Weeds Dblpfexjje}; David Weir {David Weir Dblpaexdicc}
+@session Parsing | 
+Using LTAG Based Features in Parse Reranking | Libin Shen {Libin Shen Dblpagxfaij}; Anoop Sarkar {Anoop Sarkar Dblpsxanoopsarkar}; Aravind Joshi {Aravind Joshi Dblpjxaravindkjoshi}
+Log-Linear Models for Wide-Coverage CCG Parsing | Stephen Clark {Stephen Clark Dblpbcxddg}; James Curran {James R. Curran Dblpjgxdgbh}
+@session Semantics and Generation | 
+Learning Extraction Patterns for Subjective Expressions | Ellen Riloff {Ellen Riloff Dblprxeriloff}; Janyce Wiebe {Janyce Wiebe Dblpbgxeaab}
+Bootstrapping Coreference Classifiers with Multiple Machine Learning Algorithms | Vincent Ng {Vincent Ng Dblpghxdbec}; Claire Cardie {Claire Cardie Dblpcxclairecardie}
+Statistical Acquisition of Content Selection Rules for Natural Language Generation | Pablo Ariel Duboue {Pablo Ariel Duboue Dblpejxdbei}; Kathleen R. McKeown {Kathleen McKeown Dblpmxkathleenmckeown}
+Towards Answering Opinion Questions: Separating Facts from Opinions and Identifying the Polarity of Opinion Sentences | Hong Yu {Hong Yu Dblpffxghej}; Vasileios Hatzivassiloglou {Vasileios Hatzivassiloglou Dblpbfxebhf}
+@session Maximum-Entropy Methods, and Alternatives | 
+Evaluation and Extension of Maximum Entropy Models with Inequality Constraints | Jun’ichi Kazama {Jun’ichi Kazama Dblphaxgebe}; Jun’ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii}
+Investigating Loss Functions and Optimization Methods for Discriminative Learning of Label Sequences | Yasemin Altun {Yasemin Altun Dblpifxddij}; Mark Johnson {Mark Johnson Dblphfxggdcyb}; Thomas Hofmann {Thomas Hofmann Dblphxthhofmann}
+A Fast Algorithm for Feature Selection in Conditional Maximum Entropy Modeling | Yaqian Zhou {Yaqian Zhou Dblpdexdijyb}; Fuliang Weng {Fuliang Weng Dblpeaxbfgj}; Lide Wu {Lide Wu Dblphcxcajh}; Hauke Schmidt {Hauke Schmidt Dblpefxdeec}
+Training Connectionist Models for the Structured Language Model | Peng Xu {Peng Xu Dblpiexfig}; Ahmad Emami {Ahmad Emami Dblpijxdijg}; Frederick Jelinek {Frederick Jelinek Dblpgcxcbcd}
+@session Word Sense Disambiguation and Anaphora | 
+Supersense Tagging of Unknown Nouns in WordNet | Massimiliano Ciaramita {Massimiliano Ciaramita Dblpdbxjbg}; Mark Johnson {Mark Johnson Dblphfxggdcyb}
+Using the Web in Machine Learning for Other-Anaphora Resolution | Natalia N. Modjeska {Natalia N. Modjeska Dblpcbdxejei}; Katja Markert {Katja Markert Dblphaxcehg}; Malvina Nissim {Malvina Nissim Dblpjbxcdjc}
+Japanese Zero Pronoun Resolution based on Ranking Rules and Machine Learning | Hideki Isozaki {Hideki Isozaki Dblpdaxbbab}; Tsutomu Hirao {Tsutomu Hirao Dblpgixgica}
+@session Asian Languages/Information Retrieval | 
+A Maximum Entropy Chinese Character-Based Parser | Xiaoqiang Luo {Xiaoqiang Luo Dblpbaxeigh}
+HowtogetaChineseName(Entity): Segmentation and Combination Issues | Hongyan Jing {Hongyan Jing Dblpjhxbcaf}; Radu Florian {Radu Florian Dblpjbxggd}; Xiaoqiang Luo {Xiaoqiang Luo Dblpbaxeigh}; Tong Zhang {Tong Zhang Dblpahxecchyb}; Abraham Ittycheriah {Abraham Ittycheriah Dblphcxdhjc}
+Virtual Examples for Text Classification with Support Vector Machines | Manabu Sassano {Manabu Sassano Dblphbxfdcf}
+Improved Automatic Keyword Extraction Given More Linguistic Knowledge | Anette Hulth {Anette Hulth Dblpihxcafb}

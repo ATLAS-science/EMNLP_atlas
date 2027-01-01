@@ -1,0 +1,18 @@
+# Twenty Years of Bitext 2013, held with EMNLP 2013
+# source: https://aclanthology.org/volumes/2013.bitext-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Beyond Bitext: Five Open Problems in Machine Translation | Adam Lopez {Adam Lopez Dblpgfxfche}; Matt Post {Matt Post Dblpfbxibfb}
+Twenty Flavors of One Text | Daniel Zeman {Daniel Zeman Dblpzxdanielzeman}; Ondřej Bojar {Ondřej Bojar Dblphdxdajh}
+What SMT Learns | Dekai Wu {Dekai Wu Dblpgixdeif}
+Violation-Fixing Perceptron and Forced Decoding for Scalable MT Training | Heng Yu; Liang Huang; Haito Mi
+Aligning Words in Bitexts using the Bilingual Web | Jim Chang {Jim Chang Dblpbeaxdcfi}; Joseph Chee Chang {Joseph Chee Chang Dblpbffxjihg}; Jian-cheng Wu {Jian-cheng Wu Dblpfdxfgci}; Jason S. Chang {Jason S. Chang Dblpjdxgeb}
+The Pedantic Javadoc Corpus: Comments and Code as Bitext | Jim White {Jim White Dblpigxfcbe}
+Bitexts as Semantic Mirrors | Jörg Tiedemann {Jörg Tiedemann Dblpbfxgha}; Lonneke van der Plas {Lonneke van der Plas Dblpjexbag}; Begoña Villada Moirón {Begoña Villada Moirón Dblpacxiage}
+Using Parallel Corpora to Bootstrap Multilingual Semantic Parsers | Kilian Evang {Kilian Evang Dblpjfxbdia}; Johan Bos {Johan Bos Dblpfgxheg}
+Bitext as Word Sense Annotation: Lessons from Evaluating Machine Translation on Lexical Semantics Tasks | Marine Carpuat {Marine Carpuat Dblphbxbich}
+Beyond Parallel Data -- A Decipherment Approach to Machine Translation | Qing Dou {Qing Dou Dblpecxciih}; Kevin Knight {Kevin Knight Dblphhxbgba}
+On Applying and Extending Bitext for Entity Translation | Seung-won Hwang {Seung-won Hwang Dblphxseungwonhwang}
+Lexicalized Reordering Model in Chart-based Machine Translation | ThuyLinh Nguyen {ThuyLinh Nguyen Dblpdfxjcic}
+Discrete Log-Linear Autoencoders for Unsupervised Learning of Linguistic Structure | Waleed Ammar {Waleed Ammar Dblpdixgab}; Chris Dyer {Chris Dyer Dblpebxgijf}; Noah A. Smith {Noah A. Smith Dblpjaxfcae}
+@session Organizers |
+@talk Organizing committee | Chris Dyer {Chris Dyer Dblpebxgijf} [organizer]; Noah A. Smith {Noah A. Smith Dblpjaxfcae} [organizer]; Phil Blunsom {Phil Blunsom Dblpjgxehaf} [organizer]

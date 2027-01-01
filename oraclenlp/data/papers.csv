@@ -1,0 +1,39 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Empathy or Escalation? A Multilingual Framework for Assessing Anxiety-Inducing Language in LLMs,Leonardo Arcangeli; Carlotta Foschini; Ilaria Melis; Giulia Pucci,,,oraclenlp2026.txt
+1,2026,paper,The Sycophancy Matrix: Measuring and Steering Ethos-Driven Sycophancy Across Languages and Cultures,Gabriele Maraia; Micol Menchi; Alessia Fidelibus; Luana Magnante; Irene Orlando; Gaia Palazzi; Fabio Massimo Zanzotto,,,oraclenlp2026.txt
+1,2026,paper,EvenVLM: A Text and Multimodal Dataset for the Even Language with Vision-Language Fine-Tuning,Daniil Makovetskii; Ivan Bondarenko,,,oraclenlp2026.txt
+1,2026,paper,Jako Tako or Fluent? Presenting PoVisLE: A Polish Vision-Language Evaluation,Anna Kołos; Grzegorz Statkiewicz; Karolina Seweryn; Katarzyna Kowol; Karolina Piosek; Wojciech Kusa,,,oraclenlp2026.txt
+1,2026,paper,Chain-of-Thought in a Low-Resource Language: A Factorial Study of Exemplar and Reasoning Language Effects in Urdu,Ateeb Ahmed,,,oraclenlp2026.txt
+1,2026,paper,"Same SQL, Different Decision: Aggregate Risk Hides Cross-Lingual Instability in Text-to-SQL Verification",Avinash Goutham Aluguvelly,,,oraclenlp2026.txt
+1,2026,paper,On-Policy Delta Distillation for Multilingual Math Reasoning,Byeongho Heo; Jaehui Hwang; Sangdoo Yun; Dongyoon Han,,,oraclenlp2026.txt
+1,2026,paper,Cross Lingual Transfer in Tulu Legal Comprehension: Script-Dependent Improvement and RAG-Induced Knowledge Conflict,Sindhu Shetty; Spurthi Setty; Alina Kapanova; Natan Vidra,,,oraclenlp2026.txt
+1,2026,paper,Language-Triggered Value Inconsistencies in Multilingual LLMs,Mauricio Neubecker; Maximilian Eder; Tim Würfl; Jason Hoelscher-Obermaier; Jeyashree Krishnan; Ajay Mandyam Rangarajan,,,oraclenlp2026.txt
+1,2026,paper,MedRECT: A Bilingual Medical Reasoning Benchmark for Error Correction in Clinical Texts,Naoto Iwase; Hiroki Okuyama; Junichiro Iwasawa,,,oraclenlp2026.txt
+1,2026,paper,Country Is Not Enough: Recognition Action Gaps in Cultural Answerability,Aditya Channa; Madhav Kapoor; Jastej Singh,,,oraclenlp2026.txt
+1,2026,paper,"One Vector, Thirty-Eight Languages: Benchmark-Derived Anti-Sycophancy Steering Works Worst Where Sycophancy Is Worst",Avinash Goutham Aluguvelly,,,oraclenlp2026.txt
+1,2026,paper,Does Safety Reasoning Travel? A Multilingual Measurement of Prompt-Injection Attacks and Runtime Monitors in Tool-Using LLM Agents,Ruiyang Zhang,,,oraclenlp2026.txt
+1,2026,paper,Cultural Alignment of Open-Weight LLMs on the Inglehart–Welzel Map,Shav Vimalendiran,,,oraclenlp2026.txt
+1,2026,paper,How Well Do Language Models Handle Romanian Diacritics? A Comparison of Monolingual and Multilingual Architectures,Alexandra Toma; Maria Cristina Popescu,,,oraclenlp2026.txt
+1,2026,paper,Mining Motifs in Fairy Tales,Saba Shahsavari; Alessa Mayer; Fabian M. Suchanek,,,oraclenlp2026.txt
+1,2026,paper,Retrieval-Augmented Generation for Symbolic Folk-Art Interpretation: Comparing Dense and Graph-Based Retrieval Using Korean Minhwa,Minjun Song; Sumin Kim; Junsung Kim; Yebeen Lee; Heung-No Lee,,,oraclenlp2026.txt
+1,2026,paper,We’re Cooked! – Probing LLM Political Alignment Via Conflict-Framed Recipe Translation,Svetlana Gorovaia; Angelica Henestrosa; Ivan P. Yamshchikov,,,oraclenlp2026.txt
+1,2026,paper,UrduBench: An Urdu Reasoning Benchmark using Contextually Ensembled Translations with Human-in-the-Loop,Muhammad Ali Shafique; Areej Mehboob; Layba Fiaz; Muhammad Usman Qadeer; Hamza Farooq,,,oraclenlp2026.txt
+1,2026,paper,Probing the Think–Say Gap on Sensitive Concepts in Chinese and English Open LLMs,Yu-Chieh Wang; Lang-Ching Yeh; Guan-Yu Tseng; Shu-Kai Hsieh,,,oraclenlp2026.txt
+1,2026,paper,Why Calques Look Rare in Hindi Model Output: A Human-Anchored Measurement Study,Abdur Rahman; Vasu Sharma; Mohammad Saifullah,,,oraclenlp2026.txt
+1,2026,paper,CultAct-ML: Measuring Cultural Value Defaults in Multilingual LLM Agents Under Action,Ahmad Fahmid; Jannatul Ferdous Mim; Md Adnan Arefeen,,,oraclenlp2026.txt
+1,2026,paper,Sample-Matched Comparisons Overstate Test-Time Compute Gains,Srinivas Harish,,,oraclenlp2026.txt
+1,2026,paper,Tokenization Sets the Measurement Scale for Cross-Lingual Diagnostics,Arij Riabi; Valentin Noël,,,oraclenlp2026.txt
+1,2026,paper,"Preserving Identity, Losing Practice: Religious Schema Transfer in Culturally Grounded Multi-Turn LLM Advice",Muhammad Junaid Iqbal; Fabio Massimo Zanzotto; Usman Nawaz; Tahir Alyas,,,oraclenlp2026.txt
+1,2026,paper,SQARB: A Benchmark of Sophisticated Question Answering and Reasoning in Belarusian,Vladislav Poritski; Oksana Volchek; Maksim Aparovich; Volha Harytskaya; Pavel Smrz,,,oraclenlp2026.txt
+1,2026,paper,It Knows More Than It Can Say: Self-Evolving Prompts for Extremely Low-Resource Languages,Gaurav Sarkar; Jay Gala,,,oraclenlp2026.txt
+1,2026,paper,Beyond Surface Form: Probing Script and Discourse-Marker Sensitivity in Marathi LLM Reasoning,Tejas Patil; Barnali Chetia,,,oraclenlp2026.txt
+1,2026,paper,Investigating the Role of Reasoning-Language Alignment in Monolingual Retrieval-Augmented Generation,Oliver Hauck; Mario Sanz-Guerrero; Katharina von der Wense,,,oraclenlp2026.txt
+1,2026,paper,The IOL-AI Challenge: An Open Challenge towards Advancing Linguistic Reasoning,Eduardo Sánchez; Rita Berrada; Dan-Mircea Mirea; Sara Rajaee; Alexander Piperski; Ana Meta Dolinar; Boris Iomdin; Andrey Nikulin; Mariya Shmatova; Marzieh Fadaee; Julia Kreutzer,,,oraclenlp2026.txt
+1,2026,paper,Recognized but Not Produced: A Generation Benchmark for Culturally Specific Kinship Terms,Sahil Pardasani; Madhusudan Singh,,,oraclenlp2026.txt
+1,2026,paper,Knowledge-Graph Based Augmentation versus Retrieval Augmented Generation for Cultural-Related Question Answering,Pablo Poulenard; Yannis Karmim; Valentin Barrière,,,oraclenlp2026.txt
+1,2026,paper,Do Multilingual Models Represent Colour Differently Across Languages? The Gap Is in the Vocabularies,Rong Wang,,,oraclenlp2026.txt
+1,2026,paper,Naturalistic Measure of Social Norms Alignment,Yevhen Kostiuk; Kenneth Enevoldsen; Peter Bjerregaard Vahlstrup; Márton Kardos; Kristoffer Nielbo,,,oraclenlp2026.txt
+1,2026,paper,Prompt as Stratified Interface: Decomposing Label-Mediated Effects in Chinese-English NLI,Hua Zhao; Zhiqing Yang; Michelle Mingyue Gu,,,oraclenlp2026.txt
+1,2026,paper,A Vision for Cultural Alignment: Opportunities and Safety Imperatives for AI in Mental Health Support,Ratna Kandala; Akshata Kishore Moharir; Niva Manchanda; Samantha Adorno,,,oraclenlp2026.txt
+1,2026,session,Organizers,,,,oraclenlp2026.txt
+1,2026,talk,Organizing committee,Leonardo Ranaldi (organizer); Giulia Pucci (organizer); Federico Ranaldi (organizer); Marco Valentino (organizer); Alexandra Birch (organizer); Fabio Massimo Zanzotto (organizer),Organizers,,oraclenlp2026.txt

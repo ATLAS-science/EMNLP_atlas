@@ -1,0 +1,31 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:andrew-finch-dblpacxcdfe,Andrew Finch,,1,0,0,0,0,0,0,2011,2011,2011,3,1,high,one spelling of the name
+name:brian-murphy,Brian Murphy,,1,0,0,0,0,0,0,2011,2011,2011,1,6,high,one spelling of the name
+name:carolyn-p-rose-dblprxcarolynpensteinrose,Carolyn P. Rosé,,1,0,0,0,0,0,0,2011,2011,2011,2,3,high,one spelling of the name
+name:david-adamson-dblpcgxbbefj,David Adamson,,1,0,0,0,0,0,0,2011,2011,2011,2,3,high,one spelling of the name
+name:dietmar-schabus-dblpejxhhca,Dietmar Schabus,,1,0,0,0,0,0,0,2011,2011,2011,2,4,high,one spelling of the name
+name:egon-w-stemle-dblpiexcgb,Egon W. Stemle,,1,0,0,0,0,0,0,2011,2011,2011,1,6,high,one spelling of the name
+name:eiichiro-sumita-dblpjfxfegf,Eiichiro Sumita,,1,0,0,0,0,0,0,2011,2011,2011,3,1,high,one spelling of the name
+name:izaskun-etxeberria-dblpgfxidee,Izaskun Etxeberria,,1,0,0,0,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
+name:inaki-alegria-dblphhxcfbd,Iñaki Alegria,,1,0,0,0,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
+name:mans-hulden-dblpgjxbgcf,Mans Hulden,,1,0,0,0,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
+name:marian-trnka-dblpcdxeide,Marián Trnka,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:michael-paul-dblpjexcfag,Michael Paul,,1,0,0,0,0,0,0,2011,2011,2011,3,1,high,one spelling of the name
+name:michael-pucher-dblpgbxecda,Michael Pucher,,1,0,0,0,0,0,0,2011,2011,2011,2,4,high,one spelling of the name
+name:milan-rusko-dblpihxcajj,Milan Rusko,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:milos-cernak-dblpgaxcdhi,Miloš Cerňak,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:montse-maritxalar-dblpchxgjhj,Montse Maritxalar,,1,0,0,0,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
+name:nadja-kerschhofer-puhalo-dblpbcexjbch,Nadja Kerschhofer-Puhalo,,1,0,0,0,0,0,0,2011,2011,2011,2,4,high,one spelling of the name
+name:nizar-habash-dblpdexbjji,Nizar Habash,,1,0,0,0,0,0,0,2011,2011,2011,1,7,high,one spelling of the name
+name:palmira-marrafa-dblpcaxgiah,Palmira Marrafa,,1,0,0,0,0,0,0,2011,2011,2011,2,5,high,one spelling of the name
+name:paul-r-dixon-dblphixegjj,Paul R. Dixon,,1,0,0,0,0,0,0,2011,2011,2011,3,1,high,one spelling of the name
+name:philip-gianfortoni-dblpiaxddgd,Philip Gianfortoni,,1,0,0,0,0,0,0,2011,2011,2011,2,3,high,one spelling of the name
+name:raquel-amaro-dblpbdxdgfh,Raquel Amaro,,1,0,0,0,0,0,0,2011,2011,2011,2,5,high,one spelling of the name
+name:sakhia-darjaa-dblpdcxfhhh,Sakhia Darjaa,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:sara-mendes-dblpadxfjcb,Sara Mendes,,1,0,0,0,0,0,0,2011,2011,2011,2,5,high,one spelling of the name
+name:wael-salloum-dblpbchxacbg,Wael Salloum,,1,0,0,0,0,0,0,2011,2011,2011,1,7,high,one spelling of the name
+name:yves-scherrer-dblpgfxgghb,Yves Scherrer,,1,0,0,0,0,0,0,2011,2011,2011,0,8,high,one spelling of the name
+name:stefan-benus-dblpdbxcbcg,Štefan Beňuš,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:friedrich-neubarth-dblpgbxeeca,Friedrich Neubarth,,0,0,0,0,0,1,0,2011,2011,2011,0,-1,medium,"speaker or session chair only, known by name"
+name:harald-trost-dblpacxgdcg,Harald Trost,,0,0,0,0,0,1,0,2011,2011,2011,0,-1,medium,"speaker or session chair only, known by name"
+name:jeremy-jancsary-dblpbcxfeeh,Jeremy Jancsary,,0,0,0,0,0,1,0,2011,2011,2011,0,-1,medium,"speaker or session chair only, known by name"

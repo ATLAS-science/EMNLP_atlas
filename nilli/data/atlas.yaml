@@ -1,0 +1,24 @@
+# Settings of the NILLI atlas. It has no repository of its own: it lives in
+# the folder nilli/ of this conference atlas, and its page is docs/nilli/
+# (build: ATLAS_SUB=nilli). Made by tools/import_workshops.py.
+id: nilli
+short: "NILLI"
+name: "Workshop on Novel Ideas in Learning-to-Learn through Interaction"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/EMNLP_atlas
+site: https://atlas-science.github.io/EMNLP_atlas/nilli/
+intro: >-
+  Every circle is a person who took part in NILLI (Workshop on Novel Ideas in Learning-to-Learn through Interaction).
+  It is about programs that learn by talking and acting.
+  It was held together with EMNLP, the Conference on Empirical Methods in Natural Language Processing (2021-2023), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 2021-2023 (the page of the workshop does not name them or their authors).
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

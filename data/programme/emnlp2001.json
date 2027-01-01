@@ -1,0 +1,235 @@
+{
+ "year": 2001,
+ "source": "https://www.cs.cornell.edu/home/llee/emnlp/program.html",
+ "read": "2027-01-01",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Paucity Shmaucity -- What Can We Do With A Trillion Words?",
+     "authors": [
+      "Eric Brill {Eric Brill Dblpbixdghh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "When Does EM Work?",
+     "authors": [
+      "Eugene Charniak {Eugene Charniak Dblpcxecharniak}",
+      "Kevin Knight {Kevin Knight Dblphhxbgba}",
+      "Ted Pedersen {Ted Pedersen Dblphbxhja}",
+      "Stefan Riezler {Stefan Riezler Dblpddxcgdb}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "What Works and What Doesn't? Industrial Perspectives",
+     "authors": [
+      "Adam Berger {Adam Berger Dblpajxddcc}",
+      "David Evans {David Evans Dblpexdavidevans}",
+      "Joshua Goodman {Joshua Goodman Dblpgxjoshuagoodman}",
+      "Lynette Hirschman {Lynette Hirschman Dblpgjxfieg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Learning",
+   "chairs": [
+    "Paola Velardi {P. Velardi Dblpbcxciah}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Limitations of Co-Training for Natural Language Learning from Large Datasets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Sequential Model for Multi-Class Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Within-Sentence Semantic Coherence",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation",
+   "chairs": [
+    "Kenneth Church {Kenneth Church Dblpcxkennethwardchurch}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Knowledge Sources for Word-Level Translation Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Lexical Mapping Model of English-Korean Bitext Using Structural Features",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Text Categorization",
+   "chairs": [
+    "Wessel Kraaij {Wessel Kraaij Dblpkxwesselkraaij}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Stacking Classifiers for Anti-Spam Filtering of E-Mail",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Feature Space Restructuring for SVMs with Application to Text Categorization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Bins to Empirically Estimate Term Weights for Text Categorization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Question Answering and Information Extraction",
+   "chairs": [
+    "Roman Yangarber {Roman Yangarber Dblpfgxefic}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Question Answering Using a Large Text Database: A Machine Learning Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Information Extraction Using the Structured Language Model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Lexical Acquisition and Text Segmentation",
+   "chairs": [
+    "David Yarowsky {David Yarowsky Dblpcfxdiaf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Classifying the Semantic Relations in Noun Compounds via a Domain-Specific Lexical Hierarchy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Unknown Word Problem: a Morphological Analysis of Japanese Using Maximum Entropy Aided by a Dictionary",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Is Knowledge-Free Induction of Multiword Unit Dictionary Headwords a Solved Problem?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Latent Semantic Analysis for Text Segmentation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [
+    "Marti Hearst {Marti Hearst Dblphxmartiahearst}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Detecting Short Passages of Similar Text in Large Document Collections",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hybrid Text Mining for Finding Abbreviations and their Definitions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Spoken Language Output",
+   "chairs": [
+    "Roni Rosenfeld {Ronald Rosenfeld Dblprxronaldrosenfeld}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic Corpus-based Tone Prediction using K-ToBI Representation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Probabilistic Context-Free Grammars for Syllabification and Grapheme-to-Phoneme Conversion",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "POS Tagging and Corpus Analysis",
+   "chairs": [
+    "Thorsten Brants {Thorsten Brants Dblpcjxbhgf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Comparing Data-Driven Learning Algorithms for PoS Tagging of Swedish",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Impact of Quality and Quantity of Corpora on Stochastic Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Corpus Variation and Parser Performance",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpajxddcc": "09/3322",
+  "Dblpbcxciah": "12/2807",
+  "Dblpbixdghh": "18/3677",
+  "Dblpcfxdiaf": "25/3805",
+  "Dblpcjxbhgf": "29/1765",
+  "Dblpcxecharniak": "c/ECharniak",
+  "Dblpcxkennethwardchurch": "c/KennethWardChurch",
+  "Dblpddxcgdb": "33/2631",
+  "Dblpexdavidevans": "e/DavidEvans",
+  "Dblpfgxefic": "56/4582",
+  "Dblpgjxfieg": "69/5846",
+  "Dblpgxjoshuagoodman": "g/JoshuaGoodman",
+  "Dblphbxhja": "71/790",
+  "Dblphhxbgba": "77/1610",
+  "Dblphxmartiahearst": "h/MartiAHearst",
+  "Dblpkxwesselkraaij": "k/WesselKraaij",
+  "Dblprxronaldrosenfeld": "r/RonaldRosenfeld"
+ }
+}

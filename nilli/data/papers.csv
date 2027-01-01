@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,session,Organizers,,,,nilli2021.txt
+1,2021,talk,Organizing committee,Prasanna Parthasarathi (organizer); Koustuv Sinha (organizer); Kalesha Bullard (organizer); Adina Williams (organizer); Marc-Alexandre Côté (organizer); Sarath Chandar (organizer); Joelle Pineau (organizer),Organizers,,nilli2021.txt
+2,2022,session,Talks and panels,,,,nilli2022.txt
+2,2022,invited,Invited talk,Jakob Foerster,Talks and panels,,nilli2022.txt
+2,2022,invited,Invited talk,Jacob Andreas,Talks and panels,,nilli2022.txt
+2,2022,invited,Invited talk,Karthik Narasimhan,Talks and panels,,nilli2022.txt
+2,2022,invited,Invited talk,Joyce Chai,Talks and panels,,nilli2022.txt
+2,2022,invited,Invited talk,Mark Riedl,Talks and panels,,nilli2022.txt
+2,2022,invited,Invited talk,Maja Rita Rudolph,Talks and panels,,nilli2022.txt
+2,2022,session,Organizers,,,,nilli2022.txt
+2,2022,talk,Organizing committee,Prasanna Parthasarathi (organizer); Marc-Alexandre Côté (organizer),Organizers,,nilli2022.txt
+3,2023,session,Talks and panels,,,,nilli2023.txt
+3,2023,invited,Invited talk,Yoav Artzi,Talks and panels,,nilli2023.txt
+3,2023,invited,Invited talk,Alison Smith-Renner,Talks and panels,,nilli2023.txt
+3,2023,invited,Invited talk,Linxi Fan,Talks and panels,,nilli2023.txt
+3,2023,invited,Interacting with Code LLMs,Daniel Fried,Talks and panels,,nilli2023.txt
+3,2023,session,Organizers,,,,nilli2023.txt
+3,2023,talk,Organizing committee,Prasanna Parthasarathi (organizer); Chinnadhurai Sankar (organizer); Khyathi Chandu (organizer); Marc-Alexandre Côté (organizer),Organizers,,nilli2023.txt

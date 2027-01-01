@@ -1,0 +1,18 @@
+# NewSum 2017, held with EMNLP 2017
+# source: https://aclanthology.org/volumes/W17-45/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Video Highlights Detection and Summarization with Lag-Calibration based on Concept-Emotion Mapping of Crowdsourced Time-Sync Comments | Qing Ping {Qing Ping Dblpbgaxbfhh}; Chaomei Chen {Chaomei Chen Dblpcxchaomeichen}
+Multimedia Summary Generation from Online Conversations: Current Approaches and Future Directions | Enamul Hoque {Enamul Hoque Dblpecixgedi}; Giuseppe Carenini {Giuseppe Carenini Dblpdaxdjje}
+Low-Resource Neural Headline Generation | Ottokar Tilk {Ottokar Tilk Dblpbfbxhccb}; Tanel Alumäe {Tanel Alumäe Dblphixcceh}
+Towards Improving Abstractive Summarization via Entailment Generation | Ramakanth Pasunuru {Ramakanth Pasunuru Dblpbjjxbhei}; Han Guo {Han Guo Dblpbcexggci}; Mohit Bansal {Mohit Bansal Dblpdcxfced}
+Coarse-to-Fine Attention Models for Document Summarization | Jeffrey Ling {Jeffrey Ling Dblpbfhxibha}; Alexander Rush {Alexander Rush Dblpghxjabc}
+Automatic Community Creation for Abstractive Spoken Conversations Summarization | Karan Singla {Karan Singla Dblpbihxcbbg}; Evgeny Stepanov {Evgeny Stepanov Dblpfjxihfi}; Ali Orkan Bayer {Ali Orkan Bayer Dblpbcfxheef}; Giuseppe Carenini {Giuseppe Carenini Dblpdaxdjje}; Giuseppe Riccardi {Giuseppe Riccardi Dblpchxbdbd}
+Combining Graph Degeneracy and Submodularity for Unsupervised Extractive Summarization | Antoine Tixier {Antoine Tixier Dblpbiixgaea}; Polykarpos Meladianos {Polykarpos Meladianos Dblpbgdxgcha}; Michalis Vazirgiannis {Michalis Vazirgiannis Dblpvxmvazirgiannis}
+TL;DR: Mining Reddit to Learn Automatic Summarization | Michael Völske {Michael Völske Dblpfjxbacij}; Martin Potthast {Martin Potthast Dblpihxgfhd}; Shahbaz Syed {Shahbaz Syed Dblpcafxjdaf}; Benno Stein {Benno Stein Dblpgjxeiagyb}
+Topic Model Stability for Hierarchical Summarization | John Miller {John Miller Dblphaxegag}; Kathleen McCoy {Kathleen McCoy Dblpbebxdjcg}
+Learning to Score System Summaries for Better Content Selection Evaluation | Maxime Peyrard {Maxime Peyrard Dblpbiexdhcb}; Teresa Botschen {Teresa Botschen Dblpcafxjcfj}; Iryna Gurevych {Iryna Gurevych Dblpifxgcab}
+Revisiting the Centroid-based Method: A Strong Baseline for Multi-Document Summarization | Demian Gholipour Ghalandari {Demian Gholipour Ghalandari Dblpcafxcffa}
+Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset | Piji Li {Piji Li Dblphhxichi}; Lidong Bing {Lidong Bing Dblpfdxggcf}; Wai Lam {Wai Lam Dblpeixbhah}
+A Pilot Study of Domain Adaptation Effect for Neural Abstractive Summarization | Xinyu Hua {Xinyu Hua Dblpcaaxhjbb}; Lu Wang {Lu Wang Dblpejxdiaayi}
+@session Organizers |
+@talk Organizing committee | Lu Wang [organizer]; Jackie Chi Kit Cheung {Jackie Chi Kit Cheung Dblpaaxjabc} [organizer]; Giuseppe Carenini {Giuseppe Carenini Dblpdaxdjje} [organizer]; Fei Liu {Fei Liu Dblpgexbdfaye} [organizer]

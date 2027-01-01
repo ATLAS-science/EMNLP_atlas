@@ -1,0 +1,19 @@
+# Unsupervised Learning 2011, held with EMNLP 2011
+# source: https://aclanthology.org/volumes/W11-22/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Unsupervised NLP and Human Language Acquisition: Making Connections to Make Progress | Sharon Goldwater {Sharon Goldwater Dblphfxfhjj}
+Structured Databases of Named Entities from Bayesian Nonparametrics | Jacob Eisenstein {Jacob Eisenstein Dblpicxcdaf}; Tae Yano {Tae Yano Dblpdfxibfj}; William Cohen {William Cohen Dblpcxwwcohen}; Noah Smith {Noah Smith Dblpjaxfcae}; Eric Xing {Eric Xing Dblpdgxdiff}
+Unsupervised Cross-Lingual Lexical Substitution | Marianna Apidianaki {Marianna Apidianaki Dblpfdxbhbc}
+Reducing the Size of the Representation for the uDOP-Estimate | Christoph Teichmann {Christoph Teichmann Dblpbggxbhdi}
+Evaluating unsupervised learning for natural language processing tasks | Andreas Vlachos {Andreas Vlachos Dblpbixbahbyb}
+Unsupervised Language-Independent Name Translation Mining from Wikipedia Infoboxes | Wen-Pin Lin {Wen-Pin Lin Dblpfexjbde}; Matthew Snover {Matthew Snover Dblpjcxcabb}; Heng Ji {Heng Ji Dblpgbxceaiyb}
+Twitter Polarity Classification with Label Propagation over Lexical Links and the Follower Graph | Michael Speriosu {Michael Speriosu Dblpbbhxeahb}; Nikita Sudan {Nikita Sudan Dblphexefdg}; Sid Upadhyay {Sid Upadhyay Dblpccdxcdie}; Jason Baldridge {Jason Baldridge Dblpjaxggbh}
+Unsupervised Bilingual POS Tagging with Markov Random Fields | Desai Chen {Desai Chen Dblpcixjabe}; Chris Dyer {Chris Dyer Dblpebxgijf}; Shay B. Cohen {Shay B. Cohen Dblpaexfgcj}; Noah Smith {Noah Smith Dblpjaxfcae}
+Unsupervised Concept Annotation using Latent Dirichlet Allocation and Segmental Methods | Nathalie Camelin {Nathalie Camelin Dblpaixbhbh}; Boris Detienne {Boris Detienne Dblpgdxhaga}; Stéphane Huet {Stéphane Huet Dblpfixcdcc}; Dominique Quadri {Dominique Quadri Dblpgjxdcji}; Fabrice Lefèvre {Fabrice Lefèvre Dblphaxhfbi}
+Unsupervised Mining of Lexical Variants from Noisy Text | Stephan Gouws {Stephan Gouws Dblpbbgxagbi}; Dirk Hovy {Dirk Hovy Dblpicxibfj}; Donald Metzler {Donald Metzler Dblpjfxcchc}
+Lightly-Supervised Training for Hierarchical Phrase-Based Machine Translation | Matthias Huck {Matthias Huck Dblpjbxbbece}; David Vilar {David Vilar Dblpagxgiid}; Daniel Stein {Daniel Stein Dblpeexfeae}; Hermann Ney {Hermann Ney Dblpnxhermannney}
+Unsupervised Alignment for Segmental-based Language Understanding | Stéphane Huet {Stéphane Huet Dblpfixcdcc}; Fabrice Lefèvre {Fabrice Lefèvre Dblphaxhfbi}
+Unsupervised Name Ambiguity Resolution Using A Generative Model | Zornitsa Kozareva {Zornitsa Kozareva Dblpgdxfdcb}; Sujith Ravi {Sujith Ravi Dblpdjxfbbb}
+Measuring the Impact of Sense Similarity on Word Sense Induction | David Jurgens {David Jurgens Dblpeixegbd}; Keith Stevens {Keith Stevens Dblpddxjabd}
+@session Organizers |
+@talk Organizing committee | Omri Abend {Omri Abend Dblpdaxibfj} [organizer]; Anna Korhonen {Anna Korhonen Dblpbexgfdc} [organizer]; Ari Rappoport {Ari Rappoport Dblpaexebc} [organizer]; Roi Reichart {Roi Reichart Dblpjgxfecj} [organizer]

@@ -1,0 +1,26 @@
+# MINT 2026, held with EMNLP 2026
+# source: https://aclanthology.org/volumes/2026.mint-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Multi-modal, Multi-Speaker Dialogue Turns Modeling with Multi-modal LLMs | Lukas Hilgert {Lukas Hilgert Dblpecaxfaaj}; Jan Niehues {Jan Niehues Dblpbcaxadgf}
+From Output Metrics to Cognitive Process: Disfluency and Lexical Entrainment for Evaluating Real-Time AI-Mediated Communication | Wanqing Psyche He {Wanqing Psyche He Dblpdjfxecci}; Susan Fussell {Susan Fussell Dblpcaxejah}
+Cadence-Stratified Multimodal Perception for Real-Time Child–Robot Interaction | Marwan Mohammed; Javad Zarrin {Javad Zarrin Dblpbfgxihga}; Salma ElSayed {Salma ElSayed Dblpdjbxaahh}; Vera Kempe {Vera Kempe Dblpcixjcgi}
+Multimodal Code-Mixed Hindi-English Dataset For Humor Recognition in Conversations | Abhishek Singh Bisht {Abhishek Singh Bisht Dblpdfaxiiee}; Rakesh Kumar; Amrita Chaturvedi {Amrita Chaturvedi Dblpbdgxidhf}
+Heads That Ask: Prosody of Questionhood in Whispering and Mutual (In)visibility of Speakers | Nasim Mahdinazhad Sardhaei {Nasim Mahdinazhad Sardhaei Dblpddaxijih}; Marzena Zygis {Marzena Zygis Dblpbigxfahb}; Hamid Sharifzadeh {Hamid Sharifzadeh Dblpcifxadbg}
+Exploring Multimodal Turn-Taking Cues in Face-to-Face Conversation using Voice Activity Projection | Willem Berner {Willem Berner Dblpeehxjefc}; Julio Cesar Cavalcanti {Julio Cesar Cavalcanti Dblpdhjxhbga}; Kalle Åström {Kalle Åström Dblpefxcajh}; Gabriel Skantze {Gabriel Skantze Dblpfexdibc}
+Automatic Annotation of Co-speech Gesture for Multimodal Communication Research – A Framework and a Case Study | Ilya Burenko {Ilya Burenko Dblpcjdxihhi}; Peter Uhrig {Peter Uhrig Dblpbcgxiggc}; Anna Wilson {Anna Wilson Dblpbgdxfhcj}
+Same Motions, Different Winners: The Gesture-Generation Leaderboard and Its Human Agreement Are Configuration-Tunable | Deep Gandhi {Deep Gandhi Dblpddbxehbj}; Ali Asaria {Ali Asaria Dblpedjxihad}; Tony Salomone {Tony Salomone Dblpedjxjdjf}
+Behavioral Alignment and the Engagement for Non-Speaking Participants in Online Meetings | Trung Duc Anh Dang {Trung Duc Anh Dang Dblpddaxjedg}; Zhiqing Peng {Zhiqing Peng Dblpbfdxihij}; Patrizia Paggio {Patrizia Paggio Dblpdbxggid}
+Including Non-Manual Markers in Studies of American Sign Language Dialogue | Jillian Stebbins; Amber Hamilton {Amber Hamilton Dblpeaaxhegi}; Emily Nover; Stephanie Patterson {Stephanie Patterson Dblpcbjxdjhg}; Allison Fitch {Allison Fitch Dblpbhfxjgej}; Patrick Boudreault {Patrick Boudreault Dblpcfbxfidh}; Raja Kushalnagar {Raja Kushalnagar Dblpgcxidfj}; Cecilia O Alm {Cecilia O Alm Dblpfjxbbhf}
+Do Motion Tokenizers for Co-Speech Gesture Generation Encode Gesture Semantics? | Varsha Suresh {Varsha Suresh Dblpchbxadcf}; Divij Jain {Divij Jain Dblpdhixfjgc}; Jia Liu {Jia Liu Dblpejxbcef}; M. Hamza Mughal {M. Hamza Mughal Dblpcihxcagd}; Vera Demberg {Vera Demberg Dblpiaxddae}
+Looking for Objects and Looking for Help: Robot Gaze Elicits Human Cooperation | Anna Manaseryan {Anna Manaseryan Dblpedfxjicd}; Thi Lan Anh Bui; Casey Kennington {Casey Kennington Dblphdxibgd}
+Speaker gaze and disfluencies during storytelling toward a robot or a human: The role of partner type and temperamental shyness | Nils Frederik Tolksdorf {Nils Frederik Tolksdorf Dblpcgcxbhif}; Adriana Hanulíková {Adriana Hanulíková Dblpjcxjffe}
+FriendBench: Benchmarking Dyadic Familiarity Inference in Humans and Multimodal Large Language Models | Jeffrey M. Girard {Jeffrey M. Girard Dblpaaxbahib}; Jason Zheng {Jason Zheng Dblphhxfcdc}; Jacqueline Romero Vertino {Jacqueline Romero Vertino Dblpeedxcghf}; Antony D’Avirro {Antony D’Avirro Dblpdeixgjej}; Benjamin Peloquin {Benjamin Peloquin Dblpcbcxfbfj}
+MentaLED: A Multimodal Conversational Agent for Mental Health Support Using Linguistic and Paralinguistic Speech Cues | Changhyun Kim {Changhyun Kim Dblpbaxeafd}; Dahye Kim; Eunseon Seong {Eunseon Seong Dblpdcfxbgia}; Harim Lee {Harim Lee Dblpccexbagd}; Sangyool Lee {Sangyool Lee Dblpdgexibgg}; Dong-Kyu Chae {Dong-Kyu Chae Dblpbcjxcdfh}
+Annotating and Recognizing the Palm Up Open Hand Gesture in Dutch | Fenna Berger; Alan Cienki {Alan Cienki Dblpbcexcfdf}; Lucia Donatelli {Lucia Donatelli Dblpccfxgcch}
+The Hidden Cost of Personality: How Conditioning Methods Disrupt Gesture Generation in Small Language Models | Tova Radhe; Alessio Galatolo {Alessio Galatolo Dblpcjdxjdjf}
+Gaze as Evidence for Common Grounding: A Cross-Corpus Analysis of MapTask and MUNDEX | Nan Li {Nan Li Dblpiexdhjfyih}; Albert Gatt {Albert Gatt Dblpdixddja}; Massimo Poesio {Massimo Poesio Dblpgaxgdde}
+@session Talks and panels |
+@invited Invited talk | Vera Demberg {Vera Demberg Dblpiaxddae}
+@invited Invited talk | Judith Holler {Judith Holler Dblpgjxdagf}
+@session Organizers |
+@talk Organizing committee | Esam Ghaleb {Esam Ghaleb Dblpbfaxheie} [organizer]; Ece Takmaz {Ece Takmaz Dblpcdjxeicg} [organizer]; Diego Frassinelli {Diego Frassinelli Dblpbhgxacbg} [organizer]; Bulat Khaertdinov {Bulat Khaertdinov Dblpcjdxjjif} [organizer]; Raquel Fernández {Raquel Fernández Dblpacxfdie} [organizer]; Zerrin Yumak {Zerrin Yumak Dblpbdxbjhe} [organizer]; Asli Ozyurek {Asli Ozyurek Dblpbfxcdfe} [organizer]

@@ -1,0 +1,23 @@
+# Settings of the BLGNLP atlas. It has no repository of its own: it lives in
+# the folder blgnlp/ of this conference atlas, and its page is docs/blgnlp/
+# (build: ATLAS_SUB=blgnlp). Made by tools/import_workshops.py.
+id: blgnlp
+short: "BLGNLP"
+name: "Workshop on Building Linguistically Generalizable NLP Systems"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/EMNLP_atlas
+site: https://atlas-science.github.io/EMNLP_atlas/blgnlp/
+intro: >-
+  Every circle is a person who took part in BLGNLP (Workshop on Building Linguistically Generalizable NLP Systems).
+  It is about build it, break it: do language programs work on new kinds of text?.
+  It was held together with EMNLP, the Conference on Empirical Methods in Natural Language Processing (2017), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and organizers come from the books of the workshop in the ACL Anthology, the open library of the study of
+  language with computers; dblp, the computer science bibliography, gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

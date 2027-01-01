@@ -1,0 +1,696 @@
+{
+ "year": 2022,
+ "source": "https://github.com/acl-org/emnlp-2022",
+ "read": "2027-01-01",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "The multimodal language faculty and the visual languages of comics",
+     "authors": [
+      "Neil Cohn {Neil Cohn Dblpbexifdb}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Towards a Foundation for AGI",
+     "authors": [
+      "Gary Marcus {Gary Marcus Dblpbgexfjbj}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Towards a Responsible NLP: Walking the walk",
+     "authors": [
+      "Mona Diab {Mona Diab Dblpbfxedaf}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Takeaways from a systematic study of 75K models on Hugging Face",
+     "authors": [
+      "Nazneen Rajani {Nazneen Rajani Dblpbggxbhcj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Industry Track Panel: Careers in NLP",
+   "chairs": [
+    "Yunyao Li {Yunyao Li Dblpgaxcdbj}"
+   ],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Careers in NLP",
+     "authors": [
+      "Bing Xiang {Bing Xiang Dblpicxfefg}",
+      "Hatem Haddad {Hatem Haddad Dblpadxejec}",
+      "Asli Celikyilmaz {Asli Celikyilmaz Dblpbfxdhce}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "TACL Papers",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Morphology Without Borders: Clause-Level Morphology",
+     "authors": [
+      "Omer Goldman {Omer Goldman Dblpcajxjiie}",
+      "Reut Tsarfaty {Reut Tsarfaty Dblpcbxdhbg}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "OPAL: Ontology-Aware Pretrained Language Model for End-to-End Task-Oriented Dialogue",
+     "authors": [
+      "Zhi Chen",
+      "Yuncong Liu {Yuncong Liu Dblpchfxjbed}",
+      "Lu Chen {Lu Chen Dblpgjxbfhyc}",
+      "Su Zhu {Su Zhu Dblpbgaxibee}",
+      "Mengyue Wu {Mengyue Wu Dblpicxcebg}",
+      "Kai Yu {Kai Yu Dblpyxkaiyu}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Improving the Domain Adaptation of Retrieval Augmented Generation (RAG) Models for Open Domain Question Answering",
+     "authors": [
+      "Shamane Siriwardhana {Shamane Siriwardhana Dblpccixfdif}",
+      "Rivindu Weerasekera {Rivindu Weerasekera Dblpcdaxibhb}",
+      "Elliott Wen {Elliott Wen Dblpbifxdjdj}",
+      "Tharindu Kaluarachchi {Tharindu Kaluarachchi Dblpbiixaebd}",
+      "Rajib Rana {Rajib Rana Dblpbdgxfjed}",
+      "Suranga Nanayakkara {Suranga Nanayakkara Dblpabxjdai}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Transformer Grammars: Augmenting Transformer Language Models with Syntactic Inductive Biases at Scale",
+     "authors": [
+      "Laurent Sartran {Laurent Sartran Dblpcejxjcce}",
+      "Samuel Barrett {Samuel Barrett Dblpdjxcjef}",
+      "Adhiguna Kuncoro {Adhiguna Kuncoro Dblpbhgxfbif}",
+      "Miloš Stanojević {Miloš Stanojević Dblpbfdxjfja}",
+      "Phil Blunsom {Phil Blunsom Dblpjgxehaf}",
+      "Chris Dyer {Chris Dyer Dblpebxgijf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "True Few-Shot Learning with Prompts—A Real-World Perspective",
+     "authors": [
+      "Timo Schick {Timo Schick Dblpcadxjbhg}",
+      "Hinrich Schütze {Hinrich Schütze Dblpsxhinrichschutze}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Generate, Annotate, and Learn: NLP with Synthetic Text",
+     "authors": [
+      "Xuanli He {Xuanli He Dblpbicxbifj}",
+      "Islam Nassar {Islam Nassar Dblpcffxggfa}",
+      "Jamie Kiros {Jamie Kiros Dblpcccxjejf}",
+      "Gholamreza Haffari {Gholamreza Haffari Dblpfhxfbcj}",
+      "Mohammad Norouzi {Mohammad Norouzi Dblpbcxhgfjyc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Learning English with Peppa Pig",
+     "authors": [
+      "Mitja Nikolaus {Mitja Nikolaus Dblpcecxidgh}",
+      "Afra Alishahi {Afra Alishahi Dblpgjxigjj}",
+      "Grzegorz Chrupała {Grzegorz Chrupała Dblpbjxbdhj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Structural Persistence in Language Models: Priming as a Window into Abstract Language Representations",
+     "authors": [
+      "Arabella Sinclair {Arabella Sinclair Dblpccaxeicb}",
+      "Jaap Jumelet {Jaap Jumelet Dblpccfxhhbb}",
+      "Willem Zuidema {Willem Zuidema Dblpghxbabg}",
+      "Raquel Fernández {Raquel Fernández Dblpacxfdie}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "ProoFVer: Natural Logic Theorem Proving for Fact Verification",
+     "authors": [
+      "Amrith Krishna {Amrith Krishna Dblpbgaxedag}",
+      "Sebastian Riedel {Sebastian Riedel Dblpbixddeiyb}",
+      "Andreas Vlachos {Andreas Vlachos Dblpbixbahbyb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Naturalistic Causal Probing for Morpho-Syntax",
+     "authors": [
+      "Afra Amini {Afra Amini Dblpchaxejfj}",
+      "Tiago Pimentel {Tiago Pimentel Dblpcadxicjc}",
+      "Clara Meister {Clara Meister Dblpcefxheif}",
+      "Ryan Cotterell {Ryan Cotterell Dblpbegxedgb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Modeling Non-Cooperative Dialogue: Theoretical and Empirical Insights",
+     "authors": [
+      "Anthony Sicilia {Anthony Sicilia Dblpccdxdcei}",
+      "Tristan Maidment {Tristan Maidment Dblpcijxabgh}",
+      "Pat Healy {Pat Healy Dblpdcexehhe}",
+      "Malihe Alikhani {Malihe Alikhani Dblpbgdxcbhb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Diff-Explainer: Differentiable Convex Optimization for Explainable Multi-hop Inference",
+     "authors": [
+      "Mokanarangan Thayaparan {Mokanarangan Thayaparan Dblpbibxfbig}",
+      "Marco Valentino {Marco Valentino Dblpcbcxdfdd}",
+      "Deborah Ferreira {Deborah Ferreira Dblpcfgxbfib}",
+      "Julia Rozanova {Julia Rozanova Dblpcfgxbfei}",
+      "André Freitas {Andre Freitas Dblpehxjeaj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Learning Fair Representations via Rate-Distortion Maximization",
+     "authors": [
+      "Somnath Basu Roy Chowdhury {Somnath Basu Roy Chowdhury Dblpbjaxhfdf}",
+      "Snigdha Chaturvedi {Snigdha Chaturvedi Dblphhxihaa}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Template-based Abstractive Microblog Opinion Summarization",
+     "authors": [
+      "Iman Munire Bilal {Iman Munire Bilal Dblpcjgxcbaf}",
+      "Bo Wang {Bo Wang Dblphcxgibbyde}",
+      "Adam Tsakalidis {Adam Tsakalidis Dblpbfaxgjec}",
+      "Dong Nguyen {Dong Nguyen Dblpjbxbacyc}",
+      "Rob Procter {Rob Procter Dblpghxgfda}",
+      "Maria Liakata {Maria Liakata Dblpgfxgcge}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Meta-Learning the Difference: Preparing Large Language Models for Efficient Adaptation",
+     "authors": [
+      "Zejiang Hou {Zejiang Hou Dblpcagxidji}",
+      "Julian Salazar {Julian Salazar Dblpbicxebdjya}",
+      "George Polovets {George Polovets Dblpcfexbbcg}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Draw Me a Flower: Processing and Grounding Abstraction in Natural Language",
+     "authors": [
+      "Royi Lachmy {Royi Lachmy Dblpcjfxjcjd}",
+      "Valentina Pyatkin {Valentina Pyatkin Dblpcaexbbgf}",
+      "Avshalom Manevich {Avshalom Manevich Dblpddixagig}",
+      "Reut Tsarfaty {Reut Tsarfaty Dblpcbxdhbg}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Causal Inference in Natural Language Processing: Estimation, Prediction, Interpretation and Beyond",
+     "authors": [
+      "Amir Feder {Amir Feder Dblpcbexdgae}",
+      "Katherine A. Keith {Katherine A. Keith Dblpcadxidei}",
+      "Emaad Manzoor {Emaad Manzoor Dblpbhgxfbdf}",
+      "Reid Pryzant {Reid Pryzant Dblpcafxdjig}",
+      "Dhanya Sridhar {Dhanya Sridhar Dblpbggxbhfc}",
+      "Zach Wood-Doughty {Zach Wood-Doughty Dblpcbexbdci}",
+      "Jacob Eisenstein {Jacob Eisenstein Dblpicxcdaf}",
+      "Justin Grimmer {Justin Grimmer Dblpbgfxahic}",
+      "Roi Reichart {Roi Reichart Dblpjgxfecj}",
+      "Margaret E. Roberts {Margaret E. Roberts Dblpbgfxahcj}",
+      "Brandon M. Stewart {Brandon M. Stewart Dblpbdgxigij}",
+      "Victor Veitch {Victor Veitch Dblpbghxfgfa}",
+      "Diyi Yang {Diyi Yang Dblphaxbbbef}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Multi-task Active Learning for Pre-trained Transformer-based Models",
+     "authors": [
+      "Guy Rotman {Guy Rotman Dblpcccxjeba}",
+      "Roi Reichart {Roi Reichart Dblpjgxfecj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Saturated Transformers are Constant-Depth Threshold Circuits",
+     "authors": [
+      "William Merrill {William Merrill Dblpbjxdfbc}",
+      "Ashish Sabharwal {Ashish Sabharwal Dblpbdxbfe}",
+      "Noah A. Smith {Noah A. Smith Dblpjaxfcae}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Unit Testing for Concepts in Neural Networks",
+     "authors": [
+      "Charles Lovering {Charles Lovering Dblpbjjxgdgd}",
+      "Ellie Pavlick {Ellie Pavlick Dblpbebxeafj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "On the Role of Negative Precedent in Legal Outcome Prediction",
+     "authors": [
+      "Josef Valvoda {Josef Valvoda Dblpccdxajhc}",
+      "Ryan Cotterell {Ryan Cotterell Dblpbegxedgb}",
+      "Simone Teufel {Simone Teufel Dblpgbxgece}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Assessing the Capacity of Transformer to Abstract Syntactic Representations: A Contrastive Analysis Based on Long-distance Agreement",
+     "authors": [
+      "Bingzhi Li {Bingzhi Li Dblpcjaxgdfb}",
+      "Guillaume Wisniewski {Guillaume Wisniewski Dblpfdxddg}",
+      "Benoît Crabbé {Benoit Crabbé Dblpjfxg}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Compositional Generalization in Multilingual Semantic Parsing over Wikidata",
+     "authors": [
+      "Ruixiang Cui {Ruixiang Cui Dblpcggxbeed}",
+      "Rahul Aralikatte {Rahul Aralikatte Dblpcacxieeb}",
+      "Heather Lent {Heather Lent Dblpcjexaiac}",
+      "Daniel Hershcovich {Daniel Hershcovich Dblpbefxjdce}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Evaluating Attribution in Dialogue Systems: The BEGIN Benchmark",
+     "authors": [
+      "Nouha Dziri {Nouha Dziri Dblpccaxcadg}",
+      "Hannah Rashkin {Hannah Rashkin Dblpbgexgaja}",
+      "Tal Linzen {Tal Linzen Dblpbgjxdedi}",
+      "David Reitter {David Reitter Dblpgixbibe}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Investigating Reasons for Disagreement in Natural Language Inference",
+     "authors": [
+      "Nan-Jiang Jiang {Nanjiang Jiang Dblpcefxigdb}",
+      "Marie-Catherine de Marneffe {Marie-Catherine de Marneffe Dblpdgxgfhi}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "A Survey on Cross-Lingual Summarization",
+     "authors": [
+      "Jiaan Wang {Jiaan Wang Dblpcjgxcbbc}",
+      "Fandong Meng {Fandong Meng Dblpbbhxeafg}",
+      "Duo Zheng {Duo Zheng Dblpcjhxdhcb}",
+      "Yunlong Liang {Yunlong Liang Dblpbhhxfbda}",
+      "Zhixu Li {Zhixu Li Dblpdixdjii}",
+      "Jianfeng Qu {Jianfeng Qu Dblpbcjxjebb}",
+      "Jie Zhou {Jie Zhou Dblpaaxfabcybg}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Computational Linguistics Papers",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "journal",
+     "track": "Computational Linguistics",
+     "title": "Information Theory–based Compositional Distributional Semantics",
+     "authors": [
+      "Enrique Amigó {Enrique Amigo Dblphbxfbhe}",
+      "Alejandro Ariza-Casabona {Alejandro Ariza-Casabona Dblpddaxjbia}",
+      "Victor Fresno {Victor Fresno Dblpfxvictorfresno}",
+      "M. Antònia Martí {Maria Antònia Martí Dblpicxeejc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "Computational Linguistics",
+     "title": "It Takes Two Flints to Make a Fire: Multitask Learning of Neural Relation and Explanation Classifiers",
+     "authors": [
+      "Zheng Tang {Zheng Tang Dblpajxgefj}",
+      "Mihai Surdeanu {Mihai Surdeanu Dblpbixdehj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "Computational Linguistics",
+     "title": "Enhancing Lifelong Language Learning by Improving Pseudo-Sample Generation",
+     "authors": [
+      "Kasidis Kanwatchara {Kasidis Kanwatchara Dblpcffxeihf}",
+      "Thanapapas Horsuwan {Thanapapas Horsuwan Dblpcejxddgh}",
+      "Piyawat Lertvittayakumjorn {Piyawat Lertvittayakumjorn Dblpcafxdchc}",
+      "Boonserm Kijsirikul {Boonserm Kijsirikul Dblpkxboonsermkijsirikul}",
+      "Peerapon Vateekul {Peerapon Vateekul Dblpfjxdejg}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "Computational Linguistics",
+     "title": "Nucleus Composition in Transition-based Dependency Parsing",
+     "authors": [
+      "Joakim Nivre {Joakim Nivre Dblpnxjoakimnivre}",
+      "Ali Basirat {Ali Basirat Dblpcexjbcf}",
+      "Luise Dürlich {Luise Dürlich Dblpcbjxffhi}",
+      "Adam Moss {Adam Moss Dblpbfixhdjd}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "Computational Linguistics",
+     "title": "Effective Approaches to Neural Query Language Identification",
+     "authors": [
+      "Xingzhang Ren {Xingzhang Ren Dblpcbixgiad}",
+      "Baosong Yang {Baosong Yang Dblpcadxicef}",
+      "Dayiheng Liu {Dayiheng Liu Dblpbijxeeii}",
+      "Haibo Zhang {Haibo Zhang Dblpjjxfjhbybd}",
+      "Xiaoyu Lv {Xiaoyu Lv Dblpbihxbgbj}",
+      "Liang Yao {Liang Yao Dblphbxiejg}",
+      "Jun Xie {Jun Xie Dblpddxdiib}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "Computational Linguistics",
+     "title": "Revise and Resubmit: An Intertextual Model of Text-based Collaboration in Peer Review",
+     "authors": [
+      "Ilia Kuznetsov {Ilia Kuznetsov Dblpbjjxcaei}",
+      "Jan Buchmann {Jan Buchmann Dblpceexdddi}",
+      "Max Eichler {Max Eichler Dblpcefxjbij}",
+      "Iryna Gurevych {Iryna Gurevych Dblpifxgcab}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "Computational Linguistics",
+     "title": "Hierarchical Interpretation of Neural Text Classification",
+     "authors": [
+      "Hanqi Yan {Hanqi Yan Dblpcfexibhe}",
+      "Lin Gui {Lin Gui Dblpdexigafyd}",
+      "Yulan He {Yulan He Dblphfxfeda}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "Computational Linguistics",
+     "title": "Neural Embedding Allocation: Distributed Representations of Topic Models",
+     "authors": [
+      "Kamrun Naher Keya {Kamrun Keya Dblpcdaxebhd}",
+      "Yannis Papanikolaou {Yannis Papanikolaou Dblpbfaxfbgf}",
+      "James R. Foulds {James Foulds Dblpjexdahf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "Computational Linguistics",
+     "title": "The Text Anonymization Benchmark (TAB): A Dedicated Corpus and Evaluation Framework for Text Anonymization",
+     "authors": [
+      "Ildikó Pilán {Ildikó Pilán Dblpbegxeadc}",
+      "Pierre Lison {Pierre Lison Dblpfhxfbd}",
+      "Lilja Øvrelid {Lilja Øvrelid Dblpadxghjh}",
+      "Anthi Papadopoulou {Anthi Papadopoulou Dblpcjdxidaf}",
+      "David Sánchez",
+      "Montserrat Batet {Montserrat Batet Dblpehxggae}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "Computational Linguistics",
+     "title": "How Much Does Lookahead Matter for Disambiguation? Partial Arabic Diacritization Case Study",
+     "authors": [
+      "Saeed Esmail {Saeed Esmail Dblpddixbgcj}",
+      "Kfir Bar {Kfir Bar Dblpcdxigai}",
+      "Nachum Dershowitz {Nachum Dershowitz Dblpdxnachumdershowitz}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "Computational Linguistics",
+     "title": "Dimensional Modeling of Emotions in Text with Appraisal Theories: Corpus Creation, Annotation Reliability, and Prediction",
+     "authors": [
+      "Enrica Troiano {Enrica Troiano Dblpccixffdg}",
+      "Laura Oberländer {Laura Oberländer Dblpchgxggef}",
+      "Roman Klinger {Roman Klinger Dblpcbxebid}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "Computational Linguistics",
+     "title": "Transformers and the Representation of Biomedical Background Knowledge",
+     "authors": [
+      "Oskar Wysocki {Oskar Wysocki Dblpcecxbjgb}",
+      "Zili Zhou {Zili Zhou Dblpbcxcfch}",
+      "Paul O’Regan {Paul O’Regan Dblpbjbxjagh}",
+      "Deborah Ferreira {Deborah Ferreira Dblpcfgxbfib}",
+      "Magdalena Wysocka {Magdalena Wysocka Dblpdbdxceea}",
+      "Dónal Landers {Dónal Landers Dblpcjcxhcif}",
+      "André Freitas {Andre Freitas Dblpehxjeaj}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxfabcybg": "00/5012-16",
+  "Dblpabxjdai": "01/9308",
+  "Dblpacxfdie": "02/5384",
+  "Dblpadxejec": "03/4942",
+  "Dblpadxghjh": "03/6797",
+  "Dblpajxgefj": "09/6459",
+  "Dblpbbhxeafg": "117/4056",
+  "Dblpbcjxjebb": "129/9411",
+  "Dblpbcxcfch": "12/2527",
+  "Dblpbcxhgfjyc": "12/7659-2",
+  "Dblpbdgxfjed": "136/5943",
+  "Dblpbdgxigij": "136/8689",
+  "Dblpbdxbfe": "13/154",
+  "Dblpbebxeafj": "141/4059",
+  "Dblpbefxjdce": "145/9324",
+  "Dblpbegxeadc": "146/4032",
+  "Dblpbegxedgb": "146/4361",
+  "Dblpbexifdb": "14/8531",
+  "Dblpbfaxfbgf": "150/5165",
+  "Dblpbfaxgjec": "150/6942",
+  "Dblpbfdxjfja": "153/9590",
+  "Dblpbfixhdjd": "158/7393",
+  "Dblpbfxdhce": "15/3724",
+  "Dblpbfxedaf": "15/4305",
+  "Dblpbgaxedag": "160/4306",
+  "Dblpbgaxibee": "160/8144",
+  "Dblpbgdxcbhb": "163/2171",
+  "Dblpbgexfjbj": "164/5919",
+  "Dblpbgexgaja": "164/6090",
+  "Dblpbgfxahcj": "165/0729",
+  "Dblpbgfxahic": "165/0782",
+  "Dblpbggxbhcj": "166/1729",
+  "Dblpbggxbhfc": "166/1752",
+  "Dblpbghxfgfa": "167/5650",
+  "Dblpbgjxdedi": "169/3438",
+  "Dblpbhgxfbdf": "176/5135",
+  "Dblpbhgxfbif": "176/5185",
+  "Dblpbhhxfbda": "177/5130",
+  "Dblpbibxfbig": "181/5186",
+  "Dblpbicxbifj": "182/1859",
+  "Dblpbicxebdjya": "182/4139-0",
+  "Dblpbifxdjdj": "185/3939",
+  "Dblpbihxbgbj": "187/1619",
+  "Dblpbiixaebd": "188/0413",
+  "Dblpbijxeeii": "189/4488",
+  "Dblpbixbahbyb": "18/1071-1",
+  "Dblpbixddeiyb": "18/3348-1",
+  "Dblpbixdehj": "18/3479",
+  "Dblpbjaxhfdf": "190/7535",
+  "Dblpbjbxjagh": "191/9067",
+  "Dblpbjjxcaei": "199/2048",
+  "Dblpbjjxgdgd": "199/6363",
+  "Dblpbjxbdhj": "19/1379",
+  "Dblpbjxdfbc": "19/3512",
+  "Dblpcacxieeb": "202/8441",
+  "Dblpcadxicef": "203/8245",
+  "Dblpcadxicjc": "203/8292",
+  "Dblpcadxidei": "203/8348",
+  "Dblpcadxjbhg": "203/9176",
+  "Dblpcaexbbgf": "204/1165",
+  "Dblpcafxdchc": "205/3272",
+  "Dblpcafxdjig": "205/3986",
+  "Dblpcagxidji": "206/8398",
+  "Dblpcajxjiie": "209/9884",
+  "Dblpcbcxdfdd": "212/3533",
+  "Dblpcbexbdci": "214/1328",
+  "Dblpcbexdgae": "214/3604",
+  "Dblpcbixgiad": "218/6803",
+  "Dblpcbjxffhi": "219/5578",
+  "Dblpcbxdhbg": "21/3716",
+  "Dblpcbxebid": "21/4183",
+  "Dblpccaxcadg": "220/2036",
+  "Dblpccaxeicb": "220/4821",
+  "Dblpcccxjeba": "222/9410",
+  "Dblpcccxjejf": "222/9495",
+  "Dblpccdxajhc": "223/0972",
+  "Dblpccdxdcei": "223/3248",
+  "Dblpccfxhhbb": "225/7711",
+  "Dblpccixfdif": "228/5385",
+  "Dblpccixffdg": "228/5536",
+  "Dblpcdaxebhd": "230/4173",
+  "Dblpcdaxibhb": "230/8171",
+  "Dblpcdxigai": "23/8608",
+  "Dblpcecxbjgb": "242/1961",
+  "Dblpcecxidgh": "242/8367",
+  "Dblpceexdddi": "244/3338",
+  "Dblpcefxheif": "245/7485",
+  "Dblpcefxigdb": "245/8631",
+  "Dblpcefxjbij": "245/9189",
+  "Dblpcejxddgh": "249/3367",
+  "Dblpcejxjcce": "249/9224",
+  "Dblpcexjbcf": "24/9125",
+  "Dblpcfexbbcg": "254/1126",
+  "Dblpcfexibhe": "254/8174",
+  "Dblpcffxeihf": "255/4875",
+  "Dblpcffxggfa": "255/6650",
+  "Dblpcfgxbfei": "256/1548",
+  "Dblpcfgxbfib": "256/1581",
+  "Dblpcggxbeed": "266/1443",
+  "Dblpchaxejfj": "270/4959",
+  "Dblpchfxjbed": "275/9143",
+  "Dblpchgxggef": "276/6645",
+  "Dblpcijxabgh": "289/0167",
+  "Dblpcjaxgdfb": "290/6351",
+  "Dblpcjcxhcif": "292/7285",
+  "Dblpcjdxidaf": "293/8305",
+  "Dblpcjexaiac": "294/0802",
+  "Dblpcjfxjcjd": "295/9293",
+  "Dblpcjgxcbaf": "296/2105",
+  "Dblpcjgxcbbc": "296/2112",
+  "Dblpcjhxdhcb": "297/3721",
+  "Dblpdbdxceea": "313/2440",
+  "Dblpdcexehhe": "324/4774",
+  "Dblpddaxjbia": "330/9180",
+  "Dblpddixagig": "338/0686",
+  "Dblpddixbgcj": "338/1629",
+  "Dblpddxdiib": "33/3881",
+  "Dblpdexigafyd": "34/8605-3",
+  "Dblpdgxgfhi": "36/6578",
+  "Dblpdixdjii": "38/3988",
+  "Dblpdjxcjef": "39/2945",
+  "Dblpdxnachumdershowitz": "d/NachumDershowitz",
+  "Dblpebxgijf": "41/6895",
+  "Dblpehxggae": "47/6604",
+  "Dblpehxjeaj": "47/9409",
+  "Dblpfdxddg": "53/336",
+  "Dblpfhxfbcj": "57/5129",
+  "Dblpfhxfbd": "57/513",
+  "Dblpfjxdejg": "59/3496",
+  "Dblpfxvictorfresno": "f/VictorFresno",
+  "Dblpgaxcdbj": "60/2319",
+  "Dblpgbxgece": "61/6424",
+  "Dblpgfxgcge": "65/6264",
+  "Dblpghxbabg": "67/1016",
+  "Dblpghxgfda": "67/6530",
+  "Dblpgixbibe": "68/1814",
+  "Dblpgjxbfhyc": "69/157-2",
+  "Dblpgjxigjj": "69/8699",
+  "Dblphaxbbbef": "70/11145",
+  "Dblphbxfbhe": "71/5174",
+  "Dblphbxiejg": "71/8496",
+  "Dblphcxgibbyde": "72/6811-34",
+  "Dblphfxfeda": "75/5430",
+  "Dblphhxihaa": "77/8700",
+  "Dblpicxcdaf": "82/2305",
+  "Dblpicxcebg": "82/2416",
+  "Dblpicxeejc": "82/4492",
+  "Dblpicxfefg": "82/5456",
+  "Dblpifxgcab": "85/6201",
+  "Dblpjaxfcae": "90/5204",
+  "Dblpjbxbacyc": "91/102-2",
+  "Dblpjexdahf": "94/3075",
+  "Dblpjfxg": "95/6",
+  "Dblpjgxehaf": "96/4705",
+  "Dblpjgxfecj": "96/5429",
+  "Dblpjjxfjhbybd": "99/5971-13",
+  "Dblpkxboonsermkijsirikul": "k/BoonsermKijsirikul",
+  "Dblpnxjoakimnivre": "n/JoakimNivre",
+  "Dblpsxhinrichschutze": "s/HinrichSchutze",
+  "Dblpyxkaiyu": "y/KaiYu"
+ }
+}

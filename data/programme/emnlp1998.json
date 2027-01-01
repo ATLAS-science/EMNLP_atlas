@@ -1,0 +1,24 @@
+{
+ "year": 1998,
+ "source": "https://aclanthology.org/W98-1500.pdf",
+ "read": "2027-01-01",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Statistical Translation: Where It Went",
+     "authors": [
+      "Kevin Knight {Kevin Knight Dblphhxbgba}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblphhxbgba": "77/1610"
+ }
+}

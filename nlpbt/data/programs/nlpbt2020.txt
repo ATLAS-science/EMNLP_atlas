@@ -1,0 +1,14 @@
+# NLPBT 2020, held with EMNLP 2020
+# source: https://aclanthology.org/volumes/2020.nlpbt-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Modulated Fusion using Transformer for Linguistic-Acoustic Emotion Recognition | Jean-Benoit Delbrouck {Jean-Benoit Delbrouck Dblpbjixbedc}; Noé Tits {Noé Tits Dblpccaxfghb}; Stéphane Dupont {Stéphane Dupont Dblpdfxgjb}
+Multimodal Speech Recognition with Unstructured Audio Masking | Tejas Srinivasan {Tejas Srinivasan Dblpceexcfdc}; Ramon Sanabria {Ramon Sanabria Dblpbjaxhcca}; Florian Metze {Florian Metze Dblpcgxbgfc}; Desmond Elliott {Desmond Elliott Dblpegxhfdg}
+Building a Bridge: A Method for Image-Text Sarcasm Detection Without Pretraining on Image-Text Data | Xinyu Wang; Xiaowen Sun {Xiaowen Sun Dblpijxbhjg}; Tan Yang {Tan Yang Dblpbffxfhcd}; Hongbo Wang
+A Benchmark for Structured Procedural Knowledge Extraction from Cooking Videos | Frank F. Xu {Frank F. Xu Dblpbjaxefbj}; Lei Ji {Lei Ji Dblpecxchcbyb}; Botian Shi {Botian Shi Dblpcefxihec}; Junyi Du {Junyi Du Dblpbgjxcaae}; Graham Neubig {Graham Neubig Dblpadxibff}; Yonatan Bisk {Yonatan Bisk Dblpdixjcic}; Nan Duan {Nan Duan Dblpdaxibgayb}
+IESTAC: English-Italian Parallel Corpus for End-to-End Speech-to-Text Machine Translation | Giuseppe Della Corte; Sara Stymne {Sara Stymne Dblpaexfajg}
+Unsupervised Keyword Extraction for Full-Sentence VQA | Kohei Uehara {Kohei Uehara Dblpccfxeibe}; Tatsuya Harada {Tatsuya Harada Dblpbexfiej}
+MAST: Multimodal Abstractive Summarization with Trimodal Hierarchical Attention | Aman Khullar {Aman Khullar Dblpchgxgjib}; Udit Arora {Udit Arora Dblpcbjxbfeg}
+Towards End-to-End In-Image Neural Machine Translation | Elman Mansimov {Elman Mansimov Dblpbfjxbifd}; Mitchell Stern {Mitchell Stern Dblpbjjxcdgd}; Mia Chen {Mia Chen Dblpidxgddbych}; Orhan Firat {Orhan Firat Dblpbcaxcccf}; Jakob Uszkoreit {Jakob Uszkoreit Dblpihxeiaf}; Puneet Jain {Puneet Jain Dblpbcxhejb}
+Reasoning Over History: Context Aware Visual Dialog | Muhammad Shah {Muhammad Shah Dblpbecxfeib}; Shikib Mehri {Shikib Mehri Dblpcbcxaagj}; Tejas Srinivasan {Tejas Srinivasan Dblpceexcfdc}
+@session Organizers |
+@talk Organizing committee | Giuseppe Castellucci {Giuseppe Castellucci Dblpbcgxcahj} [organizer]; Simone Filice {Simone Filice Dblpjjxbbada} [organizer]; Soujanya Poria {Soujanya Poria Dblpbbgxejae} [organizer]; Erik Cambria {Erik Cambria Dblpiaxhecb} [organizer]; Lucia Specia {Lucia Specia Dblpcdxcjaa} [organizer]

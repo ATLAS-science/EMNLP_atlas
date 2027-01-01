@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Unsupervised NLP and Human Language Acquisition: Making Connections to Make Progress,Sharon Goldwater,,,unsup112011.txt
+1,2011,paper,Structured Databases of Named Entities from Bayesian Nonparametrics,Jacob Eisenstein; Tae Yano; William Cohen; Noah Smith; Eric Xing,,,unsup112011.txt
+1,2011,paper,Unsupervised Cross-Lingual Lexical Substitution,Marianna Apidianaki,,,unsup112011.txt
+1,2011,paper,Reducing the Size of the Representation for the uDOP-Estimate,Christoph Teichmann,,,unsup112011.txt
+1,2011,paper,Evaluating unsupervised learning for natural language processing tasks,Andreas Vlachos,,,unsup112011.txt
+1,2011,paper,Unsupervised Language-Independent Name Translation Mining from Wikipedia Infoboxes,Wen-Pin Lin; Matthew Snover; Heng Ji,,,unsup112011.txt
+1,2011,paper,Twitter Polarity Classification with Label Propagation over Lexical Links and the Follower Graph,Michael Speriosu; Nikita Sudan; Sid Upadhyay; Jason Baldridge,,,unsup112011.txt
+1,2011,paper,Unsupervised Bilingual POS Tagging with Markov Random Fields,Desai Chen; Chris Dyer; Shay B. Cohen; Noah Smith,,,unsup112011.txt
+1,2011,paper,Unsupervised Concept Annotation using Latent Dirichlet Allocation and Segmental Methods,Nathalie Camelin; Boris Detienne; Stéphane Huet; Dominique Quadri; Fabrice Lefèvre,,,unsup112011.txt
+1,2011,paper,Unsupervised Mining of Lexical Variants from Noisy Text,Stephan Gouws; Dirk Hovy; Donald Metzler,,,unsup112011.txt
+1,2011,paper,Lightly-Supervised Training for Hierarchical Phrase-Based Machine Translation,Matthias Huck; David Vilar; Daniel Stein; Hermann Ney,,,unsup112011.txt
+1,2011,paper,Unsupervised Alignment for Segmental-based Language Understanding,Stéphane Huet; Fabrice Lefèvre,,,unsup112011.txt
+1,2011,paper,Unsupervised Name Ambiguity Resolution Using A Generative Model,Zornitsa Kozareva; Sujith Ravi,,,unsup112011.txt
+1,2011,paper,Measuring the Impact of Sense Similarity on Word Sense Induction,David Jurgens; Keith Stevens,,,unsup112011.txt
+1,2011,session,Organizers,,,,unsup112011.txt
+1,2011,talk,Organizing committee,Omri Abend (organizer); Anna Korhonen (organizer); Ari Rappoport (organizer); Roi Reichart (organizer),Organizers,,unsup112011.txt

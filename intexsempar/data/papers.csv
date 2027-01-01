@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,QA2Explanation: Generating and Evaluating Explanations for Question Answering Systems over Knowledge Graph,Saeedeh Shekarpour; Abhishek Nadgeri; Kuldeep Singh,,,intexsempar2020.txt
+1,2020,paper,Uncertainty and Traffic-Aware Active Learning for Semantic Parsing,Priyanka Sen; Emine Yilmaz,,,intexsempar2020.txt
+1,2020,paper,Improving Sequence-to-Sequence Semantic Parser for Task Oriented Dialog,Chaoting Xuan,,,intexsempar2020.txt
+1,2020,paper,Learning Adaptive Language Interfaces through Decomposition,Siddharth Karamcheti; Dorsa Sadigh; Percy Liang,,,intexsempar2020.txt
+1,2020,paper,ColloQL: Robust Text-to-SQL Over Search Queries,Karthik Radhakrishnan; Arvind Srikantan; Xi Victoria Lin,,,intexsempar2020.txt
+1,2020,paper,Natural Language Response Generation from SQL with Generalization and Back-translation,Saptarashmi Bandyopadhyay; Tianyang Zhao,,,intexsempar2020.txt
+1,2020,session,Organizers,,,,intexsempar2020.txt
+1,2020,talk,Organizing committee,Ben Bogin (organizer); Srinivasan Iyer (organizer); Xi Victoria Lin (organizer); Dragomir Radev (organizer); Alane Suhr (organizer); Panupong (organizer); Caiming Xiong (organizer); Pengcheng Yin (organizer); Tao Yu (organizer); Rui Zhang (organizer); Victor Zhong (organizer),Organizers,,intexsempar2020.txt

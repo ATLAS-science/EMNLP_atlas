@@ -1,0 +1,25 @@
+# COIN 2019, held with EMNLP 2019
+# source: https://aclanthology.org/volumes/D19-6/ (read 2027-01-01)
+# source: https://aclanthology.org/volumes/D19-60/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Cracking the Contextual Commonsense Code: Understanding Commonsense Reasoning Aptitude of Deep Contextual Representations | Jeff Da {Jeff Da Dblpcejxjdjh}; Jungo Kasai {Jungo Kasai Dblpcafxjaca}
+A Hybrid Neural Network Model for Commonsense Reasoning | Pengcheng He {Pengcheng He Dblpbbgxiggf}; Xiaodong Liu {Xiaodong Liu Dblpgfxgccyd}; Weizhu Chen {Weizhu Chen Dblphjxcfdg}; Jianfeng Gao {Jianfeng Gao Dblpjcxfddj}
+Towards Generalizable Neuro-Symbolic Systems for Commonsense Question Answering | Kaixin Ma {Kaixin Ma Dblpcadxjdeh}; Jonathan Francis {Jonathan Francis Dblpdjxjjfc}; Quanyang Lu {Quanyang Lu Dblpcfaxdacj}; Eric Nyberg {Eric Nyberg Dblpafxfjf}; Alessandro Oltramari {Alessandro Oltramari Dblpcdxcdfa}
+When Choosing Plausible Alternatives, Clever Hans can be Clever | Pride Kavumba {Pride Kavumba Dblpcfcxfdjd}; Naoya Inoue {Naoya Inoue Dblpeixegbi}; Benjamin Heinzerling {Benjamin Heinzerling Dblpbgfxjfcd}; Keshav Singh {Keshav Singh Dblpbdcxhjdjyd}; Paul Reisert {Paul Reisert Dblpbifxffdh}; Kentaro Inui {Kentaro Inui Dblpjaxddbf}
+Commonsense about Human Senses: Labeled Data Collection Processes | Ndapa Nakashole {Ndapa Nakashole Dblpjixfd}
+Extracting Common Inference Patterns from Semi-Structured Explanations | Sebastian Thiem {Sebastian Thiem Dblpbiexadbf}; Peter Jansen {Peter Jansen Dblphcxfjgc}
+Commonsense Inference in Natural Language Processing (COIN) - Shared Task Report | Simon Ostermann {Simon Ostermann Dblpddxhgieyc}; Sheng Zhang; Michael Roth; Peter Clark {Peter Clark Dblpdexbbie}
+KARNA at COIN Shared Task 1: Bidirectional Encoder Representations from Transformers with relational knowledge for machine comprehension with common sense | Yash Jain {Yash Jain Dblpcffxcgbh}; Chinmay Singh {Chinmay Singh Dblpcidxbbdi}
+IIT-KGP at COIN 2019: Using pre-trained Language Models for modeling Machine Comprehension | Prakhar Sharma {Prakhar Sharma Dblpbedxcigd}; Sumegh Roychowdhury {Sumegh Roychowdhury Dblpcegxacaa}
+Jeff Da at COIN - Shared Task: BIG MOOD: Relating Transformers to Explicit Commonsense Knowledge | Jeff Da {Jeff Da Dblpcejxjdjh}
+Pingan Smart Health and SJTU at COIN - Shared Task: utilizing Pre-trained Language Models and Common-sense Knowledge in Machine Reading Tasks | Xiepeng Li {Xiepeng Li Dblpcegxaddj}; Zhexi Zhang {Zhexi Zhang Dblpcdixffjd}; Wei Zhu {Wei Zhu Dblpidxeiafybg}; Zheng Li; Yuan Ni {Yuan Ni Dblphaxcbha}; Peng Gao {Peng Gao Dblpcjxfjjjybf}; Junchi Yan {Junchi Yan Dblpgaxhjej}; Guotong Xie {Guotong Xie Dblphdxfdeg}
+BLCU-NLP at COIN-Shared Task1: Stagewise Fine-tuning BERT for Commonsense Inference in Everyday Narrations | Chunhua Liu {Chunhua Liu Dblpgixehfg}; Dong Yu
+Commonsense inference in human-robot communication | Aliaksandr Huminski {Aliaksandr Huminski Dblpccixgjcg}; Yan Bin Ng {Yan Bin Ng Dblpcfaxcgdd}; Kenneth Kwok {Kenneth Kwok Dblpadxjibd}; Francis Bond {Francis Bond Dblpgbxbiai}
+Diversity-aware Event Prediction based on a Conditional Variational Autoencoder with Reconstruction | Hirokazu Kiyomaru {Hirokazu Kiyomaru Dblpccexgadf}; Kazumasa Omura {Kazumasa Omura Dblpchbxhjag}; Yugo Murawaki {Yugo Murawaki Dblpjexdghd}; Daisuke Kawahara {Daisuke Kawahara Dblphcxejib}; Sadao Kurohashi {Sadao Kurohashi Dblpecxcbej}
+Can a Gorilla Ride a Camel? Learning Semantic Plausibility from Text | Ian Porada {Ian Porada Dblpcfexbche}; Kaheer Suleman {Kaheer Suleman Dblpbedxdfec}; Jackie Chi Kit Cheung {Jackie Chi Kit Cheung Dblpaaxjabc}
+How Pre-trained Word Representations Capture Commonsense Physical Comparisons | Pranav Goel {Pranav Goel Dblpbiixfjghyb}; Shi Feng {Shi Feng Dblpjhxbdheyf}; Jordan Boyd-Graber {Jordan Boyd-Graber Dblpfhxfjfa}
+@session Talks and panels |
+@invited Invited talk | Yejin Choi {Yejin Choi Dblpijxfhjyb}
+@invited Invited talk | Michael Witbrock {Michael Witbrock Dblpwxmichaeljwitbrock}
+@session Organizers |
+@talk Organizing committee | Simon Ostermann {Simon Ostermann Dblpddxhgieyc} [organizer]; Sheng Zhang [organizer]; Michael Roth [organizer]; Peter Clark {Peter Clark Dblpdexbbie} [organizer]

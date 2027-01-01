@@ -1,0 +1,181 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Findings of the BabyLM Challenge: Sample-Efficient Pretraining on Developmentally Plausible Corpora,Alex Warstadt; Aaron Mueller; Leshem Choshen; Ethan Gotlieb Wilcox; Chengxu Zhuang; Juan Ciro; Rafael Mosquera; Bhargavi Paranjabe; Adina Williams; Tal Linzen; Ryan Cotterell,,,babylm2023.txt
+1,2023,paper,GPT-wee: How Small Can a Small Language Model Really Get?,Bastian Bunzeck; Sina Zarrieß,,,babylm2023.txt
+1,2023,paper,Tiny Language Models Enriched with Multimodal Knowledge from Multiplex Networks,Clayton Fields; Osama Natouf; Andrew McMains; Catherine Henry; Casey Kennington,,,babylm2023.txt
+1,2023,paper,Mini Minds: Exploring Bebeshka and Zlata Baby Models,Irina Proskurina; Guillaume Metzler; Julien Velcin,,,babylm2023.txt
+1,2023,paper,Grammar induction pretraining for language modeling in low resource contexts,Xuanda Chen; Eva Portelance,,,babylm2023.txt
+1,2023,paper,"ChapGTP, ILLC’s Attempt at Raising a BabyLM: Improving Data Efficiency by Automatic Task Formation",Jaap Jumelet; Michael Hanna; Marianne de Heer Kloots; Anna Langedijk; Charlotte Pouw; Oskar van der Wal,,,babylm2023.txt
+1,2023,paper,Penn & BGU BabyBERTa+ for Strict-Small BabyLM Challenge,Yahan Yang; Elior Sulem; Insup Lee; Dan Roth,,,babylm2023.txt
+1,2023,paper,Too Much Information: Keeping Training Simple for BabyLMs,Lukas Edman; Lisa Bylinina,,,babylm2023.txt
+1,2023,paper,Can training neural language models on a curriculum with developmentally plausible data improve alignment with human reading behavior?,Aryaman Chobey; Oliver Smith; Anzi Wang; Grusha Prasad,,,babylm2023.txt
+1,2023,paper,CLIMB – Curriculum Learning for Infant-inspired Model Building,Richard Diehl Martinez; Zébulon Goriely; Hope McGovern; Christopher Davis; Andrew Caines; Paula Buttery; Lisa Beinborn,,,babylm2023.txt
+1,2023,paper,Acquiring Linguistic Knowledge from Multimodal Input,Theodor Amariucai; Alex Warstadt,,,babylm2023.txt
+1,2023,paper,Large GPT-like Models are Bad Babies: A Closer Look at the Relationship between Linguistic Competence and Psycholinguistic Measures,Julius Steuer; Marius Mosbach; Dietrich Klakow,,,babylm2023.txt
+1,2023,paper,Baby’s CoThought: Leveraging Large Language Models for Enhanced Reasoning in Compact Models,Zheyu Zhang; Han Yang; Bolei Ma; David Rügamer; Ercong Nie,,,babylm2023.txt
+1,2023,paper,ToddlerBERTa: Exploiting BabyBERTa for Grammar Learning and Language Understanding,Ömer Veysel Çağatan,,,babylm2023.txt
+1,2023,paper,CogMemLM: Human-Like Memory Mechanisms Improve Performance and Cognitive Plausibility of LLMs,Lukas Thoma; Ivonne Weyers; Erion Çano; Stefan Schweter; Jutta L Mueller; Benjamin Roth,,,babylm2023.txt
+1,2023,paper,BabyStories: Can Reinforcement Learning Teach Baby Language Models to Write Better Stories?,Xingmeng Zhao; Tongnian Wang; Sheri Osborn; Anthony Rios,,,babylm2023.txt
+1,2023,paper,Byte-ranked Curriculum Learning for BabyLM Strict-small Shared Task 2023,Justin DeBenedetto,,,babylm2023.txt
+1,2023,paper,McGill BabyLM Shared Task Submission: The Effects of Data Formatting and Structural Biases,Ziling Cheng; Rahul Aralikatte; Ian Porada; Cesare Spinoso-Di Piano; Jackie CK Cheung,,,babylm2023.txt
+1,2023,paper,Mean BERTs make erratic language teachers: the effectiveness of latent bootstrapping in low-resource settings,David Samuel,,,babylm2023.txt
+1,2023,paper,Not all layers are equally as important: Every Layer Counts BERT,Lucas Georges Gabriel Charpentier; David Samuel,,,babylm2023.txt
+1,2023,paper,WhisBERT: Multimodal Text-Audio Language Modeling on 100M Words,Lukas Wolf; Klemen Kotar; Greta Tuckute; Eghbal Hosseini; Tamar I. Regev; Ethan Gotlieb Wilcox; Alex Warstadt,,,babylm2023.txt
+1,2023,paper,A surprisal oracle for active curriculum language modeling,Xudong Hong; Sharid Loáiciga; Asad B. Sayeed,,,babylm2023.txt
+1,2023,paper,Mmi01 at The BabyLM Challenge: Linguistically Motivated Curriculum Learning for Pretraining in Low-Resource Settings,Maggie Mi,,,babylm2023.txt
+1,2023,paper,Baby Llama: knowledge distillation from an ensemble of teachers trained on a small dataset with no performance penalty,Inar Timiryasov; Jean-Loup Tastet,,,babylm2023.txt
+1,2023,paper,BabyLM Challenge: Curriculum learning based on sentence complexity approximating language acquisition,Miyu Oba; Akari Haga; Akiyo Fukatsu; Yohei Oseki,,,babylm2023.txt
+1,2023,paper,Better Together: Jointly Using Masked Latent Semantic Modeling and Masked Language Modeling for Sample Efficient Pre-training,Gábor Berend,,,babylm2023.txt
+1,2023,paper,Lil-Bevo: Explorations of Strategies for Training Language Models in More Humanlike Ways,Venkata S Govindarajan; Juan Diego Rodriguez; Kaj Bostrom; Kyle Mahowald,,,babylm2023.txt
+1,2023,paper,Towards more Human-like Language Models based on Contextualizer Pretraining Strategy,Chenghao Xiao; G Thomas Hudson; Noura Al Moubayed,,,babylm2023.txt
+1,2023,paper,Increasing The Performance of Cognitively Inspired Data-Efficient Language Models via Implicit Structure Building,Omar Momen; David Arps; Laura Kallmeyer,,,babylm2023.txt
+1,2023,paper,Pre-training LLMs using human-like development data corpus,Khushi Bhardwaj; Raj Sanjay Shah; Sashank Varma,,,babylm2023.txt
+1,2023,paper,On the effect of curriculum learning with developmental data for grammar acquisition,Mattia Opper; J. Morrison; N. Siddharth,,,babylm2023.txt
+1,2023,paper,Optimizing GPT-2 Pretraining on BabyLM Corpus with Difficulty-based Sentence Reordering,Nasim Borazjanizadeh,,,babylm2023.txt
+1,2023,session,Organizers,,,,babylm2023.txt
+1,2023,talk,Organizing committee,Alex Warstadt (organizer); Aaron Mueller (organizer); Leshem Choshen (organizer); Ethan Gotlieb Wilcox (organizer); Chengxu Zhuang (organizer); Juan Ciro (organizer); Rafael Mosquera (organizer); Bhargavi Paranjabe (organizer); Adina Williams (organizer); Tal Linzen (organizer); Ryan Cotterell (organizer),Organizers,,babylm2023.txt
+2,2024,paper,Findings of the Second BabyLM Challenge: Sample-Efficient Pretraining on Developmentally Plausible Corpora,Michael Y. Hu; Aaron Mueller; Candace Ross; Adina Williams; Tal Linzen; Chengxu Zhuang; Ryan Cotterell; Leshem Choshen; Alex Warstadt; Ethan Gotlieb Wilcox,,,babylm2024.txt
+2,2024,paper,Towards Data-Efficient Language Models: A Child-Inspired Approach to Language Learning,Mohammad Amin Ghanizadeh; Mohammad Javad Dousti,,,babylm2024.txt
+2,2024,paper,BabyLM Challenge: Experimenting with Self-Distillation and Reverse-Distillation for Language Model Pre-Training on Constrained Datasets,Aakarsh Nair; Alina Hancharova; Mayank Kumar; Ali Gharaee,,,babylm2024.txt
+2,2024,paper,From Babble to Words: Pre-Training Language Models on Continuous Streams of Phonemes,Zébulon Goriely; Richard Diehl Martinez; Andrew Caines; Paula Buttery; Lisa Beinborn,,,babylm2024.txt
+2,2024,paper,Graphemes vs. phonemes: battling it out in character-based language models,Bastian Bunzeck; Daniel Duran; Leonie Schade; Sina Zarrieß,,,babylm2024.txt
+2,2024,paper,Exploring Curriculum Learning for Vision-Language Tasks: A Study on Small-Scale Multimodal Training,Rohan Saha; Abrar Fahim; Alona Fyshe; Alex Murphy,,,babylm2024.txt
+2,2024,paper,BabyHGRN: Exploring RNNs for Sample-Efficient Language Modeling,Patrick Haller; Jonas Golde; Alan Akbik,,,babylm2024.txt
+2,2024,paper,Choosy Babies Need One Coach: Inducing Mode-Seeking Behavior in BabyLlama with Reverse KL Divergence,Shaozhen Shi; Yevgen Matusevych; Malvina Nissim,,,babylm2024.txt
+2,2024,paper,Different Ways to Forget: Linguistic Gates in Recurrent Neural Networks,Cristiano Chesi; Veronica Bressan; Matilde Barbini; Achille Fusco; Maria Letizia Piccini Bianchessi; Sofia Neri; Sarah Rossi; Tommaso Sgrizzi,,,babylm2024.txt
+2,2024,paper,Developmentally Plausible Multimodal Language Models Are Highly Modular,Alina Klerings; Christian Bartelt; Aaron Mueller,,,babylm2024.txt
+2,2024,paper,ELC-ParserBERT: Low-Resource Language Modeling Utilizing a Parser Network With ELC-BERT,Rufus Behr,,,babylm2024.txt
+2,2024,paper,Extending the BabyLM Initiative : Promoting Diversity in Datasets and Metrics through High-Quality Linguistic Corpora,Laurent Prévot; Sheng-Fu Wang; Jou-An Chi; Shu-Kai Hsieh,,,babylm2024.txt
+2,2024,paper,Integrating Quasi-symbolic Conceptual Knowledge into Language Model Pre-training,Gábor Berend,,,babylm2024.txt
+2,2024,paper,Are BabyLMs Second Language Learners?,Lukas Edman; Lisa Bylinina; Faeze Ghorbanpour; Alexander Fraser,,,babylm2024.txt
+2,2024,paper,Less is More: Pre-Training Cross-Lingual Small-Scale Language Models with Cognitively-Plausible Curriculum Learning Strategies,Suchir Salhan; Richard Diehl Martinez; Zébulon Goriely; Paula Buttery,,,babylm2024.txt
+2,2024,paper,ConcreteGPT: A Baby GPT-2 Based on Lexical Concreteness and Curriculum Learning,Luca Capone; Alessandro Bondielli; Alessandro Lenci,,,babylm2024.txt
+2,2024,paper,When Babies Teach Babies: Can student knowledge sharing outperform Teacher-Guided Distillation on small datasets?,Srikrishna Iyer,,,babylm2024.txt
+2,2024,paper,Automatic Quality Estimation for Data Selection and Curriculum Learning,Hiep Nguyen; Lynn Yip; Justin DeBenedetto,,,babylm2024.txt
+2,2024,paper,Using Curriculum Masking Based on Child Language Development to Train a Large Language Model with Limited Training Data,Evan Lucas; Dylan Gaines; Tagore Rao Kosireddy; Kevin Li; Timothy C. Havens,,,babylm2024.txt
+2,2024,paper,WhatIf: Leveraging Word Vectors for Small-Scale Data Augmentation,Alex Lyman; Bryce Hepner,,,babylm2024.txt
+2,2024,paper,A surprisal oracle for when every layer counts,Xudong Hong; Sharid Loáiciga; Asad B. Sayeed,,,babylm2024.txt
+2,2024,paper,Dreaming Out Loud: A Self-Synthesis Approach For Training Vision-Language Models With Developmentally Plausible Data,Badr AlKhamissi; Yingtian Tang; Abdülkadir Gökce; Johannes Mehrer; Martin Schrimpf,,,babylm2024.txt
+2,2024,paper,BabyLM Challenge: Exploring the effect of variation sets on language model training efficiency,Akari Haga; Akiyo Fukatsu; Miyu Oba; Arianna Bisazza; Yohei Oseki,,,babylm2024.txt
+2,2024,paper,GPT or BERT: why not both?,Lucas Georges Gabriel Charpentier; David Samuel,,,babylm2024.txt
+2,2024,paper,What should Baby Models read? Exploring Sample-Efficient Data Composition on Model Performance,Hong Meng Yam; Nathan Paek,,,babylm2024.txt
+2,2024,paper,BabyLlama-2: Ensemble-Distilled Models Consistently Outperform Teachers With Limited Data,Jean-Loup Tastet; Inar Timiryasov,,,babylm2024.txt
+2,2024,paper,Teaching Tiny Minds: Exploring Methods to Enhance Knowledge Distillation for Small Language Models,Hong Meng Yam; Nathan Paek,,,babylm2024.txt
+2,2024,paper,BERTtime Stories: Investigating the Role of Synthetic Story Data in Language Pre-training,Nikitas Theodoropoulos; Giorgos Filandrianos; Vassilis Lyberatos; Maria Lymperaiou; Giorgos Stamou,,,babylm2024.txt
+2,2024,paper,AntLM: Bridging Causal and Masked Language Models,Xinru Yu; Bin Guo; Shiwei Luo; Jie Wang; Tao Ji; Yuanbin Wu,,,babylm2024.txt
+2,2024,session,Organizers,,,,babylm2024.txt
+2,2024,talk,Organizing committee,Michael Y. Hu (organizer); Aaron Mueller (organizer); Candace Ross (organizer); Adina Williams (organizer); Tal Linzen (organizer); Chengxu Zhuang (organizer); Leshem Choshen (organizer); Ryan Cotterell (organizer); Alex Warstadt (organizer); Ethan Gotlieb Wilcox (organizer),Organizers,,babylm2024.txt
+3,2025,paper,Rethinking the Role of Text Complexity in Language Model Pretraining,Dan John Velasco; Matthew Theodore Roque,,,babylm2025.txt
+3,2025,paper,Contrastive Decoding for Synthetic Data Generation in Low-Resource Language Modeling,Jannek Ulm; Kevin Du; Vésteinn Snæbjarnarson,,,babylm2025.txt
+3,2025,paper,Unifying Mixture of Experts and Multi-Head Latent Attention for Efficient Language Models,Sushant Mehta; Raj Dandekar; Rajat Dandekar; Sreedath Panat,,,babylm2025.txt
+3,2025,paper,Are BabyLMs Deaf to Gricean Maxims? A Pragmatic Evaluation of Sample-efficient Language Models,Raha Askari; Sina Zarrieß; Özge Alacam; Judith Sieker,,,babylm2025.txt
+3,2025,paper,Model Merging to Maintain Language-Only Performance in Developmentally Plausible Multimodal Models,Ece Takmaz; Lisa Bylinina; Jakub Dotlacil,,,babylm2025.txt
+3,2025,paper,TafBERTa: Learning Grammatical Rules from Small-Scale Language Acquisition Data in Hebrew,Anita Gelboim; Elior Sulem,,,babylm2025.txt
+3,2025,paper,FORGETTER with forgetful hyperparameters and recurring sleeps can continue to learn beyond normal overtfitting limits,Yamamoto Rui; Keiji Miura,,,babylm2025.txt
+3,2025,paper,Large Language Models and Children Have Different Learning Trajectories in Determiner Acquisition,Olivia La Fiandra; Nathalie Fernandez Echeverri; Patrick Shafto; Naomi H. Feldman,,,babylm2025.txt
+3,2025,paper,Design and Analysis of few Million Parameter Transformer-based Language Models trained over a few Million Tokens Dataset,Yen-Che Hsiao; Abhishek Dutta,,,babylm2025.txt
+3,2025,paper,What is the Best Sequence Length for BabyLM?,Suchir Salhan; Richard Diehl Martinez; Zébulon Goriely; Paula Buttery,,,babylm2025.txt
+3,2025,paper,BitMar: Low-Bit Multimodal Fusion with Episodic Memory for Edge Devices,Euhid Aman; Esteban Carlin; Hsing-Kuo Kenneth Pao; Giovanni Beltrame; Ghaluh Indah Permata Sari; Yie-Tarng Chen,,,babylm2025.txt
+3,2025,paper,Exploring smaller batch sizes for a high-performing BabyLM model architecture,Sharid Loáiciga; Eleni Fysikoudi; Asad B. Sayeed,,,babylm2025.txt
+3,2025,paper,BLiSS: Evaluating Bilingual Learner Competence in Second Language Small Language Models,Yuan Gao; Suchir Salhan; Andrew Caines; Paula Buttery; Weiwei Sun,,,babylm2025.txt
+3,2025,paper,Sample-Efficient Language Modeling with Linear Attention and Lightweight Enhancements,Patrick Haller; Jonas Golde; Alan Akbik,,,babylm2025.txt
+3,2025,paper,Looking to Learn: Token-wise Dynamic Gating for Low-Resource Vision-Language Modelling,Bianca-Mihaela Ganescu; Suchir Salhan; Andrew Caines; Paula Buttery,,,babylm2025.txt
+3,2025,paper,A Comparison of Elementary Baselines for BabyLM,Rareș Păpușoi; Sergiu Nisioi,,,babylm2025.txt
+3,2025,paper,Two ways into the hall of mirrors: Language exposure and lossy memory drive cross-linguistic grammaticality illusions in language models,Kate McCurdy; Katharina Christian; Amelie Seyfried; Mikhail Sonkin,,,babylm2025.txt
+3,2025,paper,What did you say? Generating Child-Directed Speech Questions to Train LLMs,Whitney Poh; Michael Tombolini; Libby Barak,,,babylm2025.txt
+3,2025,paper,Beyond Repetition: Text Simplification and Curriculum Learning for Data-Constrained Pretraining,Matthew Theodore Roque; Dan John Velasco,,,babylm2025.txt
+3,2025,paper,CurLL: A Developmental Framework to Evaluate Continual Learning in Language Models,Pavan Kalyan Tankala; Shubhra Mishra; Satya Lokam; Navin Goyal,,,babylm2025.txt
+3,2025,paper,A Morpheme-Aware Child-Inspired Language Model,Necva Bölücü; Burcu Can,,,babylm2025.txt
+3,2025,paper,Do Syntactic Categories Help in Developmentally Motivated Curriculum Learning for Language Models?,Arzu Burcu Güven; Anna Rogers; Rob van der Goot,,,babylm2025.txt
+3,2025,paper,SlovakBabyLM: Replication of the BabyLM and Sample-efficient Pretraining for a Low-Resource Language,Ľuboš Kriš; Marek Suppa,,,babylm2025.txt
+3,2025,paper,Single layer tiny Co4 outpaces GPT-2 and GPT-BERT,Noor Ul Zain; Mohsin Raza Naseem; Ahsan Adeel,,,babylm2025.txt
+3,2025,paper,Teacher Demonstrations in a BabyLM’s Zone of Proximal Development for Contingent Multi-Turn Interaction,Suchir Salhan; Hongyi Gu; Donya Rooein; Diana Galvan-Sosa; Gabrielle Gaudeau; Andrew Caines; Zheng Yuan; Paula Buttery,,,babylm2025.txt
+3,2025,paper,Influence-driven Curriculum Learning for Pre-training on Limited Data,Loris Schoenegger; Lukas Thoma; Terra Blevins; Benjamin Roth,,,babylm2025.txt
+3,2025,paper,Understanding and Enhancing Mamba-Transformer Hybrids for Memory Recall and Language Modeling,Hyunji Lee; Wenhao Yu; Hongming Zhang; Kaixin Ma; Jiyeon Kim; Dong Yu; Minjoon Seo,,,babylm2025.txt
+3,2025,paper,Findings of the Third BabyLM Challenge: Accelerating Language Modeling Research with Cognitively Plausible Data,Lucas Georges Gabriel Charpentier; Leshem Choshen; Ryan Cotterell; Mustafa Omer Gul; Michael Y. Hu; Jing Liu; Jaap Jumelet; Tal Linzen; Aaron Mueller; Candace Ross; Raj Sanjay Shah; Alex Warstadt; Ethan Gotlieb Wilcox; Adina Williams,,,babylm2025.txt
+3,2025,paper,Dialogue Is Not Enough to Make a Communicative BabyLM (But Neither Is Developmentally Inspired Reinforcement Learning),Francesca Padovani; Bastian Bunzeck; Manar Ali; Omar Momen; Arianna Bisazza; Hendrik Buschmeier; Sina Zarrieß,,,babylm2025.txt
+3,2025,paper,CLASS-IT: Conversational and Lecture-Aligned Small-Scale Instruction Tuning for BabyLMs,Luca Capone; Alessandro Bondielli; Alessandro Lenci,,,babylm2025.txt
+3,2025,paper,Mask and You Shall Receive: Optimizing Masked Language Modeling For Pretraining BabyLMs,Lukas Edman; Alexander Fraser,,,babylm2025.txt
+3,2025,paper,Once Upon a Time: Interactive Learning for Storytelling with Small Language Models,Jonas Mayer Martins; Ali Hamza Bashir; Muhammad Rehan Khalid; Lisa Beinborn,,,babylm2025.txt
+3,2025,paper,You are an LLM teaching a smaller model everything you know: Multi-task pretraining of language models with LLM-designed study plans,Wiktor Kamzela; Mateusz Lango; Ondrej Dusek,,,babylm2025.txt
+3,2025,paper,Active Curriculum Language Modeling over a Hybrid Pre-training Method,Eleni Fysikoudi; Sharid Loáiciga; Asad B. Sayeed,,,babylm2025.txt
+3,2025,paper,Linguistic Units as Tokens: Intrinsic and Extrinsic Evaluation with BabyLM,Achille Fusco; Maria Letizia Piccini Bianchessi; Tommaso Sgrizzi; Asya Zanollo; Cristiano Chesi,,,babylm2025.txt
+3,2025,paper,Batch-wise Convergent Pre-training: Step-by-Step Learning Inspired by Child Language Development,Ko Yoshida; Daiki Shiono; Kai Sato; Toko Miura; Momoka Furuhashi; Jun Suzuki,,,babylm2025.txt
+3,2025,paper,Pretraining Language Models with LoRA and Artificial Languages,Nalin Kumar; Mateusz Lango; Ondrej Dusek,,,babylm2025.txt
+3,2025,paper,Masked Diffusion Language Models with Frequency-Informed Training,Despoina Kosmopoulou; Efthymios Georgiou; Vaggelis Dorovatas; Georgios Paraskevopoulos; Alexandros Potamianos,,,babylm2025.txt
+3,2025,paper,MoEP: Modular Expert Paths for Sample-Efficient Language Modeling,Joonas Tapaninaho,,,babylm2025.txt
+3,2025,paper,RecombiText: Compositional Data Augmentation for Enhancing LLM Pre-Training Datasets in Low-Resource Scenarios,Alexander Tampier; Lukas Thoma; Loris Schoenegger; Benjamin Roth,,,babylm2025.txt
+3,2025,paper,Babies Learn to Look Ahead: Multi-Token Prediction in Small LMs,Ansar Aynetdinov; Alan Akbik,,,babylm2025.txt
+3,2025,session,Organizers,,,,babylm2025.txt
+3,2025,talk,Organizing committee,Lucas Georges Gabriel Charpentier (organizer); Leshem Choshen (organizer); Ryan Cotterell (organizer); Mustafa Omer Gul (organizer); Michael Y. Hu (organizer); Jing Liu (organizer); Jaap Jumelet (organizer); Tal Linzen (organizer); Aaron Mueller (organizer); Candace Ross (organizer); Raj Sanjay Shah (organizer); Alex Warstadt (organizer); Ethan Gotlieb Wilcox (organizer); Adina Williams (organizer),Organizers,,babylm2025.txt
+4,2026,paper,Halved CLM Exposure Mitigates Late-Training Degradation in Small Recurrent Language Models,Yash Maheshwari,,,babylm2026.txt
+4,2026,paper,Sentence-Level Foresight in Small Language Models: A Diagnostic Study of Learning Signals and Calibration,Ahmet Rıfat Öztürk; Yağız Ekrem Dalar; Nedim Mutlu Sezer; Feyzi Arda Salihoğlu; Ömer Faruk Aksoy,,,babylm2026.txt
+4,2026,paper,Hard-Wiring the Induction Head: The Surprising Effectiveness of Copy Mechanisms in Data-Efficient Language Modelling,Josh Taylor,,,babylm2026.txt
+4,2026,paper,HydraLLM: Adaptive Width Slicing for Elastic Text and Vision-Language Models,Oscar Kemme; Janek Haberer; Ali Hojjat; Olaf Landsiedel,,,babylm2026.txt
+4,2026,paper,Can Child Language Acquisition be Modeled by Linear Causal or Bidirectional Masked Models Trained on Child-Directed Input?: A Comparison of Baby Language Models and Children in Acquiring Wanna Contraction,Haerim Hwang,,,babylm2026.txt
+4,2026,paper,Does Typological Distance Affect Cross-lingual Transfer?,Pengfei Ren,,,babylm2026.txt
+4,2026,paper,What Survives the BabyLM Budget? A Controlled Study of Token Mixers and Generative Objectives,Filipe Laitenberger; Patrick Haller; Jonas Golde; Alan Akbik,,,babylm2026.txt
+4,2026,paper,Do Association-Reweighted BPE Merge Rules Help Data-Efficient Language Modeling?,Zy Li; Phu Han; Trinh Tran; Lam Duong; Andrew Fang,,,babylm2026.txt
+4,2026,paper,Retrieval Without Relevance: Prompt Dependence in Small Machine Translation Models,Heesu Kim; Shota Sato; Mamoru Komachi,,,babylm2026.txt
+4,2026,paper,When Does Depth Recursion Pay? A Parameter-Matched Study of Weight-Tied Hybrid Transformers on 100M Unique Words,Aditya Sasidhar,,,babylm2026.txt
+4,2026,paper,Parameter Golf: What Really Works?,Prashanna Mani Paudel; Shivanand Venkanna Sheshappanavar,,,babylm2026.txt
+4,2026,paper,Prosodic Structure as a Critical Component in Phonemic Language Modelling at BabyLM Scale,Bill K. S. Ku; Janet B. Pierrehumbert,,,babylm2026.txt
+4,2026,paper,Augustinian BabyLM: What Ostensive Definition Can and Cannot Teach a Small Language Model,Lisa Bylinina,,,babylm2026.txt
+4,2026,paper,"How Far Is the Training Corpus from Real Infant Input? Auditing BabyLM Against Day-Long Home Recordings, and What an Age-of-Acquisition Curriculum Does Not Buy",Imrul Huda,,,babylm2026.txt
+4,2026,paper,Linguistically Inspired Multilingual Pre-Pretraining,Masato Mita; Max Müller-Eberstein; Misaki Yamaguchi; Yohei Oseki,,,babylm2026.txt
+4,2026,paper,BPE vs. Morphology-Aware Tokenization: A Case Study on Arabic Language Modeling at BabyLM Scale,Mohamed Badawy; Marion Di Marco; Alexander Fraser,,,babylm2026.txt
+4,2026,paper,Structural priors for data-efficient language learning,Yana Veitsman; Jonas Mayer Martins; Jonathan Lautenschlager; Lisa Beinborn,,,babylm2026.txt
+4,2026,paper,Arabic BabyLM: Effects of Diglossia and Tokenisation,Mozafar Haider; Burcu Can,,,babylm2026.txt
+4,2026,paper,Repetition Without Exclusivity: Scale Sensitivity of Referential Mechanisms in Child-Scale Language Models,Jon-Paul Cacioli,,,babylm2026.txt
+4,2026,paper,Reading Acquisition Order out of BabyLM Representations: Child-Scale Training Produces Developmentally Aligned Semantic Spaces,Chenyi Ding; Zachary Nicholas Houghton; Masoud Jasbi,,,babylm2026.txt
+4,2026,paper,Relational Attention for Data-Efficient Language Modeling,Adrian Brasoveanu; Ece Takmaz; Jakub Dotlacil,,,babylm2026.txt
+4,2026,paper,Can Translation Bridge the Data Gap for Low-Resource Languages? A Case Study of Hindi and Telugu,Venkata Naga Sai Vishnu Rohit Pulipaka; Libby Barak,,,babylm2026.txt
+4,2026,paper,"Causal, Hybrid, and Ternary Transformers under a Restricted Data Budget",Arnav Srivastav,,,babylm2026.txt
+4,2026,paper,Can Randomly Permuting the LM Decoding Order Boost Data-Efficiency?,Max Ploner; Alan Akbik,,,babylm2026.txt
+4,2026,paper,When the Weakest Language Keeps Moving: ARMOR-DP for Multilingual BabyLM,Hanyu Liao; Yijing Chen; Tao Ji,,,babylm2026.txt
+4,2026,paper,Cross-Linguistic Effects in Bilingual Phoneme BabyLMs,Nikitas Theodoropoulos; Maria Lymperaiou; Giorgos Filandrianos,,,babylm2026.txt
+4,2026,paper,TinyLibrary: Do Age-Graded Curricula Help Small Vision-Language Models?,Dheeraj Varghese,,,babylm2026.txt
+4,2026,paper,Not All Irregularity Is Equal: Causally Isolating a Rare Failure Mode in Japanese Morphological Inflection,Wen Zhang,,,babylm2026.txt
+4,2026,paper,TRLM: Shared-Weight Recursive Reasoning for Non-Autoregressive Language Generation,Doğa Oytaç,,,babylm2026.txt
+4,2026,paper,"Right Tool, Right Job: Native-Language Evaluation, Tokenizer Sensitivity, and Methodological Findings from a French-Only BabyLM",Adam Zachary Wasserman; David Beauchemin,,,babylm2026.txt
+4,2026,paper,"What Helped with Huge Data Hurt with Small Data: Standardization, Representational Geometry, and Data Scale",Catherine Finegan-Dollak,,,babylm2026.txt
+4,2026,paper,Compact Multilingual Pre-training under the BabyLM 100M-Word Budget with Regex-Guided Tokenization and Attention Residuals,Yihan Liu; Tongjing Zhang; Pierre Nugues,,,babylm2026.txt
+4,2026,paper,"Different Corpora, Different Skills? A Paired Study of Small Language Models",Edoardo Vaira; Georgios Chavales; Pierre Nugues,,,babylm2026.txt
+4,2026,paper,Modeling the Developmental Shift in Telicity Acquisition,Ellie Xia; Parisa Kordjamshidi; Alan Hezao Ke,,,babylm2026.txt
+4,2026,paper,Measuring Form and Function in Language Models,Hector Javier Vazquez Martinez; Charles Yang,,,babylm2026.txt
+4,2026,paper,Stories for the Win: Creating and Evaluating a Synthetic Dutch Children’s Storytelling Dataset,Sabijn Perdijk; Gijs Wijnholds; Suzan Verberne; Max J. van Duijn,,,babylm2026.txt
+4,2026,paper,Findings of the Fourth BabyLM Challenge & Workshop: Going Beyond English,Leshem Choshen; Ryan Cotterell; Mustafa Omer Gul; Jaap Jumelet; Tal Linzen; Aaron Mueller; Suchir Salhan; Raj Sanjay Shah; Alex Warstadt; Ethan Gotlieb Wilcox,,,babylm2026.txt
+4,2026,paper,Exploring Auxiliary Objectives through Multi-Task Learning for Small-Data Language Model Pretraining: A BabyLM 2026 Submission,Alonso Palomino,,,babylm2026.txt
+4,2026,paper,MoEP+: Enhancing Modular Expert Paths for Data-Efficient Language Modeling,Noor Eidirhn Mustafa; Valdemar Melkersson; Pierre Nugues,,,babylm2026.txt
+4,2026,paper,Four Kilobytes of Memory: A 10M-Parameter Fixed-State Recurrent LM for BabyLM Strict-Small,Sam Furr,,,babylm2026.txt
+4,2026,paper,Weight-Tied Looped Depth for Data-Constrained Pretraining,Sebastian Miles,,,babylm2026.txt
+4,2026,paper,OLMo2 with Hybrid MLM-CLM Training for the BabyLM 2026 Multilingual Challenge,Zichao Wei,,,babylm2026.txt
+4,2026,paper,Loop Before You Leap: What Recurrent Depth Can and Cannot Buy in Data-Limited Pretraining,Daichi Hotta; Yohei Kobashi; Takeshi Kojima; Yusuke Iwasawa; Yutaka Matsuo,,,babylm2026.txt
+4,2026,paper,URCHIN: A Horizontal Spiking Language Model for Data-Constrained Pretraining,Po-Han Chiang,,,babylm2026.txt
+4,2026,paper,The Impact of Preference Optimization Data Selection: Teaching Practical Life Skills to BabyLM,Barbora Štěpánková; Vojtěch Lanz; Jakub Szymanik,,,babylm2026.txt
+4,2026,paper,Subword Segmental BabyLMs: Learning to Tokenise for Sample-Efficient Pretraining,Francois Meyer,,,babylm2026.txt
+4,2026,paper,"Optimizing Multilingual BabyLM: The Roles of Tokenization, Data Packing, and Curriculum Learning",Fuming Yang; Kai-hao Yang; Hsuan Lien; Lukas Edman; Alexander Fraser,,,babylm2026.txt
+4,2026,paper,Pairing Original Text with Meaning-Preserving Rewrites for Sample-Efficient Small-Data Language Model Pretraining,Shaoxiang Wu; Alexander Fraser; Lukas Edman,,,babylm2026.txt
+4,2026,paper,Qwenfant: Train Big Character-level BabyLMs on Concise Parallel Text,Lukas Edman; Alexander Fraser,,,babylm2026.txt
+4,2026,paper,Does a Data2vec Auxiliary Help Small Masked Language Models? A BabyLM-2026 Strict-Small Study,Martin Benedikt; Ivan Dostál; Robin Klubarski,,,babylm2026.txt
+4,2026,paper,Recursive Transformers for BabyLM 2026,Serdar Gülbahar; Alexander Fraser; Lukas Edman,,,babylm2026.txt
+4,2026,paper,Spend the Wasted Epochs: Preference Post-Training from the Saturation Checkpoint for Sample-Efficient Language Modeling,Ujjwal Mishra; Sudipta Roy,,,babylm2026.txt
+4,2026,paper,Exploring Linguistic Parameters in LMs,Cristiano Chesi; Achille Fusco; Albina Mukusheva; Guido Formichi; Sarah Rossi; Hanna B. Cygan; Tommaso Sgrizzi; Asya Zanollo,,,babylm2026.txt
+4,2026,paper,Scaling Compute Instead of Parameters: Exploring Iterative Transformers for Data-Efficient Language Modeling,Wiktor Kamzela; Ondrej Dusek; Mateusz Lango,,,babylm2026.txt
+4,2026,paper,Learning from Correction: Data-Efficient Language Model Training Through Adaptive Teacher-Model Feedback,Sadri Islam; Tagore Rao Kosireddy; Kevin Li; Dylan Gaines,,,babylm2026.txt
+4,2026,paper,Miss Universal Grammar: Pretraining BabyLMs with Linguistic and Non-Linguistic Sources,Erika Varis Doggett; Mary Kennedy,,,babylm2026.txt
+4,2026,paper,"From Puzzle-Solver to Language Model: Recurrent Inductive Bias, Data Scale, and Benchmark Validity in BabyLM",Patrick Haller; Filipe Laitenberger; Jonas Golde; Alan Akbik,,,babylm2026.txt
+4,2026,paper,Language Allocation and Targeted Data Design for a Multilingual BabyLM,Naoki Mori; Seiji Kyo; Koki Goda,,,babylm2026.txt
+4,2026,paper,Feeding BabyLMs Macaroni: Code-Switching Curricula Cause Cross-Lingual Convergence,Dries Rooryck; Alexander Dazhen Cai; Yonatan Belinkov; David Alvarez-Melis; Kianté Brantley,,,babylm2026.txt
+4,2026,paper,XpertGPT: Multi-Scale Sparse Expert Routing for Data-Constrained Language Modeling,Soham Jain; Harsh Singh; Divija Dewan; Atul Dev,,,babylm2026.txt
+4,2026,paper,BabyConceptLM: Exploring Dynamic Concept Computation under Restricted Language Exposure,Yizhe Xu; Ming Song; Danni He; Jianghao Liu; Yitong Wang; Qing Cai,,,babylm2026.txt
+4,2026,paper,Introducing Code-Switched Contexts to Cognitively-Inspired Bilingual Model Training,Zhuojing Huang; Luise Pohlmann; Lisa Beinborn,,,babylm2026.txt
+4,2026,paper,BabySteps at BabyLM 2026: Stronger Optimization and Causal Baselines for Data-Constrained Pretraining,Siddhi Satheesh; Jorge C Murillo; Yubei Chen,,,babylm2026.txt
+4,2026,paper,Learning What Can Combine and What Can Substitute: Relational Inductive Biases for BabyLM Pretraining,Yuwei Yang; Shihao Pu; Gefei Feng; Yiming Yang,,,babylm2026.txt
+4,2026,paper,Domain-Based Routing in Mixture-of-Experts Models for BabyLMs,Jeremias Bohn; Sebastian Feiertag; Nicolas Raube; Emil Schwenger; Georg Groh,,,babylm2026.txt
+4,2026,paper,"Dense Supervision, Gentle Decay: Curriculum-Guided Rebalancing of ELECTRA-Style RTD and MLM for Small-Data Pretraining",Aftab Hossain Mikat; Tamjid Hasan Fahim,,,babylm2026.txt
+4,2026,paper,Tokens of Meaning: Semantically-Informed Morphological Tokenization in Low-Resource Language Modeling,Juan Diego Rodriguez,,,babylm2026.txt
+4,2026,paper,What Does Input-Dependent Depth Routing Buy in Data-Limited Language Modeling?,Yupei Wang,,,babylm2026.txt
+4,2026,paper,Language Exposure Matters: Distribution and Order in Multilingual BabyLM Pre-training,JiWoo Hwang; Lukas Edman; Alexander Fraser,,,babylm2026.txt
+4,2026,paper,Looped GPT-BERT: Trading Parameters for Computation in Small Language Modeling,Tingshuo Fan; Hongtao Mu; Tianyu Zhou; Hansen Liu; Tao Ji,,,babylm2026.txt
+4,2026,session,Organizers,,,,babylm2026.txt
+4,2026,talk,Organizing committee,Leshem Choshen (organizer); Ryan Cotterell (organizer); Mustafa Omer Gul (organizer); Jaap Jumelet (organizer); Tal Linzen (organizer); Aaron Mueller (organizer); Suchir Salhan (organizer); Raj Sanjay Shah (organizer); Alex Warstadt (organizer); Ethan Gotlieb Wilcox (organizer),Organizers,,babylm2026.txt

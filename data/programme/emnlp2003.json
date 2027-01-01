@@ -1,0 +1,212 @@
+{
+ "year": 2003,
+ "source": "https://www.aclweb.org/mirror/acl2003/emnlp-program.htm",
+ "read": "2027-01-01",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Deeper Representations for Machine Translation: Ready or Not?",
+     "authors": [
+      "Kevin Knight {Kevin Knight Dblphhxbgba}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Multilingual Methods, and Paraphrasing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Projection Extension Algorithm for Statistical Machine Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Statistical Machine Translation Using Coercive Two-Level Syntactic Transduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cross-Lingual Lexical Triggers in Statistical Language Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sentence Alignment for Monolingual Comparable Corpora",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Predicate-Argument Structure",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Antecedent Recovery: Experiments with a Trace Tagger",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Use of Deep Linguistic Features for the Recognition and Labeling of Semantic Arguments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maximum Entropy Models for FrameNet Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Identifying Semantic Roles Using Combinatory Categorial Grammar",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "New Methods",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Variation of Entropy and Parse Trees of Sentences as a Function of the Sentence Number",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Plethora of Methods for Learning English Countability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A General Framework for Distributional Similarity",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parsing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using LTAG Based Features in Parse Reranking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Log-Linear Models for Wide-Coverage CCG Parsing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Semantics and Generation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Extraction Patterns for Subjective Expressions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bootstrapping Coreference Classifiers with Multiple Machine Learning Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Statistical Acquisition of Content Selection Rules for Natural Language Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Answering Opinion Questions: Separating Facts from Opinions and Identifying the Polarity of Opinion Sentences",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Maximum-Entropy Methods, and Alternatives",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Evaluation and Extension of Maximum Entropy Models with Inequality Constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Investigating Loss Functions and Optimization Methods for Discriminative Learning of Label Sequences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fast Algorithm for Feature Selection in Conditional Maximum Entropy Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Training Connectionist Models for the Structured Language Model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Word Sense Disambiguation and Anaphora",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Supersense Tagging of Unknown Nouns in WordNet",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using the Web in Machine Learning for Other-Anaphora Resolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Japanese Zero Pronoun Resolution based on Ranking Rules and Machine Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Asian Languages/Information Retrieval",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Maximum Entropy Chinese Character-Based Parser",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HowtogetaChineseName(Entity): Segmentation and Combination Issues",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Virtual Examples for Text Classification with Support Vector Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved Automatic Keyword Extraction Given More Linguistic Knowledge",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblphhxbgba": "77/1610"
+ }
+}

@@ -1,0 +1,35 @@
+# The workshops, one a line: id, short name, full name, what it is about.
+# id	short	name	about
+unsup11	Unsupervised Learning	Workshop on Unsupervised Learning in NLP (2011)	learning language from texts that nobody has labelled
+dialects	DIALECTS	Workshop on Algorithms and Resources for Modelling of Dialects and Language Varieties	computer models of dialects
+bitext	Twenty Years of Bitext	Workshop on Twenty Years of Bitext	texts with their translations: what was learned from them in 20 years
+moocs	MOOCs	Workshop on Analysis of Large Scale Social Interaction in MOOCs	how students talk with each other in large online courses
+uphill	Uphill Battles	Workshop on Uphill Battles in Language Processing	hard old problems of language understanding
+scnlp	SCNLP	Workshop on Speech-Centric Natural Language Processing	language technology that works with speech
+blgnlp	BLGNLP	Workshop on Building Linguistically Generalizable NLP Systems	build it, break it: do language programs work on new kinds of text?
+newsum	NewSum	Workshop on New Frontiers in Summarization	making short summaries of long texts
+annonlp	AnnoNLP	Workshop on Aggregating and Analysing Crowdsourced Annotations for NLP	labels made by many people on the internet: how to join and check them
+coinnlp	COIN	Workshop on Commonsense Inference in Natural Language Processing	everyday knowledge that people have and programs lack
+intexsempar	IntEx-SemPar	Workshop on Interactive and Executable Semantic Parsing	turning a question into a program that finds the answer
+nlpbt	NLPBT	International Workshop on Natural Language Processing Beyond Text	language together with sound, pictures and video
+cinlp	CI+NLP	Workshop on Causal Inference and NLP	causes and effects in and from texts
+eancs	EANCS	Workshop on Evaluations and Assessments of Neural Conversation Systems	how to judge chatbots
+mrlnlp	MRL	Workshop on Multilingual Representation Learning	one model for many languages
+nilli	NILLI	Workshop on Novel Ideas in Learning-to-Learn through Interaction	programs that learn by talking and acting
+evonlp	EvoNLP	Workshop on Ever Evolving NLP	language changes with time: how programs can follow
+mmnlu	MMNLU	Massively Multilingual Natural Language Understanding Workshop	voice assistants in very many languages
+seretod	SereTOD	Workshop Towards Semi-Supervised and Reinforced Task-Oriented Dialog Systems	dialogue programs that help with a task and learn from little labelled data
+umios	UM-IoS	Workshop on Unimodal and Multimodal Induction of Linguistic Structures	finding grammar without a teacher, from texts and pictures
+ssll	SSLL	Workshop on Sharing Stories and Lessons Learned	researchers tell what went wrong and what they learned
+babylm	BabyLM	BabyLM Workshop (BabyLM Challenge)	language models that learn from as few words as a child hears
+genbench	GenBench	Workshop on Generalisation (Benchmarking) in NLP	do language programs work on data they have not seen?
+futured	FuturED	Workshop on the Future of Event Detection	finding events in news and messages
+nlp4science	NLP4Science	Workshop on NLP for Science	language models as a tool of scientists
+pals	PALS	Workshop on Tailoring AI: Exploring Active and Passive LLM Personalization	language models that fit one person
+docinsights	DocInsights	Workshop on Document Intelligence and Understanding	programs that read whole documents with tables and pictures
+groundlm	GroundLM	Workshop on Grounding Language Models: Learning Faithfully and Efficiently	language models that stay with the facts
+impactspeech	IMPACT-SPEECH	Workshop on Identifying, Measuring, Preventing, and Assessing Consequences of Bias in Speech LLMs	unfair mistakes of programs that work with speech
+lmplayschool	LM Playschool	Workshop on Improving Language Models through Learning from Dialogue Game Interaction	language models that learn by playing dialogue games
+mintdialog	MINT	Workshop on Multimodal Interaction in Face-to-Face Dialogue	words, gestures and looks when people talk face to face
+oraclenlp	ORACLE	Workshop on Open Reasoning Across Cultures and Languages	how language models reason in different languages and cultures
+pandora	PANDORA	Workshop on Pluralistic AI NLP: Diversity-aware, Sociotechnical, Responsible Alignment	language models for people with different values

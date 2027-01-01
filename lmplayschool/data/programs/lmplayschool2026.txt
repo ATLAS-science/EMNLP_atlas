@@ -1,0 +1,25 @@
+# LM Playschool 2026, held with EMNLP 2026
+# source: https://aclanthology.org/volumes/2026.lmplayschool-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Beyond Sally-Anne: Evaluating Theory of Mind in Large Language Models using Epistemic Schelling Points | Roberta Rocca {Roberta Rocca Dblpcdjxadae}; Sami Boukortt {Sami Boukortt Dblpcehxbcic}; Geoff Keeling {Geoff Keeling Dblpceixdjej}; Winnie Street {Winnie Street Dblpdhgxijfb}
+Can Faithful CoT Improve Multi-turn LLM Agents? Effectiveness, Boundaries, and Paradoxes | Tianle Gu {Tianle Gu Dblpdgcxecdi}; Xinqi Yang {Xinqi Yang Dblpcagxhfhb}; Yan Teng {Yan Teng Dblpbcdxaehhyc}
+ProcessPrefBench: Evaluating Cross-Task Transfer of Individual Process Preferences from Naturalistic Human–AI Interaction | Yiwen Yang {Yiwen Yang Dblpagxefcg}; Guanming Liu {Guanming Liu Dblpdajxfhdd}
+Role-Specific Strengths and Alignment in LLM Cross-Play and Self-Play | Kata Naszadi {Kata Naszadi Dblpcdexccfa}; Christof Monz {Christof Monz Dblpmxchristofmonz}
+InterviewArena: Estimating Uninformative Participants through Interactive Dialogue under Incomplete Information | Raika Koki; Karina Karasawa; Ryoki Kanayama; Yuki Suzumura; Haruto Fujita {Haruto Fujita Dblpecaxicjj}; Ryoma Obara {Ryoma Obara Dblpdjfxgjdh}; Yusuke Sakai {Yusuke Sakai Dblpddcxgead}; Hidetaka Kamigaito {Hidetaka Kamigaito Dblpbcexcdie}; Katsuhiko Hayashi {Katsuhiko Hayashi Dblpcdxjcicyb}; Shogo Matsuno {Shogo Matsuno Dblpbdbxjcga}
+Protocol Competence of Small Language Models in Interactive Language Game Environments | Suchir Salhan {Suchir Salhan Dblpdjbxgjdh}; Paula Buttery {Paula Buttery Dblpefxibfg}
+Pareto-Dominant Clarification: Post-Training Coding LLMs via PPO-Lagrangian Budget Constraints | Abhinav Rajput {Abhinav Rajput Dblpeejxhdfi}; Acey Vogelstein {Acey Vogelstein Dblpeejxhabd}
+An Empirical Study on Improving an LLMs based Interviewer Against Human Interviewees | Rikuto Tsuchida {Rikuto Tsuchida Dblpeacxefjh}; Ryo Hasegawa {Ryo Hasegawa Dblpdfxbghi}; Tetsuya Sonoda {Tetsuya Sonoda Dblpegxfbdi}; Takehito Utsuro {Takehito Utsuro Dblpfcxeijb}
+The LM Playschool Challenge 2026 | Sherzod Hakimov {Sherzod Hakimov Dblpbbhxgacd}; Dimitrije Ristic; Philipp Sadler {Philipp Sadler Dblpccixidif}; Davide Mazzaccara {Davide Mazzaccara Dblpdfbxdcbe}; Sabrina McCallum {Sabrina McCallum Dblpdgexabic}; Filippo Momentè {Filippo Momentè Dblpeaaxfcfc}; Maria Manina {Maria Manina Dblpeaaxfaic}; Karl Osswald {Karl Osswald Dblpebjxhddc}; Dieu-Thu Le {Dieu-Thu Le Dblpcexfdja}; Oliver Lemon {Oliver Lemon Dblpdgxgdfc}; Alexander Koller {Alexander Koller Dblpfcxdeag}; Raffaella Bernardi {Raffaella Bernardi Dblpbxraffaellabernardi}; Raquel Fernández {Raquel Fernández Dblpacxfdie}; Mario Giulianelli {Mario Giulianelli Dblpcafxcfgj}; Alessandro Suglia {Alessandro Suglia Dblpbiexefii}; David Schlangen {David Schlangen Dblpbbxbbij}
+Enhancing LLM Performance via LoRA SFT and DPO for the LM Playschool Challenge | Vasamsetti Nihal Tej; Velineni Harshavaishnav; Shreya Ghosh {Shreya Ghosh Dblpbddxeigeyc}
+Adapting SCoRe to Single-Player Dialogue Games: Initial Experiments on PLAYPEN | Neda Foroutan {Neda Foroutan Dblpdhcxgccd}; Valhari Meshram
+First Make It Playable, Then Make It Good: Staged Interaction Learning for Small Dialogue-Game Agents | Syed Mahbubul Huq {Syed Mahbubul Huq Dblpeafxjddc}; Pranava Madhyastha {Pranava Madhyastha Dblpbfbxifab}
+Raising a Small Language Model: From Imitation to Curiosity-Driven Learning in Dialogue Games | Varad Srivastava {Varad Srivastava Dblpdbaxdjdf}
+Teaching or Sharpening? An Exploration of the Potential of DPO Post-Training for Dialogue Games | Marika Sarzotti {Marika Sarzotti Dblpecfxdebb}; Simone Baratella
+Acquire, Repair, Preserve: A Diagnosis-Guided Post-Training Recipe for Small-Model Dialogue Game Agents | Nan Li {Nan Li Dblpiexdhjfyih}
+@session Talks and panels |
+@invited On Causal & Social World Models in Language Models | Michael Franke {Michael Franke Dblpcixided}
+@invited Learning to Interact, Interacting to Learn | Abdellah Fourtassi {Abdellah Fourtassi Dblpbdgxfahj}
+@invited Language Learning through Social and Embodied Experience | Joyce Chai {Joyce Chai Dblpcxjoyceychai}
+@invited Data Efficiency in Children and Language Models | Michael C. Frank {Michael C. Frank Dblpfbxjabe}
+@session Organizers |
+@talk Organizing committee | Alessandro Suglia {Alessandro Suglia Dblpbiexefii} [organizer]; Mario Giulianelli {Mario Giulianelli Dblpcafxcfgj} [organizer]; David Schlangen {David Schlangen Dblpbbxbbij} [organizer]; Raffaella Bernardi {Raffaella Bernardi Dblpbxraffaellabernardi} [organizer]; Raquel Fernández {Raquel Fernández Dblpacxfdie} [organizer]; Sherzod Hakimov {Sherzod Hakimov Dblpbbhxgacd} [organizer]; Sabrina McCallum {Sabrina McCallum Dblpdgexabic} [organizer]; Davide Mazzaccara {Davide Mazzaccara Dblpdfbxdcbe} [organizer]; Dieu-Thu Le {Dieu-Thu Le Dblpcexfdja} [organizer]; Oliver Lemon {Oliver Lemon Dblpdgxgdfc} [organizer]; Alexander Koller {Alexander Koller Dblpfcxdeag} [organizer]

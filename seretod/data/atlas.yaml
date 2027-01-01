@@ -1,0 +1,23 @@
+# Settings of the SereTOD atlas. It has no repository of its own: it lives in
+# the folder seretod/ of this conference atlas, and its page is docs/seretod/
+# (build: ATLAS_SUB=seretod). Made by tools/import_workshops.py.
+id: seretod
+short: "SereTOD"
+name: "Workshop Towards Semi-Supervised and Reinforced Task-Oriented Dialog Systems"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/EMNLP_atlas
+site: https://atlas-science.github.io/EMNLP_atlas/seretod/
+intro: >-
+  Every circle is a person who took part in SereTOD (Workshop Towards Semi-Supervised and Reinforced Task-Oriented Dialog Systems).
+  It is about dialogue programs that help with a task and learn from little labelled data.
+  It was held together with EMNLP, the Conference on Empirical Methods in Natural Language Processing (2022), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and organizers come from the books of the workshop in the ACL Anthology, the open library of the study of
+  language with computers; dblp, the computer science bibliography, gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

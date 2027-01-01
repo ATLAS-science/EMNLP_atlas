@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abderrahmane-issam-dblpddbxibca, dblp: "331/8120"}
+  - {id: name:ahmet-karazor-dblpdfgxabbg, dblp: "356/0116"}
+  - {id: name:aiden-dsouza-dblpeehxdcjh, dblp: "447/3297"}
+  - {id: name:angad-ripudaman-singh-bajwa-dblpdafxhjij, dblp: "305/7989"}
+  - {id: name:catherine-bao-dblpecgxjfdh, dblp: "426/9537"}
+  - {id: name:christopher-w-myers-dblpidxgjb, dblp: "83/691"}
+  - {id: name:eric-fosler-lussier-dblpiaxgdcg, dblp: "80/6326"}
+  - {id: name:ganesh-pavan-kartikeya-bharadwaj-kolluri-dblpeddxccij, dblp: "433/2289"}
+  - {id: name:gerasimos-spanakis-dblpedxhhdj, dblp: "43/7739"}
+  - {id: name:haralambos-mouratidis-dblpfixfdha, dblp: "58/5370"}
+  - {id: name:heejoon-koo-dblpdeixjieb, dblp: "348/9841"}
+  - {id: name:jagabandhu-mishra-dblpcbdxjfia, dblp: "213/9580"}
+  - {id: name:jesper-rindom-jensen-dblpjdxjihi, dblp: "93/9878"}
+  - {id: name:maneesha-rani-saha-dblpdicxeehj, dblp: "382/4479"}
+  - {id: name:manik-gupta-dblpccxbahab, dblp: "22/10701"}
+  - {id: name:marco-matassoni-dblpbgxgjfd, dblp: "16/6953"}
+  - {id: name:matthew-purver-dblpagxdbia, dblp: "06/3180"}
+  - {id: name:michael-kampouridis-dblpdixifaj, dblp: "38/8509"}
+  - {id: name:monorama-swain-dblpbhgxcfei, dblp: "176/2548"}
+  - {id: name:neal-patwari-dblpefxdjhe, dblp: "45/3974"}
+  - {id: name:nicolas-bourrel-dblpeehxadia, dblp: "447/0380"}
+  - {id: name:qingyang-xu-dblpbcxbigj, dblp: "12/1869"}
+  - {id: name:ravi-shekhar-dblphbxjifb, dblp: "71/9851"}
+  - {id: name:rohan-swain-dblpedfxhage, dblp: "435/7064"}
+  - {id: name:sandipan-dhar-dblpcghxbaed, dblp: "267/1043"}
+  - {id: name:shreyansh-mishra-dblpdbjxhbfj, dblp: "319/7159"}
+  - {id: name:srinivasan-parthasarathy-dblppxsparathasarathy, dblp: "p/SParathasarathy"}
+  - {id: name:srishti-ginjala-dblpedfxheag, dblp: "435/7406"}

@@ -1,0 +1,15 @@
+# SCNLP 2017, held with EMNLP 2017
+# source: https://aclanthology.org/volumes/W17-46/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Functions of Silences towards Information Flow in Spoken Conversation | Shammur Absar Chowdhury {Shammur Absar Chowdhury Dblpbeaxchbi}; Evgeny Stepanov {Evgeny Stepanov Dblpfjxihfi}; Morena Danieli {Morena Danieli Dblpcdxciff}; Giuseppe Riccardi {Giuseppe Riccardi Dblpchxbdbd}
+Encoding Word Confusion Networks with Recurrent Neural Networks for Dialog State Tracking | Glorianna Jagfeld {Glorianna Jagfeld Dblpbgfxahhg}; Ngoc Thang Vu {Ngoc Thang Vu Dblpbaxjcdb}
+Analyzing Human and Machine Performance In Resolving Ambiguous Spoken Sentences | Hussein Ghaly {Hussein Ghaly Dblpcafxjaib}; Michael Mandel {Michael Mandel Dblpigxdije}
+Parsing transcripts of speech | Andrew Caines {Andrew Caines Dblpbcgxihdc}; Michael McCarthy {Michael McCarthy Dblpbffxijca}; Paula Buttery {Paula Buttery Dblpefxibfg}
+Enriching ASR Lattices with POS Tags for Dependency Parsing | Moritz Stiefel {Moritz Stiefel Dblpcafxjbbb}; Ngoc Thang Vu {Ngoc Thang Vu Dblpbaxjcdb}
+End-to-End Information Extraction without Token-Level Supervision | Rasmus Berg Palm {Rasmus Berg Palm Dblpcadxidhg}; Dirk Hovy {Dirk Hovy Dblpicxibfj}; Florian Laws {Florian Laws Dblphdxibfg}; Ole Winther {Ole Winther Dblpdgxbfgi}
+Spoken Term Discovery for Language Documentation using Translations | Antonios Anastasopoulos {Antonios Anastasopoulos Dblpbeixjehj}; Sameer Bansal {Sameer Bansal Dblpbigxiagj}; David Chiang {David Chiang Dblpijxcddyb}; Sharon Goldwater {Sharon Goldwater Dblphfxfhjj}; Adam Lopez {Adam Lopez Dblpgfxfche}
+Amharic-English Speech Translation in Tourism Domain | Michael Melese {Michael Melese Dblpbiexigfj}; Laurent Besacier {Laurent Besacier Dblpghxdiib}; Million Meshesha {Million Meshesha Dblpifxdcec}
+Speech- and Text-driven Features for Automated Scoring of English Speaking Tasks | Anastassia Loukina {Anastassia Loukina Dblpjaxjcdh}; Nitin Madnani {Nitin Madnani Dblphcxfige}; Aoife Cahill {Aoife Cahill Dblpadxedec}
+Improving coreference resolution with automatically predicted prosodic information | Ina Roesiger; Sabrina Stehwien {Sabrina Stehwien Dblpbjexbbid}; Arndt Riester {Arndt Riester Dblphixbhia}; Ngoc Thang Vu {Ngoc Thang Vu Dblpbaxjcdb}
+@session Organizers |
+@talk Organizing committee | Nicholas Ruiz {Nicholas Ruiz Dblpbecxighj} [organizer]; Srinivas Bangalore {Srinivas Bangalore Dblpjexdfga} [organizer]

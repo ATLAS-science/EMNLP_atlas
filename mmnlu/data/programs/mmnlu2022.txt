@@ -1,0 +1,25 @@
+# MMNLU 2022, held with EMNLP 2022
+# source: https://aclanthology.org/volumes/2022.mmnlu-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Robust Domain Adaptation for Pre-trained Multilingual Neural Machine Translation Models | Mathieu Grosso {Mathieu Grosso Dblpddcxaicf}; Alexis Mathey {Alexis Mathey Dblpdafxhdaa}; Pirashanth Ratnamogan {Pirashanth Ratnamogan Dblpcgdxcbhj}; William Vanhuffel {William Vanhuffel Dblpdafxhfii}; Michael Fotso {Michael Fotso Dblpddcxaiaa}
+Fine-grained Multi-lingual Disentangled Autoencoder for Language-agnostic Representation Learning | Zetian Wu {Zetian Wu Dblpcggxejgi}; Zhongkai Sun {Zhongkai Sun Dblpcbjxeebc}; Zhengyang Zhao {Zhengyang Zhao Dblpbcixagdf}; Sixing Lu {Sixing Lu Dblpfgxbahde}; Chengyuan Ma {Chengyuan Ma Dblpgcxgjde}; Chenlei Guo {Chenlei Guo Dblpadxfeia}
+Byte-Level Massively Multilingual Semantic Parsing | Massimo Nicosia {Massimo Nicosia Dblpbdgxiaab}; Francesco Piccinno {Francesco Piccinno Dblpbfbxdaii}
+HIT-SCIR at MMNLU-22: Consistency Regularization for Multilingual Spoken Language Understanding | Bo Zheng {Bo Zheng Dblpddxbgbayba}; Zhouyang Li {Zhouyang Li Dblpdcxbacbd}; Fuxuan Wei {Fuxuan Wei Dblpcjexegbh}; Qiguang Chen {Qiguang Chen Dblpcjcxjjfd}; Libo Qin {Libo Qin Dblpcbdxjeib}; Wanxiang Che {Wanxiang Che Dblpjixegea}
+Play música alegre: A Large-Scale Empirical Analysis of Cross-Lingual Phenomena in Voice Assistant Interactions | Donato Crisostomi {Donato Crisostomi Dblpdccxbaif}; Alessandro Manzotti {Alessandro Manzotti Dblpcibxbfij}; Enrico Palumbo {Enrico Palumbo Dblpbggxchjh}; Davide Bernardi {Davide Bernardi Dblpcbdxjgge}; Sarah Campbell {Sarah Campbell Dblpcgjxbhbc}; Shubham Garg {Shubham Garg Dblpcfcxbhga}
+Zero-Shot Cross-Lingual Sequence Tagging as Seq2Seq Generation for Joint Intent Classification and Slot Filling | Fei Wang {Fei Wang Dblpfcxdbjeyga}; Kuan-hao Huang {Kuan-hao Huang Dblpcexcff}; Anoop Kumar {Anoop Kumar Dblpeexgieb}; Aram Galstyan {Aram Galstyan Dblpbgxdebb}; Greg Ver steeg {Greg Ver steeg Dblpicxjafi}; Kai-wei Chang {Kai-wei Chang Dblpbixceciyb}
+C5L7: A Zero-Shot Algorithm for Intent and Slot Detection in Multilingual Task Oriented Languages | Jiun-hao Jhan {Jiun-hao Jhan Dblpchaxeiaj}; Qingxiaoyang Zhu {Qingxiaoyang Zhu Dblpcbcxdiee}; Nehal Bengre; Tapas Kanungo {Tapas Kanungo Dblpbbxbagj}
+Machine Translation for Multilingual Intent Detection and Slots Filling | Maxime De bruyn {Maxime De Bruyn Dblpchfxcfgh}; Ehsan Lotfi {Ehsan Lotfi Dblpbhxhgbfyc}; Jeska Buhmann {Jeska Buhmann Dblpjhxjcje}; Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}
+Massively Multilingual Natural Language Understanding 2022 (MMNLU-22) Workshop and Competition | Jack FitzGerald; Christopher Hench {Christopher Hench Dblpbifxgiah}; Charith Peris {Charith Peris Dblpciaxdeff}; Kay Rottmann {Kay Rottmann Dblpcjxibga}
+@session Talks and panels |
+@invited Fine-grained Multi-lingual Disentangled Autoencoder for Language-Agnostic Representation Learning | Zhongkai Sun {Zhongkai Sun Dblpcbjxeebc}
+@invited Towards Efficient Transfer Learning Across Languages | Mahdi Namazifar {Mahdi Namazifar Dblpjhxejef}
+@invited Byte-Level Massively Multilingual Semantic Parsing | Massimo Nicosia {Massimo Nicosia Dblpbdgxiaab}
+@invited Machine Translation for Multilingual Intent Detection and Slots Filling | Maxime De Bruyn {Maxime De Bruyn Dblpchfxcfgh}
+@invited Multilingual NLP for Customer Relationship Management | Géraldine Damnati {Géraldine Damnati Dblpeixdedi}
+@invited Towards Massively Multilingual Modular Models | Sebastian Ruder {Sebastian Ruder Dblpbigxhagg}
+@invited HIT-SCIR at MMNLU-22: Consistency Regularization for Multilingual Spoken Language Understanding | Bo Zheng {Bo Zheng Dblpddxbgbayba}
+@invited Massively Multilingual NLP in 1600+ Languages | David Yarowsky {David Yarowsky Dblpcfxdiaf}
+@invited Learning in the Wild: Modeling Language in Real-World Scenarios | Anna Rumshisky {Anna Rumshisky Dblpgdxihd}
+@invited Multilingual Information Extraction for Thousands of Types | Heng Ji {Heng Ji Dblpgbxceaiyb}
+@session Organizers |
+@talk Organizing committee | Jack FitzGerald [organizer]; Kay Rottmann {Kay Rottmann Dblpcjxibga} [organizer]; Julia Hirschberg {Julia Hirschberg Dblphxjuliahirschberg} [organizer]; Mohit Bansal {Mohit Bansal Dblpdcxfced} [organizer]; Anna Rumshisky {Anna Rumshisky Dblpgdxihd} [organizer]; Charith Peris {Charith Peris Dblpciaxdeff} [organizer]; Christopher Hench {Christopher Hench Dblpbifxgiah} [organizer]

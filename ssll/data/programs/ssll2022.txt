@@ -1,0 +1,5 @@
+# SSLL 2022, held with EMNLP 2022
+# source: https://github.com/acl-org/emnlp-2022 (read 2027-01-01)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Diyi Yang {Diyi Yang Dblphaxbbbef} [organizer]; Pradeep Dasigi {Pradeep Dasigi Dblpchxhbie} [organizer]; Sherry Tongshuang Wu [organizer]; Tuhin Chakrabarty {Tuhin Chakrabarty Dblpcchxcibc} [organizer]; Yuval Pinter {Yuval Pinter Dblpbfdxfdie} [organizer]; Mike Zheng Shou {Mike Zheng Shou Dblpciexaiah} [organizer]

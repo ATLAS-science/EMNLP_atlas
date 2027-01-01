@@ -1,0 +1,5 @@
+# NILLI 2021, held with EMNLP 2021
+# source: https://www.cs.mcgill.ca/~pparth2/nilli_workshop/ (read 2027-01-01)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Prasanna Parthasarathi {Prasanna Parthasarathi Dblpcbbxhfad} [organizer]; Koustuv Sinha {Koustuv Sinha Dblpcbaxaija} [organizer]; Kalesha Bullard [organizer]; Adina Williams {Adina Williams Dblpbjjxcbae} [organizer]; Marc-Alexandre Côté {Marc-Alexandre Côté Dblpbbixjgdg} [organizer]; Sarath Chandar {Sarath Chandar Dblpefxifec} [organizer]; Joelle Pineau {Joelle Pineau Dblppxjoellepineau} [organizer]
