@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Dialect Translation: Integrating Bayesian Co-segmentation Models with Pivot-based SMT,Michael Paul; Andrew Finch; Paul R. Dixon; Eiichiro Sumita,,,dialects2011.txt
+1,2011,paper,Dialectal to Standard Arabic Paraphrasing to Improve Arabic-English Statistical Machine Translation,Wael Salloum; Nizar Habash,,,dialects2011.txt
+1,2011,paper,PaddyWaC: A Minimally-Supervised Web-Corpus of Hiberno-English,Brian Murphy; Egon W. Stemle,,,dialects2011.txt
+1,2011,paper,Syntactic transformations for Swiss German dialects,Yves Scherrer,,,dialects2011.txt
+1,2011,paper,Learning word-level dialectal variation as phonological replacement rules using a limited parallel corpus,Mans Hulden; Iñaki Alegria; Izaskun Etxeberria; Montse Maritxalar,,,dialects2011.txt
+1,2011,paper,Modeling of Stylistic Variation in Social Media with Stretchy Patterns,Philip Gianfortoni; David Adamson; Carolyn P. Rosé,,,dialects2011.txt
+1,2011,paper,Adapting Slovak ASR for native Germans speaking Slovak,Štefan Beňuš; Miloš Cerňak; Sakhia Darjaa; Milan Rusko; Marián Trnka,,,dialects2011.txt
+1,2011,paper,Phone set selection for HMM-based dialect speech synthesis,Michael Pucher; Nadja Kerschhofer-Puhalo; Dietmar Schabus,,,dialects2011.txt
+1,2011,paper,WordNet.PT global – Extending WordNet.PT to Portuguese varieties,Palmira Marrafa; Raquel Amaro; Sara Mendes,,,dialects2011.txt
+1,2011,session,Organizers,,,,dialects2011.txt
+1,2011,talk,Organizing committee,Jeremy Jancsary (organizer); Friedrich Neubarth (organizer); Harald Trost (organizer),Organizers,,dialects2011.txt

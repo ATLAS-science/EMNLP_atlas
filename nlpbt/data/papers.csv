@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Modulated Fusion using Transformer for Linguistic-Acoustic Emotion Recognition,Jean-Benoit Delbrouck; Noé Tits; Stéphane Dupont,,,nlpbt2020.txt
+1,2020,paper,Multimodal Speech Recognition with Unstructured Audio Masking,Tejas Srinivasan; Ramon Sanabria; Florian Metze; Desmond Elliott,,,nlpbt2020.txt
+1,2020,paper,Building a Bridge: A Method for Image-Text Sarcasm Detection Without Pretraining on Image-Text Data,Xinyu Wang; Xiaowen Sun; Tan Yang; Hongbo Wang,,,nlpbt2020.txt
+1,2020,paper,A Benchmark for Structured Procedural Knowledge Extraction from Cooking Videos,Frank F. Xu; Lei Ji; Botian Shi; Junyi Du; Graham Neubig; Yonatan Bisk; Nan Duan,,,nlpbt2020.txt
+1,2020,paper,IESTAC: English-Italian Parallel Corpus for End-to-End Speech-to-Text Machine Translation,Giuseppe Della Corte; Sara Stymne,,,nlpbt2020.txt
+1,2020,paper,Unsupervised Keyword Extraction for Full-Sentence VQA,Kohei Uehara; Tatsuya Harada,,,nlpbt2020.txt
+1,2020,paper,MAST: Multimodal Abstractive Summarization with Trimodal Hierarchical Attention,Aman Khullar; Udit Arora,,,nlpbt2020.txt
+1,2020,paper,Towards End-to-End In-Image Neural Machine Translation,Elman Mansimov; Mitchell Stern; Mia Chen; Orhan Firat; Jakob Uszkoreit; Puneet Jain,,,nlpbt2020.txt
+1,2020,paper,Reasoning Over History: Context Aware Visual Dialog,Muhammad Shah; Shikib Mehri; Tejas Srinivasan,,,nlpbt2020.txt
+1,2020,session,Organizers,,,,nlpbt2020.txt
+1,2020,talk,Organizing committee,Giuseppe Castellucci (organizer); Simone Filice (organizer); Soujanya Poria (organizer); Erik Cambria (organizer); Lucia Specia (organizer),Organizers,,nlpbt2020.txt

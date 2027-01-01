@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Beyond Sally-Anne: Evaluating Theory of Mind in Large Language Models using Epistemic Schelling Points,Roberta Rocca; Sami Boukortt; Geoff Keeling; Winnie Street,,,lmplayschool2026.txt
+1,2026,paper,"Can Faithful CoT Improve Multi-turn LLM Agents? Effectiveness, Boundaries, and Paradoxes",Tianle Gu; Xinqi Yang; Yan Teng,,,lmplayschool2026.txt
+1,2026,paper,ProcessPrefBench: Evaluating Cross-Task Transfer of Individual Process Preferences from Naturalistic Human–AI Interaction,Yiwen Yang; Guanming Liu,,,lmplayschool2026.txt
+1,2026,paper,Role-Specific Strengths and Alignment in LLM Cross-Play and Self-Play,Kata Naszadi; Christof Monz,,,lmplayschool2026.txt
+1,2026,paper,InterviewArena: Estimating Uninformative Participants through Interactive Dialogue under Incomplete Information,Raika Koki; Karina Karasawa; Ryoki Kanayama; Yuki Suzumura; Haruto Fujita; Ryoma Obara; Yusuke Sakai; Hidetaka Kamigaito; Katsuhiko Hayashi; Shogo Matsuno,,,lmplayschool2026.txt
+1,2026,paper,Protocol Competence of Small Language Models in Interactive Language Game Environments,Suchir Salhan; Paula Buttery,,,lmplayschool2026.txt
+1,2026,paper,Pareto-Dominant Clarification: Post-Training Coding LLMs via PPO-Lagrangian Budget Constraints,Abhinav Rajput; Acey Vogelstein,,,lmplayschool2026.txt
+1,2026,paper,An Empirical Study on Improving an LLMs based Interviewer Against Human Interviewees,Rikuto Tsuchida; Ryo Hasegawa; Tetsuya Sonoda; Takehito Utsuro,,,lmplayschool2026.txt
+1,2026,paper,The LM Playschool Challenge 2026,Sherzod Hakimov; Dimitrije Ristic; Philipp Sadler; Davide Mazzaccara; Sabrina McCallum; Filippo Momentè; Maria Manina; Karl Osswald; Dieu-Thu Le; Oliver Lemon; Alexander Koller; Raffaella Bernardi; Raquel Fernández; Mario Giulianelli; Alessandro Suglia; David Schlangen,,,lmplayschool2026.txt
+1,2026,paper,Enhancing LLM Performance via LoRA SFT and DPO for the LM Playschool Challenge,Vasamsetti Nihal Tej; Velineni Harshavaishnav; Shreya Ghosh,,,lmplayschool2026.txt
+1,2026,paper,Adapting SCoRe to Single-Player Dialogue Games: Initial Experiments on PLAYPEN,Neda Foroutan; Valhari Meshram,,,lmplayschool2026.txt
+1,2026,paper,"First Make It Playable, Then Make It Good: Staged Interaction Learning for Small Dialogue-Game Agents",Syed Mahbubul Huq; Pranava Madhyastha,,,lmplayschool2026.txt
+1,2026,paper,Raising a Small Language Model: From Imitation to Curiosity-Driven Learning in Dialogue Games,Varad Srivastava,,,lmplayschool2026.txt
+1,2026,paper,Teaching or Sharpening? An Exploration of the Potential of DPO Post-Training for Dialogue Games,Marika Sarzotti; Simone Baratella,,,lmplayschool2026.txt
+1,2026,paper,"Acquire, Repair, Preserve: A Diagnosis-Guided Post-Training Recipe for Small-Model Dialogue Game Agents",Nan Li,,,lmplayschool2026.txt
+1,2026,session,Talks and panels,,,,lmplayschool2026.txt
+1,2026,invited,On Causal & Social World Models in Language Models,Michael Franke,Talks and panels,,lmplayschool2026.txt
+1,2026,invited,"Learning to Interact, Interacting to Learn",Abdellah Fourtassi,Talks and panels,,lmplayschool2026.txt
+1,2026,invited,Language Learning through Social and Embodied Experience,Joyce Chai,Talks and panels,,lmplayschool2026.txt
+1,2026,invited,Data Efficiency in Children and Language Models,Michael C. Frank,Talks and panels,,lmplayschool2026.txt
+1,2026,session,Organizers,,,,lmplayschool2026.txt
+1,2026,talk,Organizing committee,Alessandro Suglia (organizer); Mario Giulianelli (organizer); David Schlangen (organizer); Raffaella Bernardi (organizer); Raquel Fernández (organizer); Sherzod Hakimov (organizer); Sabrina McCallum (organizer); Davide Mazzaccara (organizer); Dieu-Thu Le (organizer); Oliver Lemon (organizer); Alexander Koller (organizer),Organizers,,lmplayschool2026.txt

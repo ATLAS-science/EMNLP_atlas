@@ -1,0 +1,10 @@
+# NILLI 2023, held with EMNLP 2023
+# source: https://aclanthology.org/volumes/2023.nilli-1/ (read 2027-01-01)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Invited talk | Yoav Artzi {Yoav Artzi Dblpdcxbaeij}
+@invited Invited talk | Alison Smith-Renner {Alison Smith-Renner Dblpcdaxeiec}
+@invited Invited talk | Linxi Fan {Linxi Fan Dblpbfexghhi}
+@invited Interacting with Code LLMs | Daniel Fried {Daniel Fried Dblpbbhxeiae}
+@session Organizers |
+@talk Organizing committee | Prasanna Parthasarathi {Prasanna Parthasarathi Dblpcbbxhfad} [organizer]; Chinnadhurai Sankar {Chinnadhurai Sankar Dblpbffxafjc} [organizer]; Khyathi Chandu {Khyathi Chandu Dblpbgcxjabh} [organizer]; Marc-Alexandre Côté {Marc-Alexandre Côté Dblpbbixjgdg} [organizer]

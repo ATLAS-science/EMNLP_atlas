@@ -1,0 +1,24 @@
+{
+ "year": 2004,
+ "source": "https://aclanthology.org/W04-3200.pdf",
+ "read": "2027-01-01",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Invited talk (joint with Senseval-3)",
+     "authors": [
+      "Kenneth W. Church {Kenneth Church Dblpcxkennethwardchurch}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcxkennethwardchurch": "c/KennethWardChurch"
+ }
+}

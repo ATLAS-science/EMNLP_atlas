@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Functions of Silences towards Information Flow in Spoken Conversation,Shammur Absar Chowdhury; Evgeny Stepanov; Morena Danieli; Giuseppe Riccardi,,,scnlp2017.txt
+1,2017,paper,Encoding Word Confusion Networks with Recurrent Neural Networks for Dialog State Tracking,Glorianna Jagfeld; Ngoc Thang Vu,,,scnlp2017.txt
+1,2017,paper,Analyzing Human and Machine Performance In Resolving Ambiguous Spoken Sentences,Hussein Ghaly; Michael Mandel,,,scnlp2017.txt
+1,2017,paper,Parsing transcripts of speech,Andrew Caines; Michael McCarthy; Paula Buttery,,,scnlp2017.txt
+1,2017,paper,Enriching ASR Lattices with POS Tags for Dependency Parsing,Moritz Stiefel; Ngoc Thang Vu,,,scnlp2017.txt
+1,2017,paper,End-to-End Information Extraction without Token-Level Supervision,Rasmus Berg Palm; Dirk Hovy; Florian Laws; Ole Winther,,,scnlp2017.txt
+1,2017,paper,Spoken Term Discovery for Language Documentation using Translations,Antonios Anastasopoulos; Sameer Bansal; David Chiang; Sharon Goldwater; Adam Lopez,,,scnlp2017.txt
+1,2017,paper,Amharic-English Speech Translation in Tourism Domain,Michael Melese; Laurent Besacier; Million Meshesha,,,scnlp2017.txt
+1,2017,paper,Speech- and Text-driven Features for Automated Scoring of English Speaking Tasks,Anastassia Loukina; Nitin Madnani; Aoife Cahill,,,scnlp2017.txt
+1,2017,paper,Improving coreference resolution with automatically predicted prosodic information,Ina Roesiger; Sabrina Stehwien; Arndt Riester; Ngoc Thang Vu,,,scnlp2017.txt
+1,2017,session,Organizers,,,,scnlp2017.txt
+1,2017,talk,Organizing committee,Nicholas Ruiz (organizer); Srinivas Bangalore (organizer),Organizers,,scnlp2017.txt

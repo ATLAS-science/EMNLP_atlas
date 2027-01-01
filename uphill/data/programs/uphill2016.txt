@@ -1,0 +1,17 @@
+# Uphill Battles 2016, held with EMNLP 2016
+# source: https://aclanthology.org/volumes/W16-60/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+An Analysis of Prerequisite Skills for Reading Comprehension | Saku Sugawara {Saku Sugawara Dblpbjfxibfi}; Akiko Aizawa {Akiko Aizawa Dblpgdxbgaa}
+Bridging the gap between computable and expressive event representations in Social Media | Darina Benikova {Darina Benikova Dblpbegxeaag}; Torsten Zesch {Torsten Zesch Dblpdjxeaec}
+Statistical Script Learning with Recurrent Neural Networks | Karl Pichotta {Karl Pichotta Dblpbbixeedi}; Raymond Mooney {Raymond Mooney Dblpmxraymondjmooney}
+Moving away from semantic overfitting in disambiguation datasets | Marten Postma {Marten Postma Dblpbcxhgef}; Filip Ilievski {Filip Ilievski Dblpbghxehha}; Piek Vossen {Piek Vossen Dblpvxpietvossen}; Marieke van Erp {Marieke van Erp Dblpibxfidc}
+Unsupervised Event Coreference for Abstract Words | Dheeraj Rajagopal {Dheeraj Rajagopal Dblpbchxabjd}; Eduard Hovy {Eduard Hovy Dblpehxcefe}; Teruko Mitamura {Teruko Mitamura Dblpjaxhif}
+Towards Broad-coverage Meaning Representation: The Case of Comparison Structures | Omid Bakhshandeh {Omid Bakhshandeh Dblpbgjxdcfi}; James Allen {James Allen Dblpaxjfallen}
+DialPort: A General Framework for Aggregating Dialog Systems | Tiancheng Zhao {Tiancheng Zhao Dblpbhhxihhe}; Kyusong Lee {Kyusong Lee Dblpeexjhha}; Maxine Eskenazi {Maxine Eskenazi Dblpiixcaab}
+C2D2E2: Using Call Centers to Motivate the Use of Dialog and Diarization in Entity Extraction | Ken Church {Ken Church Dblpcxkennethwardchurch}; Weizhong Zhu {Weizhong Zhu Dblpehxccdb}; Jason Pelecanos {Jason Pelecanos Dblpchexdaag}
+Visualizing the Content of a Children’s Story in a Virtual World: Lessons Learned | Quynh Ngoc Thi Do {Quynh Ngoc Thi Do Dblpbfcxgbif}; Steven Bethard {Steven Bethard Dblpfcxfceg}; Marie-Francine Moens {Marie-Francine Moens Dblpmxmariefrancinemoens}
+Stylistic Transfer in Natural Language Generation Systems Using Recurrent Neural Networks | Jad Kabbara {Jad Kabbara Dblpbeixjjed}; Jackie Chi Kit Cheung {Jackie Chi Kit Cheung Dblpaaxjabc}
+Using Language Groundings for Context-Sensitive Text Prediction | Timothy Lewis {Timothy Lewis Dblpbccxgcei}; Cynthia Matuszek {Cynthia Matuszek Dblpcbxdbbd}; Amy Hurst {Amy Hurst Dblpiexdcge}; Matthew Taylor {Matthew Taylor Dblpbdxhafg}
+Towards a continuous modeling of natural language domains | Sebastian Ruder {Sebastian Ruder Dblpbigxhagg}; Parsa Ghaffari {Parsa Ghaffari Dblpbiaxhcbb}; John G. Breslin {John G. Breslin Dblpjfxgggb}
+@session Organizers |
+@talk Organizing committee | Annie Louis {Annie Louis Dblpjixehaj} [organizer]; Michael Roth [organizer]; Bonnie Webber {Bonnie Webber Dblpjfxehdd} [organizer]; Michael White {Michael White Dblphgxghgdyb} [organizer]; Luke Zettlemoyer {Luke Zettlemoyer Dblpcbxghjd} [organizer]

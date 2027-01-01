@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Named Entity Recognition as Structured Span Prediction,Urchade Zaratiana; Nadi Tomeh; Pierre Holat; Thierry Charnois,,,umios2022.txt
+1,2022,paper,Global Span Selection for Named Entity Recognition,Urchade Zaratiana; Niama Elkhbir; Pierre Holat; Nadi Tomeh; Thierry Charnois,,,umios2022.txt
+1,2022,paper,Visual Grounding of Inter-lingual Word-Embeddings,Wafaa Mohammed; Hassan Shahmohammadi; Hendrik P. A. Lensch; R. Harald Baayen,,,umios2022.txt
+1,2022,paper,A Subspace-Based Analysis of Structured and Unstructured Representations in Image-Text Retrieval,Erica K. Shimomoto; Edison Marrese-Taylor; Hiroya Takamura; Ichiro Kobayashi; Yusuke Miyao,,,umios2022.txt
+1,2022,paper,Discourse Relation Embeddings: Representing the Relations between Discourse Segments in Social Media,Youngseo Son; Vasudha Varadarajan; H. Andrew Schwartz,,,umios2022.txt
+1,2022,paper,Understanding Cross-modal Interactions in V&L Models that Generate Scene Descriptions,Michele Cafagna; Kees van Deemter; Albert Gatt,,,umios2022.txt
+1,2022,paper,DeepParliament: A Legal domain Benchmark & Dataset for Parliament Bills Prediction,Ankit Pal,,,umios2022.txt
+1,2022,paper,Punctuation and case restoration in code mixed Indian languages,Subhashree Tripathy; Ashis Samal,,,umios2022.txt
+1,2022,paper,Probing Script Knowledge from Pre-Trained Models,Zijia Jin; Xingyu Zhang; Mo Yu; Lifu Huang,,,umios2022.txt
+1,2022,session,Talks and panels,,,,umios2022.txt
+1,2022,invited,Learning Grounded Task Structures from Language and Vision,Joyce Chai,Talks and panels,,umios2022.txt
+1,2022,invited,Scaling Up Probabilistic Grammar Induction with Tensor Decomposition,Kewei Tu,Talks and panels,,umios2022.txt
+1,2022,invited,Towards a More General AI: From Big Data to Big Task from the Perspective of Multimodal Joint Parsing,Song-Chun Zhu,Talks and panels,,umios2022.txt
+1,2022,invited,Learning a Grammar Inducer from Videos,Songyang Zhang,Talks and panels,,umios2022.txt
+1,2022,invited,Constraint Mining and Constrained Decoding in NLP,Kai-Wei Chang,Talks and panels,,umios2022.txt
+1,2022,session,Organizers,,,,umios2022.txt
+1,2022,talk,Organizing committee,Wenjuan Han (organizer); Zilong Zheng (organizer); Zhouhan Lin (organizer); Lifeng Jin (organizer); Yikang Shen (organizer); Yoon Kim (organizer); Kewei Tu (organizer),Organizers,,umios2022.txt

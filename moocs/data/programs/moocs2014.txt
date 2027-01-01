@@ -1,0 +1,17 @@
+# MOOCs 2014, held with EMNLP 2014
+# source: https://aclanthology.org/volumes/W14-41/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Your click decides your fate: Inferring Information Processing and Attrition Behavior from MOOC Video Clickstream Interactions | Tanmay Sinha {Tanmay Sinha Dblpbeaxhdai}; Patrick Jermann {Patrick Jermann Dblpbdxbfeb}; Nan Li {Nan Li Dblpiexdhjfyda}; Pierre Dillenbourg {Pierre Dillenbourg Dblpadxeaeb}
+Identifying Student Leaders from MOOC Discussion Forums through Language Influence | Seungwhan Moon {Seungwhan Moon Dblpbcaxebdb}; Saloni Potdar {Saloni Potdar Dblpbjexdbfi}; Lara Martin
+Towards Identifying the Resolvability of Threads in MOOCs | Diyi Yang {Diyi Yang Dblphaxbbbef}; Miaomiao Wen {Miaomiao Wen Dblpdcxjcdc}; Carolyn Rose {Carolyn Rose Dblprxcarolynpensteinrose}
+Point-of-View Mining and Cognitive Presence in MOOCs: A (Computational) Linguistics Perspective | Noureddine Elouazizi {Noureddine Elouazizi Dblpbiaxadce}
+Shared Task on Prediction of Dropout Over Time in Massively Open Online Courses | Carolyn Rosé {Carolyn Rose Dblprxcarolynpensteinrose}; George Siemens {George Siemens Dblpfhxbaheh}
+Capturing “attrition intensifying” structural traits from didactic interaction sequences of MOOC learners | Tanmay Sinha {Tanmay Sinha Dblpbeaxhdai}; Nan Li {Nan Li Dblpiexdhjfyda}; Patrick Jermann {Patrick Jermann Dblpbdxbfeb}; Pierre Dillenbourg {Pierre Dillenbourg Dblpadxeaeb}
+A Process for Predicting MOOC Attrition | Mike Sharkey {Mike Sharkey Dblpfdxbaheh}; Robert Sanders {Robert Sanders Dblpagxbbadi}
+Predicting Attrition Along the Way: The UIUC Model | Bussaba Amnueypornsakul {Bussaba Amnueypornsakul Dblpbhexhdcj}; Suma Bhat {Suma Bhat Dblpggxjabd}; Phakpoom Chinprutthiwong {Phakpoom Chinprutthiwong Dblpbidxejca}
+Predicting MOOC Dropout over Weeks Using Machine Learning Methods | Marius Kloft {Marius Kloft Dblphdxccbh}; Felix Stiehler {Felix Stiehler Dblpcjaxaaed}; Zhilin Zheng {Zhilin Zheng Dblpbfaxfcda}; Niels Pinkwart {Niels Pinkwart Dblpchxcefc}
+@session Talks and panels |
+@invited Keynote: Data Archeology: A theory informed approach to analyzing data traces of social interaction in large scale learning environments | Alyssa Wise {Alyssa Wise Dblpfhxbagac}
+@invited Keynote Talk: Analytics: climbing up the ladder of behavior control | Patrick Jermann {Patrick Jermann Dblpbdxbfeb}
+@session Organizers |
+@talk Organizing committee | Carolyn Rose {Carolyn Rose Dblprxcarolynpensteinrose} [organizer]; George Siemens {George Siemens Dblpfhxbaheh} [organizer]

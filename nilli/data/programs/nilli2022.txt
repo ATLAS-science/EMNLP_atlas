@@ -1,0 +1,12 @@
+# NILLI 2022, held with EMNLP 2022
+# source: https://aclanthology.org/volumes/2022.nilli-1/ (read 2027-01-01)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Invited talk | Jakob Foerster {Jakob Foerster Dblpbhgxfajf}
+@invited Invited talk | Jacob Andreas {Jacob Andreas Dblpjhxibfe}
+@invited Invited talk | Karthik Narasimhan {Karthik Narasimhan Dblpbehxadcc}
+@invited Invited talk | Joyce Chai {Joyce Chai Dblpcxjoyceychai}
+@invited Invited talk | Mark Riedl {Mark Riedl Dblprxmarkoriedl}
+@invited Invited talk | Maja Rita Rudolph
+@session Organizers |
+@talk Organizing committee | Prasanna Parthasarathi {Prasanna Parthasarathi Dblpcbbxhfad} [organizer]; Marc-Alexandre Côté {Marc-Alexandre Côté Dblpbbixjgdg} [organizer]

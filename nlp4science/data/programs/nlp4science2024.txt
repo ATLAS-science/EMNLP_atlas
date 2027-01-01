@@ -1,0 +1,33 @@
+# NLP4Science 2024, held with EMNLP 2024
+# source: https://aclanthology.org/volumes/2024.nlp4science-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+TokenSHAP: Interpreting Large Language Models with Monte Carlo Shapley Value Estimation | Miriam Horovicz {Miriam Horovicz Dblpdidxajjf}; Roni Goldshmidt {Roni Goldshmidt Dblpdidxbifa}
+Prediction of CRISPR On-Target Effects via Deep Learning | Condy Bao {Condy Bao Dblpdiixddei}; Fuxiao Liu {Fuxiao Liu Dblpchgxagad}
+What an Elegant Bridge: Multilingual LLMs are Biased Similarly in Different Languages | Viktor Mihaylov {Viktor Mihaylov Dblpdidxadhi}; Aleksandar Shtedritski {Aleksandar Shtedritski Dblpciexjgbc}
+PsychoLex: Unveiling the Psychological Mind of Large Language Models | Mohammad Amin Abbasi {Mohammad Amin Abbasi Dblpdgfxedba}; Farnaz Sadat Mirnezami {Farnaz Sadat Mirnezami Dblpdifxiche}; Hassan Naderi {Hassan Naderi Dblpccxfccd}
+Two-Stage Graph-Augmented Summarization of Scientific Documents | Rezvaneh Rezapour {Rezvaneh Rezapour Dblpbgaxbggg}; Yubin Ge {Yubin Ge Dblpcbgxeeai}; Kanyao Han {Kanyao Han Dblpchcxhcbj}; Ray Jeong; Jana Diesner {Jana Diesner Dblpeaxdijc}
+GCD-TM: Graph-Driven Community Detection for Topic Modelling in Psychiatry Texts | Anusuya Krishnan {Anusuya Krishnan Dblpdfexiiij}; Isaias Mehari Ghebrehiwet {Isaias Mehari Ghebrehiwet Dblpdhexjhjg}
+SCITUNE: Aligning Large Language Models with Human-Curated Scientific Multimodal Instructions | Sameera Horawalavithana {Sameera Horawalavithana Dblpcafxdcbe}; Sai Munikoti {Sai Munikoti Dblpceixgbaj}; Ian Stewart {Ian Stewart Dblpaaxfdfc}; Henry Kvinge {Henry Kvinge Dblpccdxedfg}; Karl Pazdernik {Karl Pazdernik Dblpccbxjgea}
+RACER: An LLM-powered Methodology for Scalable Analysis of Semi-structured Mental Health Interviews | Satpreet Harcharan Singh {Satpreet Harcharan Singh Dblpcfgxjjdg}; Kevin Jiang {Kevin Jiang Dblpccixjddc}; Kanchan Bhasin {Kanchan Bhasin Dblpdghxjdba}; Ashutosh Sabharwal {Ashutosh Sabharwal Dblpefxcie}; Nidal Moukaddam {Nidal Moukaddam Dblpcfexfbfb}; Ankit Patel {Ankit Patel Dblpbgbxjjhf}
+Soft Measures for Extracting Causal Collective Intelligence | Maryam Berijanian {Maryam Berijanian Dblpdhjxghhb}; Spencer Dork {Spencer Dork Dblpdiixbade}; Kuldeep Singh {Kuldeep Singh Dblpibxefda}; Michael Riley Millikan {Michael Riley Millikan Dblpdiixaiid}; Ashlin Riggs {Ashlin Riggs Dblpdiixabad}; Aadarsh Swaminathan {Aadarsh Swaminathan Dblpdiixadjh}; Sarah L. Gibbs {Sarah L. Gibbs Dblpdiixaacj}; Scott E. Friedman {Scott E. Friedman Dblpfhxjjce}; Nathan Brugnone {Nathan Brugnone Dblpceexjfid}
+Hypothesis Generation with Large Language Models | Yangqiaoyu Zhou {Yangqiaoyu Zhou Dblpdaexdcfa}; Haokun Liu {Haokun Liu Dblpbgjxaega}; Tejes Srivastava {Tejes Srivastava Dblpddcxfjbh}; Hongyuan Mei {Hongyuan Mei Dblpbgexffhg}; Chenhao Tan {Chenhao Tan Dblpjfxidbe}
+Dreaming with ChatGPT: Unraveling the Challenges of LLMs Dream Generation | Harel Berger {Harel Berger Dblpcedxfjca}; Hadar King; Omer David {Omer David Dblpcihxbaid}
+LLMs and NLP for Generalized Learning in AI-Enhanced Educational Videos and Powering Curated Videos with Generative Intelligence | Naina Chaturvedi {Naina Chaturvedi Dblpdhbxgeih}
+The Moral Foundations Weibo Corpus | Renjie Cao {Renjie Cao Dblpceexchib}; Miaoyan Hu {Miaoyan Hu Dblpdjdxcjdc}; Jiahan Wei {Jiahan Wei Dblpdfbxdegc}; Baha Ihnaini {Baha Ihnaini Dblpdaaxbhig}
+Why So Serious: Humor and its Association with Treatment Measurements Process and Outcome | Matan Kenigsbuch; Natalie Shapira {Natalie Shapira Dblpcgxichj}
+Learning the Bitter Lesson: Empirical Evidence from 20 Years of CVPR Proceedings | Mojtaba Yousefi {Mojtaba Yousefi Dblpcegxdcgj}; Jack Collins {Jack Collins Dblpcccxdjbd}
+Personalized-ABA: Personalized Treatment Plan Generation for Applied Behavior Analysis using Natural Language Processing | Aman Kumar {Aman Kumar Dblphhxegjh}; Mareiko Au; Raj Semlawat; Malavica Sridhar; Hitesh Gurnani
+Exploring Scientific Hypothesis Generation with Mamba | Miaosen Chai {Miaosen Chai Dblpebaxfaef}; Emily Herron {Emily Herron Dblpchgxgded}; Erick Cervantes; Tirthankar Ghosal {Tirthankar Ghosal Dblpcbfxdfja}
+Benchmarking Automated Theorem Proving with Large Language Models | Vanessa Lama {Vanessa Lama Dblpddgxaajj}; Catherine Ma {Catherine Ma Dblpgjxbajba}; Tirthankar Ghosal {Tirthankar Ghosal Dblpcbfxdfja}
+The Grid: A semi-automated tool to support expert-driven modeling | Allegra A. Beal Cohen {Allegra A. Beal Cohen Dblpbjaxheif}; Maria Alexeeva {Maria Alexeeva Dblpcggxahfa}; Keith Alcock {Keith Alcock Dblpcecxhffh}; Mihai Surdeanu {Mihai Surdeanu Dblpbixdehj}
+Categorical Syllogisms Revisited: A Review of the Logical Reasoning Abilities of LLMs for Analyzing Categorical Syllogisms | Shi Zong {Shi Zong Dblpbhhxjbag}; Jimmy Lin {Jimmy Lin Dblpaaxhhdj}
+Individuation in Neural Models with and without Visual Grounding | Alexey Tikhonov {Alexey Tikhonov Dblpicxijhi}; Lisa Bylinina {Lisa Bylinina Dblpbbgxejhf}; Ivan P. Yamshchikov {Ivan P. Yamshchikov Dblpbhixjaje}
+CogErgLLM: Exploring Large Language Model Systems Design Perspective Using Cognitive Ergonomics | Azmine Toushik Wasi {Azmine Toushik Wasi Dblpdegxaeie}; Mst Rafia Islam {Mst Rafia Islam Dblpdhexgheh}
+@session Talks and panels |
+@invited Teaching Causal Reasoning to Transformers | Amit Sharma {Amit Sharma Dblphcxcfeayh}
+@invited Invited talk | Rita Z. Goldstein {Rita Z. Goldstein Dblpiaxfjbi}
+@invited Invited talk | Roger Levy {Roger Levy Dblpcdxja}
+@invited Invited talk | Hadas Raviv {Hadas Raviv Dblpbdcxhgad}
+@invited Invited talk | Nitay Calderon {Nitay Calderon Dblpdafxadhd}
+@session Organizers |
+@talk Organizing committee | Lotem Peled-Cohen {Lotem Peled-Cohen Dblpbjjxbige} [organizer]; Nitay Calderon {Nitay Calderon Dblpdafxadhd} [organizer]; Shir Lissak {Shir Lissak Dblpdhbxbagb} [organizer]; Roi Reichart {Roi Reichart Dblpjgxfecj} [organizer]

@@ -1,0 +1,44 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,90% F1 Score in Relation Triple Extraction: Is it Real?,Pratik Saini; Samiran Pal; Tapas Nayak; Indrajit Bhattacharya,,,genbench2023.txt
+1,2023,paper,GenCodeSearchNet: A Benchmark Test Suite for Evaluating Generalization in Programming Language Understanding,Andor Diera; Abdelhalim Dahou; Lukas Galke; Fabian Karl; Florian Sihler; Ansgar Scherp,,,genbench2023.txt
+1,2023,paper,Adapt and Decompose: Efficient Generalization of Text-to-SQL via Domain Adapted Least-To-Most Prompting,Aseem Arora; Shabbirhussain Bhaisaheb; Harshit Nigam; Manasi Patwardhan; Lovekesh Vig; Gautam Shroff,,,genbench2023.txt
+1,2023,paper,Evaluating Neural Language Models as Cognitive Models of Language Acquisition,Héctor Javier Vázquez Martínez; Annika Heuser; Charles Yang; Jordan Kodner,,,genbench2023.txt
+1,2023,paper,Robust Code Summarization,Debanjan Mondal; Abhilasha Lodha; Ankita Sahoo; Beena Kumari,,,genbench2023.txt
+1,2023,paper,Temporal Generalizability in Multimodal Misinformation Detection,Nataliya Stepanova; Björn Ross,,,genbench2023.txt
+1,2023,paper,Robust Generalization Strategies for Morpheme Glossing in an Endangered Language Documentation Context,Michael Ginn; Alexis Palmer,,,genbench2023.txt
+1,2023,paper,Walking a Tightrope – Evaluating Large Language Models in High-Risk Domains,Chia-Chien Hung; Wiem Ben Rim; Lindsay Frost; Lars Bruckner; Carolin Lawrence,,,genbench2023.txt
+1,2023,paper,Latent Feature-based Data Splits to Improve Generalisation Evaluation: A Hate Speech Detection Case Study,Maike Züfle; Verna Dankers; Ivan Titov,,,genbench2023.txt
+1,2023,paper,Syntax-Guided Transformers: Elevating Compositional Generalization and Grounding in Multimodal Environments,Danial Kamali; Parisa Kordjamshidi,,,genbench2023.txt
+1,2023,paper,mSCAN: A Dataset for Multilingual Compositional Generalisation Evaluation,Amélie Reymond; Shane Steinert-Threlkeld,,,genbench2023.txt
+1,2023,paper,Inductive Bias Is in the Eye of the Beholder,Michael Wilson; Robert Frank,,,genbench2023.txt
+1,2023,paper,Blackbird Language Matrices Tasks for Generalization,Paola Merlo; Chunyang Jiang; Giuseppe Samo; Vivi Nastase,,,genbench2023.txt
+1,2023,paper,In-Context Learning for Text Classification with Many Labels,Aristides Milios; Siva Reddy; Dzmitry Bahdanau,,,genbench2023.txt
+1,2023,paper,GQG: Generalized Quantifier Generalization - A Dataset for Evaluating Quantifier Semantics Understanding in Language Models,Leroy Zhifei Wang; Shane Steinert-Threlkeld,,,genbench2023.txt
+1,2023,paper,Cross-Lingual Data Augmentation For Thai Question-Answering,Parinthapat Pengpun; Can Udomcharoenchaikit; Weerayut Buaphet; Peerat Limkonchotiwat,,,genbench2023.txt
+1,2023,paper,On using distribution-based compositionality assessment to evaluate compositional generalisation in machine translation,Anssi Moisio; Mathias Creutz; Mikko Kurimo,,,genbench2023.txt
+1,2023,paper,Shifted PAUQ: Distribution shift in text-to-SQL,Oleg Somov; Elena Tutubalina,,,genbench2023.txt
+1,2023,session,Talks and panels,,,,genbench2023.txt
+1,2023,invited,Invited talk,Anna Rogers,Talks and panels,,genbench2023.txt
+1,2023,invited,Invited talk,Adina Williams,Talks and panels,,genbench2023.txt
+1,2023,invited,Invited talk,Tatsunori Hashimoto,Talks and panels,,genbench2023.txt
+1,2023,session,Organizers,,,,genbench2023.txt
+1,2023,talk,Organizing committee,Dieuwke Hupkes (organizer); Verna Dankers (organizer); Khuyagbaatar Batsuren (organizer); Koustuv Sinha (organizer); Amirhossein Kazemnejad (organizer); Christos Christodoulopoulos (organizer); Ryan Cotterell (organizer); Elia Bruni (organizer),Organizers,,genbench2023.txt
+2,2024,paper,Evaluating the fairness of task-adaptive pretraining on unlabeled test data before few-shot text classification,Kush Dubey,,,genbench2024.txt
+2,2024,paper,From Language to Pixels: Task Recognition and Task Learning in LLMs,Janek Falkenstein; Carolin M. Schuster; Alexander H. Berger; Georg Groh,,,genbench2024.txt
+2,2024,paper,The SlayQA benchmark of social reasoning: testing gender-inclusive generalization with neopronouns,Bastian Bunzeck; Sina Zarrieß,,,genbench2024.txt
+2,2024,paper,Automated test generation to evaluate tool-augmented LLMs as conversational AI agents,Samuel Arcadinho; David Oliveira Aparicio; Mariana S. C. Almeida,,,genbench2024.txt
+2,2024,paper,MMLU-SR: A Benchmark for Stress-Testing Reasoning Capability of Large Language Models,Wentian Wang; Sarthak Jain; Paul Kantor; Jacob Feldman; Lazaros Gallos; Hao Wang,,,genbench2024.txt
+2,2024,paper,MLissard: Multilingual Long and Simple Sequential Reasoning Benchmarks,Mirelle Candida Bueno; Roberto Lotufo; Rodrigo Frassetto Nogueira,,,genbench2024.txt
+2,2024,paper,MultiPragEval: Multilingual Pragmatic Evaluation of Large Language Models,Dojun Park; Jiwoo Lee; Seohyun Park; Hyeyun Jeong; Youngeun Koo; Soonha Hwang; Seonwoo Park; Sungeun Lee,,,genbench2024.txt
+2,2024,paper,Beyond the Numbers: Transparency in Relation Extraction Benchmark Creation and Leaderboards,Varvara Arzt; Allan Hanbury,,,genbench2024.txt
+2,2024,paper,"Is artificial intelligence still intelligence? LLMs generalize to novel adjective-noun pairs, but don’t mimic the full human distribution",Hayley Ross; Kathryn Davidson; Najoung Kim,,,genbench2024.txt
+2,2024,paper,"CHIE: Generative MRC Evaluation for in-context QA with Correctness, Helpfulness, Irrelevancy, and Extraneousness Aspects",Wannaphong Phatthiyaphaibun; Surapon Nonesung; Peerat Limkonchotiwat; Can Udomcharoenchaikit; Jitkapat Sawatphol; Ekapol Chuangsuwanich; Sarana Nutanong,,,genbench2024.txt
+2,2024,paper,Investigating the Generalizability of Pretrained Language Models across Multiple Dimensions: A Case Study of NLI and MRC,Ritam Dutt; Sagnik Ray Choudhury; Varun Venkat Rao; Carolyn Rose; V.G.Vinod Vydiswaran,,,genbench2024.txt
+2,2024,paper,"OmniDialog: A Multimodal Benchmark for Generalization Across Text, Visual, and Audio Modalities",Anton Razzhigaev; Maxim Kurkin; Elizaveta Goncharova; Irina Abdullaeva; Anastasia Lysenko; Alexander Panchenko; Andrey Kuznetsov; Denis Dimitrov,,,genbench2024.txt
+2,2024,paper,Towards a new Benchmark for Emotion Detection in NLP: A Unifying Framework of Recent Corpora,Anna Koufakou; Elijah Nieves; John Peller,,,genbench2024.txt
+2,2024,session,Talks and panels,,,,genbench2024.txt
+2,2024,invited,Invited talk,Pascale Fung,Talks and panels,,genbench2024.txt
+2,2024,invited,Invited talk,Najoung Kim,Talks and panels,,genbench2024.txt
+2,2024,invited,Invited talk,Sameer Singh,Talks and panels,,genbench2024.txt
+2,2024,session,Organizers,,,,genbench2024.txt
+2,2024,talk,Organizing committee,Dieuwke Hupkes (organizer); Verna Dankers (organizer); Khuyagbaatar Batsuren (organizer); Amirhossein Kazemnejad (organizer); Christos Christodoulopoulos (organizer); Mario Giulianelli (organizer); Ryan Cotterell (organizer),Organizers,,genbench2024.txt

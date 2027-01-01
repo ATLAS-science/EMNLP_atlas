@@ -1,0 +1,27 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: emnlp                      # short id, lower case; ids of papers start with it ("emnlp2025:004")
+short: EMNLP
+name: Conference on Empirical Methods in Natural Language Processing (EMNLP)
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/EMNLP_atlas
+site: https://atlas-science.github.io/EMNLP_atlas/
+intro: >-
+  Every circle is a person who took part in EMNLP (the Conference on Empirical Methods in Natural Language Processing), one of
+  the largest yearly conferences on computers and human language. "Empirical" means that a program learns from many
+  examples, and is then tested on texts it has never seen. For example, a program reads thousands of film reviews marked
+  "good" or "bad" and learns to tell by itself whether a new review praises the film.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at EMNLP.
+  The papers come from the ACL Anthology, the open library of papers on language and computers; dblp, the computer science
+  bibliography, gives every author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Missing: the sessions of the papers of 1996-2000, 2004, 2022 and 2025, and those of most papers of Findings; the speakers of the
+  invited talks of 2006 and 2009; the members of the panel of 2000; the names of the session chairs of every year except
+  2001, 2010-2014, 2016 and 2021.
+talks_note: >-
+  Invited talks, tutorials, panels and session chairs are shown with a label and counted apart from the papers; choose what
+  to see in the list “Show”.

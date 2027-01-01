@@ -1,0 +1,22 @@
+# EMNLP 1998
+# source: https://aclanthology.org/events/emnlp-1998/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2027-01-01)
+# the ids of the authors: https://dblp.org/db/conf/emnlp/ (dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+# front matter, left out: Front Matter
+# front matter, left out: Author Index
+# programme: https://aclanthology.org/W98-1500.pdf (read 2027-01-01)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 0 papers of the proceedings placed in their sessions, 1 talks only in the programme, 12 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+Dynamic Coreference-Based Summarization | Breck Baldwin {Breck Baldwin Dblpiexdcif}; Thomas S. Morton {Thomas S. Morton Dblpeaxbfhd}
+Multilingual Robust Anaphora Resolution | Ruslan Mitkov {Ruslan Mitkov Dblpeexdedf}; Lamia Belguith {Lamia Belguith Dblpfjxbgic}; Malgorzata Stys {Malgorzata Stys Dblpbecxhcgc}
+Aligning Clattses in Parallel Texts | Sotiris Boutsis {Sotiris Boutsis Dblpdexfdic}; Stelios Piperidis {Stelios Piperidis Dblpjfxcee}
+Automatic Insertion of Accents in French Text | Michel Simard {Michel Simard Dblpdfxefda}
+Valence Induction with a Head-Lexicalized PCFG | Glenn Carroll {Glenn Carroll Dblpiixbdbc}; Mats Rooth {Mats Rooth Dblpedxfhgc}
+Measures for Corpus Similarity and Homogeneity | Adam Kilgarriff {Adam Kilgarriff Dblpagxfddi}; Tony Rose {Tony Rose Dblpifxgddh}
+Word-Sense Distinguishability and Inter-Coder Agreement | Rebecca Bruce {Rebecca Bruce Dblpccxdihc}; Janyce Wiebe {Janyce Wiebe Dblpbgxeaab}
+Category Levels in Hierarchical Text Categorization | Stephen D’Alessio {Stephen D’Alessio Dblpccxfgif}; Keitha Murray {Keitha Murray Dblphixffja}; Robert Schiaffino {Robert Schiaffino Dblpccxecej}; Aaron Kershenbaum {Aaron Kershenbaum Dblpgdxgaah}
+An Empirical Approach to Text Categorization Based on Term Weight Learning | Fumiyo Fukumoto {Fumiyo Fukumoto Dblpfhxbdbi}; Yoshimi Suzuki {Yoshimi Suzuki Dblpadxijh}
+An Empirical Evaluation on Statistical Parsing of Japanese Sentences Using Lexical Association Statistics | Kiyoaki Shirai {Kiyoaki Shirai Dblpdfxgjfe}; Kentaro Inui {Kentaro Inui Dblpjaxddbf}; Takenobu Tokunaga {Takenobu Tokunaga Dblpdfxegbe}; Hozumi Tanaka {Hozumi Tanaka Dblpgixhaah}
+Japanese Dependency Structure Analysis based on Lexicalized Statistics | Masakazu Fujio {Masakazu Fujio Dblpbbxeeh}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+A Comparison of Criteria for Maximum Entropy/ Minimum Divergence Feature Selection | Adam Berger {Adam Berger Dblpajxddcc}; Harry Printz {Harry Printz Dblpbcxbjjh}
+@session Invited Talks | 
+@invited Statistical Translation: Where It Went | Kevin Knight {Kevin Knight Dblphhxbgba}

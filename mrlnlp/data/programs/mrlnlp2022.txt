@@ -1,0 +1,22 @@
+# MRL 2022, held with EMNLP 2022
+# source: https://aclanthology.org/volumes/2022.mrl-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Entity Retrieval from Multilingual Knowledge Graphs | Saher Esmeir {Saher Esmeir Dblpgexeabb}; Arthur Câmara {Arthur Câmara Dblpcefxbjca}; Edgar Meij {Edgar Meij Dblpfixcjcd}
+Few-Shot Cross-Lingual Learning for Event Detection | Luis Guzman Nateras {Luis Guzman Nateras Dblpceixibij}; Viet Lai {Viet Lai Dblpcfbxifeg}; Franck Dernoncourt {Franck Dernoncourt Dblpbdcxeaed}; Thien Nguyen {Thien Huu Nguyen Dblpbhxjeah}
+Zero-shot Cross-Lingual Counterfactual Detection via Automatic Extraction and Prediction of Clue Phrases | Asahi Ushio {Asahi Ushio Dblpcabxhdbg}; Danushka Bollegala {Danushka Bollegala Dblpbxdanushkabollegala}
+Zero-shot Cross-Language Transfer of Monolingual Entity Linking Models | Elliot Schumacher {Elliot Schumacher Dblpbhhxjdjd}; James Mayfield {James Mayfield Dblpfjxcgib}; Mark Dredze {Mark Dredze Dblpdbxfegi}
+Rule-Based Clause-Level Morphology for Multiple Languages | Tillmann Dönicke {Tillmann Dönicke Dblpciaxabdc}
+Comparative Analysis of Cross-lingual Contextualized Word Embeddings | Hossain Shaikh Saadi {Hossain Shaikh Saadi Dblpdcgxicdb}; Viktor Hangya {Viktor Hangya Dblpbfaxfdaf}; Tobias Eder {Tobias Eder Dblpccaxcacc}; Alexander Fraser {Alexander Fraser Dblpbefxidhh}
+How Language-Dependent is Emotion Detection? Evidence from Multilingual BERT | Luna De Bruyne {Luna De Bruyne Dblpccaxajab}; Pranaydeep Singh {Pranaydeep Singh Dblpccfxfegi}; Orphee De Clercq {Orphee De Clercq Dblpjgxibfg}; Els Lefever {Els Lefever Dblphaxeg}; Veronique Hoste {Veronique Hoste Dblphxveroniquehoste}
+MicroBERT: Effective Training of Low-resource Monolingual BERTs through Parameter Reduction and Multitask Learning | Luke Gessler {Luke Gessler Dblpcgdxgjja}; Amir Zeldes {Amir Zeldes Dblpdhxjjhc}
+Transformers on Multilingual Clause-Level Morphology | Emre Can Acikgoz {Emre Can Acikgoz Dblpddcxbfeg}; Tilek Chubakov {Tilek Chubakov Dblpddcxbhee}; Muge Kural {Muge Kural Dblpcefxefeh}; Gözde Şahin {Gozde Gul Sahin Dblpcbgxhbge}; Deniz Yuret {Deniz Yuret Dblpiexebga}
+Impact of Sequence Length and Copying on Clause-Level Inflection | Badr Jaidi; Utkarsh Saboo; Xihan Wu {Xihan Wu Dblpdehxcahb}; Garrett Nicolai {Garrett Nicolai Dblpfbxfegb}; Miikka Silfverberg {Miikka Silfverberg Dblpjjxghbk}
+Towards Improved Distantly Supervised Multilingual Named-Entity Recognition for Tweets | Ramy Eskander {Ramy Eskander Dblpbdgxjaif}; Shubhanshu Mishra {Shubhanshu Mishra Dblpbehxcfjj}; Sneha Mehta {Sneha Mehta Dblpcbfxdihd}; Sofia Samaniego {Sofia Samaniego Dblpdbdxjfja}; Aria Haghighi {Aria Haghighi Dblpbdxbhdj}
+Average Is Not Enough: Caveats of Multilingual Evaluation | Matúš Pikuliak {Matúš Pikuliak Dblpcbixgjfa}; Marian Simko {Marian Simko Dblpchxhecd}
+The MRL 2022 Shared Task on Multilingual Clause-level Morphology | Omer Goldman {Omer Goldman Dblpcajxjiie}; Francesco Tinner; Hila Gonen {Hila Gonen Dblpbghxfdbc}; Benjamin Muller {Benjamin Muller Dblpdaexdfha}; Victoria Basmov; Shadrack Kirimi; Lydia Nishimwe {Lydia Nishimwe Dblpdecxeiij}; Benoît Sagot {Benoît Sagot Dblpggxbabg}; Djamé Seddah {Djamé Seddah Dblpbjxbegh}; Reut Tsarfaty {Reut Tsarfaty Dblpcbxdhbg}; Duygu Ataman {Duygu Ataman Dblpbigxhcci}
+@session Talks and panels |
+@invited Invited talk | Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg}
+@invited Invited talk | Razvan Pascanu {Razvan Pascanu Dblpgfxidgi}
+@invited Invited talk | Evelina Fedorenko {Evelina Fedorenko Dblpdgxjcie}
+@session Organizers |
+@talk Organizing committee | Duygu Ataman {Duygu Ataman Dblpbigxhcci} [organizer]; Hila Gonen {Hila Gonen Dblpbghxfdbc} [organizer]; Sebastian Ruder {Sebastian Ruder Dblpbigxhagg} [organizer]; Orhan Firat {Orhan Firat Dblpbcaxcccf} [organizer]; Gözde Gül Sahin {Gozde Gul Sahin Dblpcbgxhbge} [organizer]; Jamshidbek Mirzakhalov {Jamshidbek Mirzakhalov Dblpcggxbdif} [organizer]

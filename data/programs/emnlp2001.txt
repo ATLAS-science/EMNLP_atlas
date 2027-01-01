@@ -1,0 +1,39 @@
+# EMNLP 2001
+# source: https://aclanthology.org/events/emnlp-2001/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2027-01-01)
+# the ids of the authors: https://dblp.org/db/conf/emnlp/ (dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# programme: https://www.cs.cornell.edu/home/llee/emnlp/program.html (read 2027-01-01)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 21 papers of the proceedings placed in their sessions, 3 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Invited Talks | 
+@invited Paucity Shmaucity -- What Can We Do With A Trillion Words? | Eric Brill {Eric Brill Dblpbixdghh}
+@session Panels | 
+@panel When Does EM Work? | Eugene Charniak {Eugene Charniak Dblpcxecharniak}; Kevin Knight {Kevin Knight Dblphhxbgba}; Ted Pedersen {Ted Pedersen Dblphbxhja}; Stefan Riezler {Stefan Riezler Dblpddxcgdb}
+@panel What Works and What Doesn't? Industrial Perspectives | Adam Berger {Adam Berger Dblpajxddcc}; David Evans {David Evans Dblpexdavidevans}; Joshua Goodman {Joshua Goodman Dblpgxjoshuagoodman}; Lynette Hirschman {Lynette Hirschman Dblpgjxfieg}
+@session Learning | Paola Velardi {P. Velardi Dblpbcxciah}
+Limitations of Co-Training for Natural Language Learning from Large Datasets | David Pierce {David Pierce Dblpaaxgigi}; Claire Cardie {Claire Cardie Dblpcxclairecardie}
+A Sequential Model for Multi-Class Classification | Yair Even-Zohar {Yair Even-Zohar Dblpebxfedb}; Dan Roth {Dan Roth Dblprxdanroth}
+Learning Within-Sentence Semantic Coherence | Elena Eneva {Elena Eneva Dblpbggxfchi}; Rose Hoberman {Rose Hoberman Dblpeexbehi}; Lucian Lita {Lucian Lita Dblpgaxgdjg}
+@session Machine Translation | Kenneth Church {Kenneth Church Dblpcxkennethwardchurch}
+Knowledge Sources for Word-Level Translation Models | Philipp Koehn {Philipp Koehn Dblpiexefdi}; Kevin Knight {Kevin Knight Dblphhxbgba}
+Improving Lexical Mapping Model of English-Korean Bitext Using Structural Features | Seonho Kim {Seonho Kim Dblpfixcgeb}; Juntae Yoon {Juntae Yoon Dblpdexbhaf}; Mansuk Song {Mansuk Song Dblpdaxfcfh}
+@session Text Categorization | Wessel Kraaij {Wessel Kraaij Dblpkxwesselkraaij}
+Stacking Classifiers for Anti-Spam Filtering of E-Mail | Georgios Sakkis {Georgios Sakkis Dblpidxdhdi}; Ion Androutsopoulos {Ion Androutsopoulos Dblpihxghcd}; Georgios Paliouras {Georgios Paliouras Dblpffxcadj}; Vangelis Karkaletsis {Vangelis Karkaletsis Dblphjxfifh}; Constantine D. Spyropoulos {Constantine D. Spyropoulos Dblphhxffab}; Panagiotis Stamatopoulos {Panagiotis Stamatopoulos Dblpecxgdfh}
+Feature Space Restructuring for SVMs with Application to Text Categorization | Hiroya Takamura {Hiroya Takamura Dblphfxdgbc}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+Using Bins to Empirically Estimate Term Weights for Text Categorization | Carl Sable {Carl Sable Dblpjdxdhfc}; Kenneth W. Church {Kenneth Church Dblpcxkennethwardchurch}
+@session Question Answering and Information Extraction | Roman Yangarber {Roman Yangarber Dblpfgxefic}
+Question Answering Using a Large Text Database: A Machine Learning Approach | Hwee Tou Ng {Hwee Tou Ng Dblpjhxdadh}; Jennifer Lai Pheng Kwan {Jennifer Lai Pheng Kwan Dblpaixgbeg}; Yiyuan Xia {Yiyuan Xia Dblpdgxgfjc}
+Information Extraction Using the Structured Language Model | Ciprian Chelba {Ciprian Chelba Dblpcbxcfac}; Milind Mahajan {Milind Mahajan Dblpaexffii}
+@session Lexical Acquisition and Text Segmentation | David Yarowsky {David Yarowsky Dblpcfxdiaf}
+Classifying the Semantic Relations in Noun Compounds via a Domain-Specific Lexical Hierarchy | Barbara Rosario {Barbara Rosario Dblpgjxcgib}; Marti Hearst {Marti Hearst Dblphxmartiahearst}
+The Unknown Word Problem: a Morphological Analysis of Japanese Using Maximum Entropy Aided by a Dictionary | Kiyotaka Uchimoto {Kiyotaka Uchimoto Dblpejxbggg}; Satoshi Sekine {Satoshi Sekine Dblpbaxbgd}; Hitoshi Isahara {Hitoshi Isahara Dblpaixdgcd}
+Is Knowledge-Free Induction of Multiword Unit Dictionary Headwords a Solved Problem? | Patrick Schone {Patrick Schone Dblpehxdfge}; Daniel Jurafsky {Dan Jurafsky Dblpdbxjif}
+Latent Semantic Analysis for Text Segmentation | Freddy Y. Y. Choi {Freddy Y. Y. Choi Dblpjhxjgb}; Peter Wiemer-Hastings {Peter Wiemer-Hastings Dblpiexfgcc}; Johanna Moore {Johanna D. Moore Dblpmxjohannadmoore}
+@session Applications | Marti Hearst {Marti Hearst Dblphxmartiahearst}
+Detecting Short Passages of Similar Text in Large Document Collections | Caroline Lyon {Caroline Lyon Dblpahxgceh}; James Malcolm {James Malcolm Dblpejxfdba}; Bob Dickerson {Bob Dickerson Dblpjdxehhg}
+Hybrid Text Mining for Finding Abbreviations and their Definitions | Youngja Park {Youngja Park Dblpgfxgeaa}; Roy J. Byrd {Roy J. Byrd Dblpecxegga}
+@session Spoken Language Output | Roni Rosenfeld {Ronald Rosenfeld Dblprxronaldrosenfeld}
+Automatic Corpus-based Tone Prediction using K-ToBI Representation | Jin-Seok Lee {Jin-Seok Lee Dblphaxedjg}; Byeongchang Kim {Byeongchang Kim Dblpdcxeabbyb}; Gary Geunbae Lee {Gary Lee Dblplxgglee}
+Probabilistic Context-Free Grammars for Syllabification and Grapheme-to-Phoneme Conversion | Karin Müller {Karin Müller Dblpfdxbbfi}
+@session POS Tagging and Corpus Analysis | Thorsten Brants {Thorsten Brants Dblpcjxbhgf}
+Comparing Data-Driven Learning Algorithms for PoS Tagging of Swedish | Beáta Megyesi {Beata Megyesi Dblpbhxdbfg}
+Impact of Quality and Quantity of Corpora on Stochastic Generation | Srinivas Bangalore {Srinivas Bangalore Dblpjexdfga}; John Chen {John Chen Dblphbxbijhyb}; Owen Rambow {Owen Rambow Dblpffxbdda}
+Corpus Variation and Parser Performance | Daniel Gildea {Daniel Gildea Dblpfbxiee}

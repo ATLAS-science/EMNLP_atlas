@@ -1,0 +1,18 @@
+# NewSum 2023, held with EMNLP 2023
+# source: https://aclanthology.org/volumes/2023.newsum-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Is ChatGPT a Good NLG Evaluator? A Preliminary Study | Jiaan Wang {Jiaan Wang Dblpcjgxcbbc}; Yunlong Liang {Yunlong Liang Dblpbhhxfbda}; Fandong Meng {Fandong Meng Dblpbbhxeafg}; Zengkui Sun {Zengkui Sun Dblpdfhxbdci}; Haoxiang Shi {Haoxiang Shi Dblpchixiaff}; Zhixu Li {Zhixu Li Dblpdixdjii}; Jinan Xu {Jinan Xu Dblpghxdbce}; Jianfeng Qu {Jianfeng Qu Dblpbcjxjebb}; Jie Zhou {Jie Zhou Dblpaaxfabcybg}
+Zero-Shot Cross-Lingual Summarization via Large Language Models | Jiaan Wang {Jiaan Wang Dblpcjgxcbbc}; Yunlong Liang {Yunlong Liang Dblpbhhxfbda}; Fandong Meng {Fandong Meng Dblpbbhxeafg}; Beiqi Zou {Beiqi Zou Dblpdbcxgfji}; Zhixu Li {Zhixu Li Dblpdixdjii}; Jianfeng Qu {Jianfeng Qu Dblpbcjxjebb}; Jie Zhou {Jie Zhou Dblpaaxfabcybg}
+SimCSum: Joint Learning of Simplification and Cross-lingual Summarization for Cross-lingual Science Journalism | Mehwish Fatima {Mehwish Fatima Dblpbhexcchj}; Tim Kolber {Tim Kolber Dblpdeexdaif}; Katja Markert {Katja Markert Dblphaxcehg}; Michael Strube {Michael Strube Dblpsxmichaelstrubeb}
+Extract, Select and Rewrite: A Modular Sentence Summarization Method | Shuo Guan {Shuo Guan Dblpcbaxdabh}; Vishakh Padmakumar {Vishakh Padmakumar Dblpcifxfbie}
+Summarization-based Data Augmentation for Document Classification | Yueguan Wang {Yueguan Wang Dblpddaxjcbb}; Naoki Yoshinaga {Naoki Yoshinaga Dblpgbxbaeyb}
+In-context Learning of Large Language Models for Controlled Dialogue Summarization: A Holistic Benchmark and Empirical Analysis | Yuting Tang {Yuting Tang Dblpcgaxaajj}; Ratish Puduppully {Ratish Puduppully Dblpbgfxahei}; Zhengyuan Liu {Zhengyuan Liu Dblpccjxjcdg}; Nancy Chen {Nancy Chen Dblpiexihgb}
+From Sparse to Dense: GPT-4 Summarization with Chain of Density Prompting | Griffin Adams {Griffin Adams Dblpcdaxifig}; Alex Fabbri {Alex Fabbri Dblpcadxifdj}; Faisal Ladhak {Faisal Ladhak Dblpbjexbcbe}; Eric Lehman {Eric Lehman Dblpccexbcgf}; Noémie Elhadad {Noémie Elhadad Dblpjcxgcab}
+Generating Extractive and Abstractive Summaries in Parallel from Scientific Articles Incorporating Citing Statements | Sudipta Singha Roy {Sudipta Singha Roy Dblpcgexdfjg}; Robert E. Mercer {Robert E. Mercer Dblpmxrobertemercer}
+Supervising the Centroid Baseline for Extractive Multi-Document Summarization | Simão Gonçalves {Simão Gonçalves Dblpdcbxbcaf}; Gonçalo Correia {Gonçalo Correia Dblpcebxjfia}; Diogo Pernes {Diogo Pernes Dblpbfhxajaf}; Afonso Mendes {Afonso Mendes Dblpbixdfgc}
+DebateKG – Automatic Policy Debate Case Creation with Semantic Knowledge Graphs | Allen Roush {Allen Roush Dblpchixhigb}; David Mezzetti
+Unsupervised Opinion Summarization Using Approximate Geodesics | Somnath Basu Roy Chowdhury {Somnath Basu Roy Chowdhury Dblpbjaxhfdf}; Nicholas Monath {Nicholas Monath Dblpbdbxedaj}; Kumar Dubey {Kumar Dubey Dblpbaxhhij}; Amr Ahmed {Amr Ahmed Dblpejxcjfb}; Snigdha Chaturvedi {Snigdha Chaturvedi Dblphhxihaa}
+Analyzing Multi-Sentence Aggregation in Abstractive Summarization via the Shapley Value | Jingyi He {Jingyi He Dblpjixbbag}; Meng Cao {Meng Cao Dblpghxiddyd}; Jackie Chi Kit Cheung {Jackie Chi Kit Cheung Dblpaaxjabc}
+Improving Multi-Stage Long Document Summarization with Enhanced Coarse Summarizer | Jinhyeong Lim {Jinhyeong Lim Dblpeafxdgge}; Hyun-Je Song {Hyun-Je Song Dblpdfxefji}
+@session Organizers |
+@talk Organizing committee | Yue Dong [organizer]; Wen Xiao {Wen Xiao Dblphbxccai} [organizer]; Lu Wang [organizer]; Fei Liu [organizer]; Giuseppe Carenini {Giuseppe Carenini Dblpdaxdjje} [organizer]

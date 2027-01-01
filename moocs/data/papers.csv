@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,Your click decides your fate: Inferring Information Processing and Attrition Behavior from MOOC Video Clickstream Interactions,Tanmay Sinha; Patrick Jermann; Nan Li; Pierre Dillenbourg,,,moocs2014.txt
+1,2014,paper,Identifying Student Leaders from MOOC Discussion Forums through Language Influence,Seungwhan Moon; Saloni Potdar; Lara Martin,,,moocs2014.txt
+1,2014,paper,Towards Identifying the Resolvability of Threads in MOOCs,Diyi Yang; Miaomiao Wen; Carolyn Rose,,,moocs2014.txt
+1,2014,paper,Point-of-View Mining and Cognitive Presence in MOOCs: A (Computational) Linguistics Perspective,Noureddine Elouazizi,,,moocs2014.txt
+1,2014,paper,Shared Task on Prediction of Dropout Over Time in Massively Open Online Courses,Carolyn Rose; George Siemens,,,moocs2014.txt
+1,2014,paper,Capturing “attrition intensifying” structural traits from didactic interaction sequences of MOOC learners,Tanmay Sinha; Nan Li; Patrick Jermann; Pierre Dillenbourg,,,moocs2014.txt
+1,2014,paper,A Process for Predicting MOOC Attrition,Mike Sharkey; Robert Sanders,,,moocs2014.txt
+1,2014,paper,Predicting Attrition Along the Way: The UIUC Model,Bussaba Amnueypornsakul; Suma Bhat; Phakpoom Chinprutthiwong,,,moocs2014.txt
+1,2014,paper,Predicting MOOC Dropout over Weeks Using Machine Learning Methods,Marius Kloft; Felix Stiehler; Zhilin Zheng; Niels Pinkwart,,,moocs2014.txt
+1,2014,session,Talks and panels,,,,moocs2014.txt
+1,2014,invited,Keynote: Data Archeology: A theory informed approach to analyzing data traces of social interaction in large scale learning environments,Alyssa Wise,Talks and panels,,moocs2014.txt
+1,2014,invited,Keynote Talk: Analytics: climbing up the ladder of behavior control,Patrick Jermann,Talks and panels,,moocs2014.txt
+1,2014,session,Organizers,,,,moocs2014.txt
+1,2014,talk,Organizing committee,Carolyn Rose (organizer); George Siemens (organizer),Organizers,,moocs2014.txt

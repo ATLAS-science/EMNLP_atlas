@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Towards Linguistically Generalizable NLP Systems: A Workshop and Shared Task,Allyson Ettinger; Sudha Rao; Hal Daumé III; Emily M. Bender,,,blgnlp2017.txt
+1,2017,paper,Analysing Errors of Open Information Extraction Systems,Rudolf Schneider; Tom Oberhauser; Tobias Klatt; Felix A. Gers; Alexander Löser,,,blgnlp2017.txt
+1,2017,paper,Massively Multilingual Neural Grapheme-to-Phoneme Conversion,Ben Peters; Jon Dehdari; Josef van Genabith,,,blgnlp2017.txt
+1,2017,paper,BIBI System Description: Building with CNNs and Breaking with Deep Reinforcement Learning,Yitong Li; Trevor Cohn; Timothy Baldwin,,,blgnlp2017.txt
+1,2017,paper,"Breaking NLP: Using Morphosyntax, Semantics, Pragmatics and World Knowledge to Fool Sentiment Analysis Systems",Taylor Mahler; Willy Cheung; Micha Elsner; David King; Marie-Catherine de Marneffe; Cory Shain; Symon Stevens-Guille; Michael White,,,blgnlp2017.txt
+1,2017,paper,An Adaptable Lexical Simplification Architecture for Major Ibero-Romance Languages,Daniel Ferrés; Horacio Saggion; Xavier Gómez Guinovart,,,blgnlp2017.txt
+1,2017,paper,Cross-genre Document Retrieval: Matching between Conversational and Formal Writings,Tomasz Jurczyk; Jinho D. Choi,,,blgnlp2017.txt
+1,2017,paper,ACTSA: Annotated Corpus for Telugu Sentiment Analysis,Sandeep Sricharan Mukku; Radhika Mamidi,,,blgnlp2017.txt
+1,2017,paper,Strawman: An Ensemble of Deep Bag-of-Ngrams for Sentiment Analysis,Kyunghyun Cho,,,blgnlp2017.txt
+1,2017,paper,Breaking Sentiment Analysis of Movie Reviews,Ieva Staliūnaitė; Ben Bonfil,,,blgnlp2017.txt
+1,2017,session,Organizers,,,,blgnlp2017.txt
+1,2017,talk,Organizing committee,Emily M. Bender (organizer); Hal Daumé III (organizer); Allyson Ettinger (organizer); Sudha Rao (organizer),Organizers,,blgnlp2017.txt

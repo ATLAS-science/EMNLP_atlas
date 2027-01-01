@@ -1,0 +1,458 @@
+{
+ "year": 2006,
+ "source": "https://aclanthology.org/W06-1600.pdf",
+ "read": "2027-01-01",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Computational Semantics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Unsupervised Discovery of a Statistical Verb Lexicon",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Empirical Approach to the Interpretation of Superlatives",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Paraphrase Recognition via Dissimilarity Significance Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Detecting Parser Errors Using Web-based Semantic Filters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributional measures of concept-distance: A task-oriented evaluation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "MT",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SPMT: Statistical Machine Translation with Syntactified Target Language Phrases",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Phrasetable Smoothing for Statistical Machine Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The impact of parse quality on syntactically-informed statistical machine translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Statistical Machine Reordering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Re-evaluating Machine Translation Results with Paraphrase Support",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Discourse",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exploiting Discourse Structure for Spoken Dialogue Performance Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Information Status of Discourse Entities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic classification of citation function",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parsing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Is it Really that Difficult to Parse German?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Domain Adaptation with Structural Correspondence Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incremental Integer Linear Programming for Non-projective Dependency Parsing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computational Semantics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Semantic Role Labeling of NomBank: A Maximum Entropy Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Identification of Event Mentions and their Semantic Class",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parsing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Extremely Lexicalized Models for Accurate and Fast HPSG Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multilingual Deep Lexical Acquisition for HPSGs via Supertagging",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Long Posters: Discourse, Dialogue, MT, Computational Semantics, Parsing (4:00–6:30)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Lexical Reference: a Semantic Matching Subtask",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semantic Role Labeling via Instance-Based Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inducing Temporal Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Weakly Supervised Learning Approach for Spoken Language Understanding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Humor: Prosody Analysis and Automatic Recognition for F*R*I*E*N*D*S*",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Language Modeling for N-best List Re-ranking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Search for Inversion Transduction Grammar",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Discriminative Model for Tree-to-Tree Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling Impression in Probabilistic Transliteration into Chinese",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Named Entity Transliteration Using Temporal and Phonetic Correlation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Capturing Out-of-Vocabulary Words in Arabic Text",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using linguistically motivated features for paragraph boundary identification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BESTCUT: A Graph Algorithm for Coreference Resolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Construction of Predicate-argument Structure Patterns for Biomedical Information Extraction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Protein folding and chart parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Phrasal Categories",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Priming Effects in Combinatory Categorial Grammar",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Better Informed Training of Latent Syntactic Features",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sentiment",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Get out the vote: Determining support or opposition from Congressional floor-debate transcripts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Partially Supervised Coreference Resolution for Opinion Summarization through Structured Rule Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sentiment Retrieval using Generative Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fully Automatic Lexicon Expansion for Domain-oriented Sentiment Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Skip-Chain Conditional Random Field for Ranking Meeting Utterances by Importance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Language Modeling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Style & Topic Language Model Adaptation Using HMM-LDA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Text data acquisition for domain-specific language models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Corrective Models for Speech Recognition of Inflected Languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lexicon Acquisition for Dialectal Arabic Using Transductive Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Arabic OCR Error Correction Using Character Segment Correction, Language Modeling, and Shallow Morphology",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Posters: Sentiment, WSD, Machine Learning Models and Methods, Term and Entity Extraction",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Partially Supervised Sense Disambiguation by Learning Sense Number from Tagged and Untagged Corpora",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatically Assessing Review Helpfulness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Joint Extraction of Entities and Relations for Opinion Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Feature Subsumption for Opinion Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Relevance Feedback Models for Recommendation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Random Indexing using Statistical Weight Functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Hybrid Markov/Semi-Markov Conditional Random Field for Sequence Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Boosting Unsupervised Relation Extraction by Using NER",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Short Text Authorship Attribution via Sequence Kernels, Markov Chains and Author Unmasking: An Investigation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Entity Annotation based on Inverse Index Operations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Information Extraction Approach Using Graph Mutual Reinforcement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Empirical Study on the Performance Stability of Named Entity Recognition Model across Domains",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Generation, Summarization, and Lexical Semantics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Statistical Ranking in Tactical Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sentence ordering with manifold-based classification in multi-document summarization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quality Assessment of Large Scale Knowledge Resources",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graph-based Word Clustering using a Web Search Engine",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning Models and Methods",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Context-Dependent Term Relations for Information Retrieval",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Loss Minimization in Parse Reranking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Relation Disambiguation with Order Identification Capabilities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Competitive generative models with structure learning for NLP classification tasks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Word Senses",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Two graph-based algorithms for state-of-the-art WSD",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Broad-Coverage Sense Disambiguation and Information Extraction with a Supersense Sequence Tagger",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning Models and Methods",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Field Compatibilities to Extract Database Records from Unstructured Text",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discriminative Methods for Transliteration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Solving the Problem of Cascading Errors: Approximate Bayesian Inference for Linguistic Annotation Pipelines",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}

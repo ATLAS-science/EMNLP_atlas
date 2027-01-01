@@ -1,0 +1,33 @@
+# EMNLP 1997
+# source: https://aclanthology.org/events/emnlp-1997/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2027-01-01)
+# the ids of the authors: https://dblp.org/db/conf/emnlp/ (dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+# front matter, left out: Front Matter
+# programme: https://aclanthology.org/W97-0300.pdf (read 2027-01-01)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 0 papers of the proceedings placed in their sessions, 2 talks only in the programme, 23 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+A Linear Observed Time Statistical Parser Based on Maximum Entropy Models | Adwait Ratnaparkhi {Adwait Ratnaparkhi Dblpcaxgfhh}
+Global Thresholding and Multiple-Pass Parsing | Joshua Goodman {Joshua Goodman Dblpgxjoshuagoodman}
+An Efficient Distribution of Labor in a Two Stage Robust Interpretation Process | Carolyn Penstein Rose {Carolyn Rose Dblprxcarolynpensteinrose}; Alon Lavie {Alon Lavie Dblpgexcdgj}
+Text Segmentation Using Exponential Models | Doug Beeferman {Doug Beeferman Dblpfhxfgbh}; Adam Berger {Adam Berger Dblpajxddcc}; John Lafferty {John Lafferty Dblpegxgicd}
+Detecting Subject Boundaries Within Text: A Language Independent Statistical Approach | Korin Richmond {Korin Richmond Dblphjxbagc}; Andrew Smith {Andrew Smith Dblpihxbghg}; Einat Amitay {Einat Amitay Dblpaxeamitay}
+Mistake-Driven Learning in Text Categorization | Ido Dagan {Ido Dagan Dblpjfxcie}; Yael Karov {Yael Karov Dblpddxcdhf}; Dan Roth {Dan Roth Dblprxdanroth}
+Tagging Grammatical Functions | Thorsten Brants {Thorsten Brants Dblpcjxbhgf}; Wojciech Skut {Wojciech Skut Dblphexebba}; Brigitte Krenn {Brigitte Krenn Dblpfdxbaj}
+On aligning trees | Jo Calder {Jo Calder Dblpejxbjfj}
+Aggregate and mixed-order Markov models for statistical language processing | Lawrence Saul {Lawrence Saul Dblpggxggbb}; Fernando Pereira {Fernando Pereira Dblppxfernandocnpereira}
+Assigning Grammatical Relations with a Back-off Model | Erika F. de Lima {Erika F. de Lima Dblpdexcfjc}
+Automatic Discovery of Non-Compositional Compounds in Parallel Data | I. Dan Melamed {I. Dan Melamed Dblpbgxdf}
+Learning to Tag Multilingual Texts Through Observation | Scott W. Bennett {Scott W. Bennett Dblphexbieh}; Chinatsu Aone {Chinatsu Aone Dblphgxfjff}
+A Corpus-Based Approach for Building Semantic Lexicons | Ellen Riloff {Ellen Riloff Dblprxeriloff}; Jessica Shepherd {Jessica Shepherd Dblpjjxfe}
+Inducing Terminology for Lexical Acquisition | Roberto Basili {Roberto Basili Dblphjxcaaa}; Gianluca De Rossi {Gianluca De Rossi Dblpcbdxegij}; Maria Teresa Pazienza {M.T. Pazienza Dblpjixcahg}
+Name Searching and Information Retrieval | Paul Thompson {Paul Thompson Dblpibxefac}; Christopher C. Dozier {Christopher C. Dozier Dblpffxedd}
+Lexicon Effects on Chinese Information Retrieval | K.L. Kwok {K.L. Kwok Dblpkxkuilamkwok}
+Attaching Multiple Prepositional Phrases: Backed-off Estimation Generalized | Paola Merlo {Paola Merlo Dblpjexcjah}
+Learning Methods for Combining Linguistic Indicators to Classify Verbs | Eric V. Siegel {Eric V. Siegel Dblpdixfbfa}
+Probabilistic Coreference in Information Extraction | Andrew Kehler {Andrew Kehler Dblpgbxgige}
+An Empirical Approach to Temporal Reference Resolution | Janyce Wiebe {Janyce Wiebe Dblpbgxeaab}; Tom O’Hara {Tom O’Hara Dblpcdxgfeb}; Kenneth McKeever {Kenneth McKeever Dblpbgxbeja}; Thorsten Ohrstrom-Sandgren {Thorsten Ohrstrom-Sandgren Dblpjjxcjah}
+Word Sense Disambiguation Based on Structured Semantic Space | Donghong Ji {Donghong Ji Dblpedxec}; Changning Huang {Changning Huang Dblpfdxeaib}
+Distinguishing Word Senses in Untagged Text | Ted Pedersen {Ted Pedersen Dblphbxhja}; Rebecca Bruce {Rebecca Bruce Dblpccxdihc}
+Exemplar-Based Word Sense Disambiguation” Some Recent Improvements | Hwee Tou Ng {Hwee Tou Ng Dblpjhxdadh}
+@session Invited Talks | 
+@invited Machine Learning and Extracting Information from the Web | Tom Mitchell {Tom Mitchell Dblpibxbega}
+@invited The Lycos System: Practical Information Retrieval | Michael Mauldin {Michael L. Mauldin Dblpcdxbbgf}

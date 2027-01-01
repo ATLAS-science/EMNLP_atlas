@@ -1,0 +1,54 @@
+{
+ "year": 1999,
+ "source": "https://aclanthology.org/W99-0600.pdf",
+ "read": "2027-01-01",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "What's Happened Since the First SIGDAT Meeting?",
+     "authors": [
+      "Kenneth W. Church {Kenneth Church Dblpcxkennethwardchurch}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Why Doesn't Natural Language Come Naturally?",
+     "authors": [
+      "Richard Schwartz {Richard Schwartz Dblpfhxbgfi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "The Future of Language Technologies: Research, Development and Marketing",
+     "authors": [
+      "Kenneth W. Church {Kenneth Church Dblpcxkennethwardchurch}",
+      "Pierre Isabelle {Pierre Isabelle Dblphdxeach}",
+      "Roberto Pieraccini {Roberto Pieraccini Dblphaxbchg}",
+      "John Rausch {John Rausch Dblpcbdxeecg}",
+      "Keh-Yih Su {Keh-Yih Su Dblpbcxji}",
+      "Raphael Wong"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbcxji": "12/98",
+  "Dblpcbdxeecg": "213/4426",
+  "Dblpcxkennethwardchurch": "c/KennethWardChurch",
+  "Dblpfhxbgfi": "57/1658",
+  "Dblphaxbchg": "70/1276",
+  "Dblphdxeach": "73/4027"
+ }
+}

@@ -1,0 +1,31 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,TokenSHAP: Interpreting Large Language Models with Monte Carlo Shapley Value Estimation,Miriam Horovicz; Roni Goldshmidt,,,nlp4science2024.txt
+1,2024,paper,Prediction of CRISPR On-Target Effects via Deep Learning,Condy Bao; Fuxiao Liu,,,nlp4science2024.txt
+1,2024,paper,What an Elegant Bridge: Multilingual LLMs are Biased Similarly in Different Languages,Viktor Mihaylov; Aleksandar Shtedritski,,,nlp4science2024.txt
+1,2024,paper,PsychoLex: Unveiling the Psychological Mind of Large Language Models,Mohammad Amin Abbasi; Farnaz Sadat Mirnezami; Hassan Naderi,,,nlp4science2024.txt
+1,2024,paper,Two-Stage Graph-Augmented Summarization of Scientific Documents,Rezvaneh Rezapour; Yubin Ge; Kanyao Han; Ray Jeong; Jana Diesner,,,nlp4science2024.txt
+1,2024,paper,GCD-TM: Graph-Driven Community Detection for Topic Modelling in Psychiatry Texts,Anusuya Krishnan; Isaias Mehari Ghebrehiwet,,,nlp4science2024.txt
+1,2024,paper,SCITUNE: Aligning Large Language Models with Human-Curated Scientific Multimodal Instructions,Sameera Horawalavithana; Sai Munikoti; Ian Stewart; Henry Kvinge; Karl Pazdernik,,,nlp4science2024.txt
+1,2024,paper,RACER: An LLM-powered Methodology for Scalable Analysis of Semi-structured Mental Health Interviews,Satpreet Harcharan Singh; Kevin Jiang; Kanchan Bhasin; Ashutosh Sabharwal; Nidal Moukaddam; Ankit Patel,,,nlp4science2024.txt
+1,2024,paper,Soft Measures for Extracting Causal Collective Intelligence,Maryam Berijanian; Spencer Dork; Kuldeep Singh; Michael Riley Millikan; Ashlin Riggs; Aadarsh Swaminathan; Sarah L. Gibbs; Scott E. Friedman; Nathan Brugnone,,,nlp4science2024.txt
+1,2024,paper,Hypothesis Generation with Large Language Models,Yangqiaoyu Zhou; Haokun Liu; Tejes Srivastava; Hongyuan Mei; Chenhao Tan,,,nlp4science2024.txt
+1,2024,paper,Dreaming with ChatGPT: Unraveling the Challenges of LLMs Dream Generation,Harel Berger; Hadar King; Omer David,,,nlp4science2024.txt
+1,2024,paper,LLMs and NLP for Generalized Learning in AI-Enhanced Educational Videos and Powering Curated Videos with Generative Intelligence,Naina Chaturvedi,,,nlp4science2024.txt
+1,2024,paper,The Moral Foundations Weibo Corpus,Renjie Cao; Miaoyan Hu; Jiahan Wei; Baha Ihnaini,,,nlp4science2024.txt
+1,2024,paper,Why So Serious: Humor and its Association with Treatment Measurements Process and Outcome,Matan Kenigsbuch; Natalie Shapira,,,nlp4science2024.txt
+1,2024,paper,Learning the Bitter Lesson: Empirical Evidence from 20 Years of CVPR Proceedings,Mojtaba Yousefi; Jack Collins,,,nlp4science2024.txt
+1,2024,paper,Personalized-ABA: Personalized Treatment Plan Generation for Applied Behavior Analysis using Natural Language Processing,Aman Kumar; Mareiko Au; Raj Semlawat; Malavica Sridhar; Hitesh Gurnani,,,nlp4science2024.txt
+1,2024,paper,Exploring Scientific Hypothesis Generation with Mamba,Miaosen Chai; Emily Herron; Erick Cervantes; Tirthankar Ghosal,,,nlp4science2024.txt
+1,2024,paper,Benchmarking Automated Theorem Proving with Large Language Models,Vanessa Lama; Catherine Ma; Tirthankar Ghosal,,,nlp4science2024.txt
+1,2024,paper,The Grid: A semi-automated tool to support expert-driven modeling,Allegra A. Beal Cohen; Maria Alexeeva; Keith Alcock; Mihai Surdeanu,,,nlp4science2024.txt
+1,2024,paper,Categorical Syllogisms Revisited: A Review of the Logical Reasoning Abilities of LLMs for Analyzing Categorical Syllogisms,Shi Zong; Jimmy Lin,,,nlp4science2024.txt
+1,2024,paper,Individuation in Neural Models with and without Visual Grounding,Alexey Tikhonov; Lisa Bylinina; Ivan P. Yamshchikov,,,nlp4science2024.txt
+1,2024,paper,CogErgLLM: Exploring Large Language Model Systems Design Perspective Using Cognitive Ergonomics,Azmine Toushik Wasi; Mst Rafia Islam,,,nlp4science2024.txt
+1,2024,session,Talks and panels,,,,nlp4science2024.txt
+1,2024,invited,Teaching Causal Reasoning to Transformers,Amit Sharma,Talks and panels,,nlp4science2024.txt
+1,2024,invited,Invited talk,Rita Z. Goldstein,Talks and panels,,nlp4science2024.txt
+1,2024,invited,Invited talk,Roger Levy,Talks and panels,,nlp4science2024.txt
+1,2024,invited,Invited talk,Hadas Raviv,Talks and panels,,nlp4science2024.txt
+1,2024,invited,Invited talk,Nitay Calderon,Talks and panels,,nlp4science2024.txt
+1,2024,session,Organizers,,,,nlp4science2024.txt
+1,2024,talk,Organizing committee,Lotem Peled-Cohen (organizer); Nitay Calderon (organizer); Shir Lissak (organizer); Roi Reichart (organizer),Organizers,,nlp4science2024.txt

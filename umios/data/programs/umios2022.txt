@@ -1,0 +1,20 @@
+# UM-IoS 2022, held with EMNLP 2022
+# source: https://aclanthology.org/volumes/2022.umios-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Named Entity Recognition as Structured Span Prediction | Urchade Zaratiana {Urchade Zaratiana Dblpdaexcaci}; Nadi Tomeh {Nadi Tomeh Dblpjcxbbecf}; Pierre Holat {Pierre Holat Dblpbgaxfjfj}; Thierry Charnois {Thierry Charnois Dblpcjxcggf}
+Global Span Selection for Named Entity Recognition | Urchade Zaratiana {Urchade Zaratiana Dblpdaexcaci}; Niama Elkhbir {Niama Elkhbir Dblpddcxahdh}; Pierre Holat {Pierre Holat Dblpbgaxfjfj}; Nadi Tomeh {Nadi Tomeh Dblpjcxbbecf}; Thierry Charnois {Thierry Charnois Dblpcjxcggf}
+Visual Grounding of Inter-lingual Word-Embeddings | Wafaa Mohammed {Wafaa Mohammed Dblpdcgxagea}; Hassan Shahmohammadi {Hassan Shahmohammadi Dblpcigxhagd}; Hendrik P. A. Lensch {Hendrik P. A. Lensch Dblpjjxgffc}; R. Harald Baayen {R. Harald Baayen Dblpgexdbj}
+A Subspace-Based Analysis of Structured and Unstructured Representations in Image-Text Retrieval | Erica K. Shimomoto {Erica K. Shimomoto Dblpcccxdbec}; Edison Marrese-Taylor {Edison Marrese-Taylor Dblpbdhxgijj}; Hiroya Takamura {Hiroya Takamura Dblphfxdgbc}; Ichiro Kobayashi {Ichiro Kobayashi Dblpdixcehjyb}; Yusuke Miyao {Yusuke Miyao Dblpdexegh}
+Discourse Relation Embeddings: Representing the Relations between Discourse Segments in Social Media | Youngseo Son {Youngseo Son Dblpcadxjgef}; Vasudha Varadarajan {Vasudha Varadarajan Dblpcfjxagfg}; H. Andrew Schwartz {H. Andrew Schwartz Dblpegxdeda}
+Understanding Cross-modal Interactions in V&L Models that Generate Scene Descriptions | Michele Cafagna {Michele Cafagna Dblpcfcxajee}; Kees van Deemter {Kees van Deemter Dblpdaxeegf}; Albert Gatt {Albert Gatt Dblpdixddja}
+DeepParliament: A Legal domain Benchmark & Dataset for Parliament Bills Prediction | Ankit Pal {Ankit Pal Dblpcgbxjigb}
+Punctuation and case restoration in code mixed Indian languages | Subhashree Tripathy; Ashis Samal
+Probing Script Knowledge from Pre-Trained Models | Zijia Jin {Zijia Jin Dblpdafxgghh}; Xingyu Zhang {Xingyu Zhang Dblpdfxifej}; Mo Yu {Mo Yu Dblpdcxheef}; Lifu Huang {Lifu Huang Dblpbchxaahc}
+@session Talks and panels |
+@invited Learning Grounded Task Structures from Language and Vision | Joyce Chai {Joyce Chai Dblpcxjoyceychai}
+@invited Scaling Up Probabilistic Grammar Induction with Tensor Decomposition | Kewei Tu {Kewei Tu Dblpccxjbi}
+@invited Towards a More General AI: From Big Data to Big Task from the Perspective of Multimodal Joint Parsing | Song-Chun Zhu {Song-Chun Zhu Dblpbaxbadbd}
+@invited Learning a Grammar Inducer from Videos | Songyang Zhang
+@invited Constraint Mining and Constrained Decoding in NLP | Kai-Wei Chang {Kai-Wei Chang Dblpbixceciyb}
+@session Organizers |
+@talk Organizing committee | Wenjuan Han {Wenjuan Han Dblpbiixjahb} [organizer]; Zilong Zheng {Zilong Zheng Dblpcbixfcde} [organizer]; Zhouhan Lin {Zhouhan Lin Dblpbcbxhjbj} [organizer]; Lifeng Jin {Lifeng Jin Dblpggxhgah} [organizer]; Yikang Shen {Yikang Shen Dblpbfcxiccg} [organizer]; Yoon Kim {Yoon Kim Dblpahxbfab} [organizer]; Kewei Tu {Kewei Tu Dblpccxjbi} [organizer]

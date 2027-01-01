@@ -1,0 +1,19 @@
+# EMNLP 1996
+# source: https://aclanthology.org/events/emnlp-1996/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2027-01-01)
+# the ids of the authors: https://dblp.org/db/conf/emnlp/ (dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+# front matter, left out: Front Matter
+A Geometric Approach to Mapping Bitext Correspondence | I. Dan Melamed {I. Dan Melamed Dblpbgxdf}
+Parsing Chinese With an Almost-Context-Free Grammar | Xuanyin Xia {Xuanyin Xia Dblpgbxgdce}; Dekai Wu {Dekai Wu Dblpgixdeif}
+Unsupervised Learning of Syntactic Knowledge: Methods and Measures | R. Basili {Roberto Basili Dblphjxcaaa}; A. Marziali {A. Marziali Dblpghxeijh}; M.T. Pazienza {M.T. Pazienza Dblpjixcahg}; P. Velardi {P. Velardi Dblpbcxciah}
+Modeling Conversational Speech for Speech Recognition | Marie Meteer {Marie Meteer Dblpejxdbae}; Rukmini Iyer {Rukmini Iyer Dblpfaxdccj}
+Automatic Extraction of New Words from Japanese Texts using Generalized Forward-Backward Search | Masaaki Nagata {Masaaki Nagata Dblpbgxdfca}
+Better Language Models with Model Merging | Thorsten Brants {Thorsten Brants Dblpcjxbhgf}
+Combining Hand-crafted Rules and Unsupervised Learning in Constraint-based Morphological Disambiguation | Kemal Oflazer {Kemal Oflazer Dblpjfxbdee}; Gokhan Tur {Gokhan Tur Dblpcexeegj}
+Comparative Experiments on Disambiguating Word Senses: An Illustration of the Role of Bias in Machine Learning | Raymond J. Mooney {Raymond Mooney Dblpmxraymondjmooney}
+Apportioning Development Effort in a Probabilistic LR Parsing System Through Evaluation | John Carroll {John Carroll Dblpcxjohnacarroll}; Ted Briscoe {Ted Briscoe Dblpagxgccc}
+The Measure of a Model | Rebecca Bruce {Rebecca Bruce Dblpccxdihc}; Janyce Wiebe {Janyce Wiebe Dblpbgxeaab}; Ted Pedersen {Ted Pedersen Dblphbxhja}
+Automating Feature Set Selection for Case-Based Learning of Linguistic Knowledge | Claire Cardie {Claire Cardie Dblpcxclairecardie}
+Figures of Merit for Best-First Probabilistic Chart Parsing | Sharon A. Caraballo {Sharon A. Caraballo Dblpicxghfh}; Eugene Charniak {Eugene Charniak Dblpcxecharniak}
+A Maximum Entropy Model for Part-Of-Speech Tagging | Adwait Ratnaparkhi {Adwait Ratnaparkhi Dblpcaxgfhh}
+Efficient Algorithms for Parsing the DOP Model | Joshua Goodman {Joshua Goodman Dblpgxjoshuagoodman}

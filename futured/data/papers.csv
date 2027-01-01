@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,BERTrend: Neural Topic Modeling for Emerging Trends Detection,Allaa Boutaleb; Jerome Picault; Guillaume Grosjean,,,futured2024.txt
+1,2024,paper,An Incremental Clustering Baseline for Event Detection on Twitter,Marjolaine Ray; Qi Wang; Frédérique Mélanie-Becquet; Thierry Poibeau; Béatrice Mazoyer,,,futured2024.txt
+1,2024,paper,DEGREEˆ2: Efficient Extraction of Multiple Events Using Language Models,Philip Blair; Kfir Bar,,,futured2024.txt
+1,2024,paper,"MUMOSA, Interactive Dashboard for MUlti-MOdal Situation Awareness",Stephanie M. Lukin; Shawn Bowser; Reece Suchocki; Douglas Summers-Stay; Francis Ferraro; Cynthia Matuszek; Clare Voss,,,futured2024.txt
+1,2024,paper,Reasoning and Tools for Human-Level Forecasting,Elvis Hsieh; Preston Fu; Jonathan Chen,,,futured2024.txt
+1,2024,paper,A Comprehensive Survey on Document-Level Information Extraction,Hanwen Zheng; Sijia Wang; Lifu Huang,,,futured2024.txt
+1,2024,paper,Generative Approaches to Event Extraction: Survey and Outlook,Étienne Simon; Helene Olsen; Huiling You; Samia Touileb; Lilja Øvrelid; Erik Velldal,,,futured2024.txt
+1,2024,session,Talks and panels,,,,futured2024.txt
+1,2024,invited,Event Detection: Something Olde and Something New,Heng Ji,Talks and panels,,futured2024.txt
+1,2024,invited,"Detecting pivotal shifts during complex wildfires: hazards, incident response, community impacts and community response",Lise St. Denis,Talks and panels,,futured2024.txt
+1,2024,session,Organizers,,,,futured2024.txt
+1,2024,talk,Organizing committee,Joel Tetreault (organizer); Thien Huu Nguyen (organizer); Hemank Lamba (organizer); Amanda Hughes (organizer),Organizers,,futured2024.txt

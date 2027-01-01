@@ -1,0 +1,43 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adam-lopez-dblpgfxfche, dblp: "65/5274"}
+  - {id: name:anastassia-loukina-dblpjaxjcdh, dblp: "90/9237"}
+  - {id: name:andrew-caines-dblpbcgxihdc, dblp: "126/8732"}
+  - {id: name:antonios-anastasopoulos-dblpbeixjehj, dblp: "148/9479"}
+  - {id: name:aoife-cahill-dblpadxedec, dblp: "03/4342"}
+  - {id: name:arndt-riester-dblphixbhia, dblp: "78/1780"}
+  - {id: name:david-chiang-dblpijxcddyb, dblp: "89/233-1"}
+  - {id: name:dirk-hovy-dblpicxibfj, dblp: "82/8159"}
+  - {id: name:evgeny-stepanov-dblpfjxihfi, dblp: "59/8758"}
+  - {id: name:florian-laws-dblphdxibfg, dblp: "73/8156"}
+  - {id: name:giuseppe-riccardi-dblpchxbdbd, dblp: "27/1313"}
+  - {id: name:glorianna-jagfeld-dblpbgfxahhg, dblp: "165/0776"}
+  - {id: name:hussein-ghaly-dblpcafxjaib, dblp: "205/9081"}
+  - {id: name:laurent-besacier-dblpghxdiib, dblp: "67/3881"}
+  - {id: name:michael-mandel-dblpigxdije, dblp: "86/3894"}
+  - {id: name:michael-mccarthy-dblpbffxijca, dblp: "155/8920"}
+  - {id: name:michael-melese-dblpbiexigfj, dblp: "184/8659"}
+  - {id: name:million-meshesha-dblpifxdcec, dblp: "85/3242"}
+  - {id: name:morena-danieli-dblpcdxciff, dblp: "23/2855"}
+  - {id: name:moritz-stiefel-dblpcafxjbbb, dblp: "205/9111"}
+  - {id: name:ngoc-thang-vu-dblpbaxjcdb, dblp: "10/9231"}
+  - {id: name:nicholas-ruiz-dblpbecxighj, dblp: "142/8679"}
+  - {id: name:nitin-madnani-dblphcxfige, dblp: "72/5864"}
+  - {id: name:ole-winther-dblpdgxbfgi, dblp: "36/1568"}
+  - {id: name:paula-buttery-dblpefxibfg, dblp: "45/8156"}
+  - {id: name:rasmus-berg-palm-dblpcadxidhg, dblp: "203/8376"}
+  - {id: name:sabrina-stehwien-dblpbjexbbid, dblp: "194/1183"}
+  - {id: name:sameer-bansal-dblpbigxiagj, dblp: "186/8069"}
+  - {id: name:shammur-absar-chowdhury-dblpbeaxchbi, dblp: "140/2718"}
+  - {id: name:sharon-goldwater-dblphfxfhjj, dblp: "75/5799"}
+  - {id: name:srinivas-bangalore-dblpjexdfga, dblp: "94/3560"}

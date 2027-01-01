@@ -1,0 +1,38 @@
+# EMNLP 2000
+# source: https://aclanthology.org/events/emnlp-2000/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2027-01-01)
+# the ids of the authors: https://dblp.org/db/conf/emnlp/ (dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+# front matter, left out: Front Matter
+# front matter, left out: Author Index
+# programme: https://www.cs.jhu.edu/~yarowsky/acl2000/sigdat/finalprogram.html (read 2027-01-01)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 0 papers of the proceedings placed in their sessions, 2 talks only in the programme, 27 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+Pattern-Based Disambiguation for Natural Language Processing | Eric Brill {Eric Brill Dblpbixdghh}
+What’s Yours and What’s Mine: Determining Intellectual Attribution in Scientific Text | Simone Teufel {Simone Teufel Dblpgbxgece}; Marc Moens {Marc Moens Dblpcixbdcc}
+Japanese Dependency Structure Analysis Based on Support Vector Machines | Taku Kudo {Taku Kudo Dblphaxfgic}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+Coaxing Confidences from an Old Freind: Probabilistic Classifications from Transformation Rule Lists | Radu Florian {Radu Florian Dblpjbxggd}; John C. Henderson {John C. Henderson Dblpjfxccdf}; Grace Ngai {Grace Ngai Dblpaaxbiid}
+Topic Analysis Using a Finite Mixture Model | Hang Li {Hang Li Dblpidxffgaybb}; Kenji Yamanishi {Kenji Yamanishi Dblpiixfehj}
+Sample Selection for Statistical Grammar Induction | Rebecca Hwa {Rebecca Hwa Dblpcjxdcah}
+A Uniform Method of Grammar Extraction and Its Applications | Fei Xia {Fei Xia Dblphjxbaibye}; Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}; Aravind Joshi {Aravind Joshi Dblpjxaravindkjoshi}
+Enriching the Knowledge Sources Used in a Maximum Entropy Part-of-Speech Tagger | Kristina Toutanova {Kristina Toutanova Dblpcfxbfca}; Christopher D. Manning {Christopher D. Manning Dblpmxchristopherdmanning}
+Error-driven HMM-based Chunk Tagger with Context-dependent Lexicon | GuoDong Zhou {Guodong Zhou Dblpecxggcayb}; Jian Su {Jian Su Dblpjbxbdiiyc}
+Nonlocal Language Modeling based on Context Co-occurrence Vectors | Sadao Kurohashi {Sadao Kurohashi Dblpecxcbej}; Manabu Ori {Manabu Ori Dblpcbdxejce}
+Detection of Language (Model) Errors | K.Y. Hung {K.Y. Hung Dblpjdxcgdb}; R.W.P. Luk {R.W.P. Luk Dblplxrobertwingpongluk}; D. Yeung {D. Yeung Dblpdgxijg}; K.F.L. Chung {K.F.L. Chung Dblpcxkflchung}; W. Shu {W. Shu Dblpfcxfbbf}
+Cross-lingual Information Retrieval Using Hidden Markov Models | Jinxi Xu {Jinxi Xu Dblpghxbhga}; Ralph Weischedel {Ralph Weischedel Dblpbfxehbe}
+Query Translation in Chinese-English Cross-Language Information Retrieval | Yibo Zhang {Yibo Zhang Dblpjfxcebj}; Le Sun {Le Sun Dblphixfijhyb}; Lin Du {Lin Du Dblpdjxfeii}; Yufang Sun {Yufang Sun Dblpeaxfghayb}
+Word Alignment of English-Chinese Bilingual Corpus Based on Chucks | Le Sun {Le Sun Dblphixfijhyb}; Youbing Jin {Youbing Jin Dblpbbgxaaea}; Lin Du {Lin Du Dblpdjxfeii}; Yufang Sun {Yufang Sun Dblpeaxfghayb}
+Empirical Term Weighting and Expansion Frequency | Kyoji Umemura {Kyoji Umemura Dblphaxeaai}; Kenneth W. Church {Kenneth Church Dblpcxkennethwardchurch}
+A Machine Learning Approach to Answering Questions for Reading Comprehension Tests | Hwee Tou Ng {Hwee Tou Ng Dblpjhxdadh}; Leong Hwee Teo {Leong Hwee Teo Dblphcxfdjf}; Jennifer Lai Pheng Kwan {Jennifer Lai Pheng Kwan Dblpaixgbeg}
+Automated Construction of Database Interfaces: Intergrating Statistical and Relational Learning for Semantic Parsing | Lappoon R. Tang {Lappoon R. Tang Dblpbaxgbhc}; Raymond J. Mooney {Raymond Mooney Dblpmxraymondjmooney}
+Automatic WordNet Mapping Using Word Sense Disambiguation | Daniel M. Bikel {Daniel M. Bikel Dblpbcaxhefa}
+A Real-time Integration Of Concept-based Search and Summarization of Chinese Websites | Joe F. Zhou {Joe F. Zhou Dblpjgxebdj}; Weiquan Liu {Weiquan Liu Dblpadxbbii}
+A Statistical Model for Parsing and Word-Sense Disambiguation | Daniel M. Bikel {Daniel M. Bikel Dblpbcaxhefa}
+Reducing Parsing Complexity by Intra-Sentence Segmentation based on Maximum Entropy Model | Sung Dong Kim {Sung Dong Kim Dblpgbxfbcc}; Byoung-Tak Zhang {Byoung-Tak Zhang Dblpajxfgic}; Yung Taek Kim {Yung Taek Kim Dblpcbdxeggf}
+An Empirical Study of the Domain Dependence of Supervised Word Disambiguation Systems | Gerard Escudero {Gerard Escudero Dblpehxddca}; Lluis Marquez {Lluís Màrquez Dblpgcxd}; German Rigau {German Rigau Dblpggxbefg}
+Combining Lexical and Formatting Cues for Named Entity Acquisition from the Web | Christian Jacquemin {Christian Jacquemin Dblphdxdgii}; Caroline Bush {Caroline Bush Dblpcbdxehie}
+A Query Tool for Syntactically Frame Acquisition | Laura Kallmeyer {Laura Kallmeyer Dblpcfxffgc}
+Statistical Filtering and Subcategorization Frame Acquisition | Anna Korhonen {Anna Korhonen Dblpbexgfdc}; Genevieve Gorrell {Genevieve Gorrell Dblpabxejbj}; Diana McCarthy {Diana McCarthy Dblpejxbbce}
+One Sense per Collocation and Genre/Topic Variations | David Martinez {David Martinez Dblpacxfhhdyb}; Eneko Agirre {Eneko Agirre Dblpaxenekoagirre}
+Using Semantically Motivated Estimates to Help Subcategorization Acquisition | Anna Korhonen {Anna Korhonen Dblpbexgfdc}
+@session Invited Talks | 
+@invited What's in Store for Question Answering? Prognostications Based on Corpus Analysis of Several Hundred Million Questions | John B. Lowe {John B. Lowe Dblpedxfhha}
+@invited Invited talk | Soumen Chakrabarti {Soumen Chakrabarti Dblpcxschakrabarti}

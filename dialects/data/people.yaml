@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrew-finch-dblpacxcdfe, dblp: "02/2354"}
+  - {id: name:carolyn-p-rose-dblprxcarolynpensteinrose, dblp: "r/CarolynPensteinRose"}
+  - {id: name:david-adamson-dblpcgxbbefj, dblp: "26/11459"}
+  - {id: name:dietmar-schabus-dblpejxhhca, dblp: "49/7720"}
+  - {id: name:egon-w-stemle-dblpiexcgb, dblp: "84/261"}
+  - {id: name:eiichiro-sumita-dblpjfxfegf, dblp: "95/5465"}
+  - {id: name:friedrich-neubarth-dblpgbxeeca, dblp: "61/4420"}
+  - {id: name:harald-trost-dblpacxgdcg, dblp: "02/6326"}
+  - {id: name:inaki-alegria-dblphhxcfbd, dblp: "77/2513"}
+  - {id: name:izaskun-etxeberria-dblpgfxidee, dblp: "65/8344"}
+  - {id: name:jeremy-jancsary-dblpbcxfeeh, dblp: "12/5447"}
+  - {id: name:mans-hulden-dblpgjxbgcf, dblp: "69/1625"}
+  - {id: name:marian-trnka-dblpcdxeide, dblp: "23/4834"}
+  - {id: name:michael-paul-dblpjexcfag, dblp: "94/2506"}
+  - {id: name:michael-pucher-dblpgbxecda, dblp: "61/4230"}
+  - {id: name:milan-rusko-dblpihxcajj, dblp: "87/2099"}
+  - {id: name:milos-cernak-dblpgaxcdhi, dblp: "60/2378"}
+  - {id: name:montse-maritxalar-dblpchxgjhj, dblp: "27/6979"}
+  - {id: name:nadja-kerschhofer-puhalo-dblpbcexjbch, dblp: "124/9127"}
+  - {id: name:nizar-habash-dblpdexbjji, dblp: "34/1998"}
+  - {id: name:palmira-marrafa-dblpcaxgiah, dblp: "20/6807"}
+  - {id: name:paul-r-dixon-dblphixegjj, dblp: "78/4699"}
+  - {id: name:philip-gianfortoni-dblpiaxddgd, dblp: "80/3363"}
+  - {id: name:raquel-amaro-dblpbdxdgfh, dblp: "13/3657"}
+  - {id: name:sakhia-darjaa-dblpdcxfhhh, dblp: "32/5777"}
+  - {id: name:sara-mendes-dblpadxfjcb, dblp: "03/5921"}
+  - {id: name:stefan-benus-dblpdbxcbcg, dblp: "31/2126"}
+  - {id: name:wael-salloum-dblpbchxacbg, dblp: "127/0216"}
+  - {id: name:yves-scherrer-dblpgfxgghb, dblp: "65/6671"}

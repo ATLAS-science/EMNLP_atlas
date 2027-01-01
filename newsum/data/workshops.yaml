@@ -1,0 +1,17 @@
+# All NewSum workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2017, dates: "September 7-11, 2017", place: "Copenhagen, Denmark", web: "https://aclanthology.org/volumes/W17-45/", program: "newsum2017.txt", checked: true, host: emnlp}
+- {n: 2, year: 2019, dates: "November 3-7, 2019", place: "Hong Kong", web: "https://aclanthology.org/volumes/D19-54/", program: "newsum2019.txt", checked: true, host: emnlp}
+- {n: 3, year: 2021, dates: "November 7-11, 2021", place: "Punta Cana, Dominican Republic", web: "https://aclanthology.org/volumes/2021.newsum-1/", program: "newsum2021.txt", checked: true, host: emnlp}
+- {n: 4, year: 2023, dates: "December 6-10, 2023", place: "Singapore", web: "https://aclanthology.org/volumes/2023.newsum-1/", program: "newsum2023.txt", checked: true, host: emnlp}
+- {n: 5, year: 2025, dates: "November 4-9, 2025", place: "Suzhou, China", web: "https://aclanthology.org/volumes/2025.newsum-main/", program: "newsum2025.txt", checked: true, host: emnlp}

@@ -1,0 +1,29 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Demographic Pluralism: Inference-Time Modeling of Pluralistic Human Preference Distributions,Meng-Chen Wu; Qipin Chen; Ansh Jain; Tess Wood; Zhe Du; Si-Chi Chin,,,pandora2026.txt
+1,2026,paper,The Grue Divide: When Cognitive Accuracy Doesn’t Predict Affective Alignment,Kai Park,,,pandora2026.txt
+1,2026,paper,"What is ""Cultural Representation” in AI Benchmarks? A Multidimensional Evaluation Framework",Carolin Holtermann; Josefine Birkmann; Anne Lauscher,,,pandora2026.txt
+1,2026,paper,Metric-Dependent Annotation Saturation for Learning from Label Distributions,Guneet Kohli,,,pandora2026.txt
+1,2026,paper,Pluralistic Annotation of Cultural Weaponization on Wikipedia: A Multi-Annotator Case Study across Ukraine and Armenia,Camil Hamdane; Hanna Perekhoda; Emanuela Boros; Stefanie Prezioso; Hamest Tamrazyan,,,pandora2026.txt
+1,2026,paper,Population-Grounded Evaluation of Multilingual LLM Alignment with European Societal Values,David Solans Noguero; Jordi Luque; Aleix Sant,,,pandora2026.txt
+1,2026,paper,When Context Sensitivity Isn’t Enough: An Argument Against Likelihood-Based Probes for Evaluating LLM-Simulated Students,Pagnarith Pit; Ekaterina Vylomova,,,pandora2026.txt
+1,2026,paper,Better Reward Models Are Not Always Less Biased: Social Alignment Beyond Standard Reward Benchmarks,Gayane Ghazaryan; Esra Dönmez,,,pandora2026.txt
+1,2026,paper,Alignment Sharpens Elicited Label Distributions under Logit and Sampled Elicitation,Christy Jacob Tharakan; Kohsheen Tiku,,,pandora2026.txt
+1,2026,paper,Which Objectives Need a Dial? Predicting Objective Conflict and Covering Trade-offs in Steerable Pluralistic Alignment,David Tsoi; Esra Dönmez,,,pandora2026.txt
+1,2026,paper,LatAm-RT:Toward Culturally Adaptive Red Teaming for AI Safety in Latin America,Roxana R. Romero; Minwoo Kim,,,pandora2026.txt
+1,2026,paper,PersonaWeaver: Controllable Diversity Beyond Conventional Archetypes in Procedural Character Generation,Maan Qraitem; Kate Saenko; Bryan A. Plummer,,,pandora2026.txt
+1,2026,paper,"Explain Less, Understand More: Data-Efficient Personalization of Reader-Dependent Jargons",Bohao Wu; Qingyun Wang; Yue Guo,,,pandora2026.txt
+1,2026,paper,Evaluating with Disagreement: Metrics for Soft and Perspectivist Evaluation of Categorical and Ordinal Judgments,Giulia Rizzi; Silvia Casola; Elisabetta Fersini; Elisa Leonardelli; Barbara Plank; Massimo Poesio,,,pandora2026.txt
+1,2026,paper,Understanding Cultural Alignment in Multilingual LLMs via Natural Debate Statements,Vlad Andrei Negru; Camelia Lemnaru; Mihai Surdeanu; Rodica Potolea,,,pandora2026.txt
+1,2026,paper,Whose Toxicity? Persona Conditioning and Model–Annotator Label Agreement by Gender in Indonesian Toxicity Classification,Salsabila Zahirah Pranida; Antonia Karamolegkou; Andrea Morales-Garzón; Daniel Hershcovich,,,pandora2026.txt
+1,2026,paper,Persona Prompting in Multimodal Urban Perception: Descriptive Convergence and Interpretive Variation,Neemias B da Silva; Matt Ratto; Myriam Delgado; Rodrigo Minetto; Daniel Silver; Thiago H. Silva,,,pandora2026.txt
+1,2026,paper,Toward a Culture Map of Chatbots: Evaluating LLM Understanding of Cross-Cultural Workplace Norms,Thomas Dubedout; Carlo Alberto Bono; Francesco Pierri; Anna Bernasconi,,,pandora2026.txt
+1,2026,paper,Cultural Divergence Preservation: Diagnosing Flattening and Caricature in LLM-Simulated Survey Populations,Yeeun Chae; Yewon Choi; Seunghyun Lee; Il Im,,,pandora2026.txt
+1,2026,paper,BELIEFSIM: Towards Belief-Driven Simulation of Demographic Misinformation Susceptibility,Angana Borah; Zohaib Khan; Rada Mihalcea; Veronica Perez-Rosas,,,pandora2026.txt
+1,2026,paper,Evaluating Cultural Awareness of LLMs for Haitian Creole,Christelle Clervilsson; Yanzhu Guo,,,pandora2026.txt
+1,2026,paper,Plausible but Wrong: A Statistical Evaluation of GPT Models on High-Stakes Migration Statistics,Hector M. Ramírez Contreras; Ravinithesh Annapureddy; Daniel Gatica-Perez,,,pandora2026.txt
+1,2026,session,Talks and panels,,,,pandora2026.txt
+1,2026,invited,Invited talk,Vinodkumar Prabhakaran,Talks and panels,,pandora2026.txt
+1,2026,invited,A Psychological Perspective on Pluralistic AI Alignment,Xuechunzi Bai,Talks and panels,,pandora2026.txt
+1,2026,invited,To Personalize or not to Personalize? That is the Question,Vered Shwartz,Talks and panels,,pandora2026.txt
+1,2026,session,Organizers,,,,pandora2026.txt
+1,2026,talk,Organizing committee,Shanshan Xu (organizer); Santosh T.Y.S.S. (organizer); Kemal Kurniawan (organizer); Siyao Peng (organizer); Sarenne Wallbridge (organizer); Fajri Koto (organizer); Nouha Dziri (organizer); Barbara Plank (organizer),Organizers,,pandora2026.txt

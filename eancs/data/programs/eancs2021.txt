@@ -1,0 +1,8 @@
+# EANCS 2021, held with EMNLP 2021
+# source: https://aclanthology.org/volumes/2021.eancs-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Counterfactual Matters: Intrinsic Probing For Dialogue State Tracking | Yi Huang {Yi Huang Dblpbfxgaeaybh}; Junlan Feng {Junlan Feng Dblpdgxdjei}; Xiaoting Wu {Xiaoting Wu Dblpbicxcijb}; Xiaoyu Du {Xiaoyu Du Dblpbefxeccg}
+GCDF1: A Goal- and Context- Driven F-Score for Evaluating User Models | Alexandru Coca {Alexandru Coca Dblpchaxddcj}; Bo-Hsiang Tseng {Bo-Hsiang Tseng Dblpbgexfiac}; Bill Byrne {Bill Byrne Dblpbxwilliamjbyrne}
+A Comprehensive Assessment of Dialog Evaluation Metrics | Yi-Ting Yeh {Yi-Ting Yeh Dblpahxcgfj}; Maxine Eskenazi {Maxine Eskenazi Dblpiixcaab}; Shikib Mehri {Shikib Mehri Dblpcbcxaagj}
+@session Organizers |
+@talk Organizing committee | Wei Wei [organizer]; Bo Dai [organizer]; Tuo Zhao {Tuo Zhao Dblpicxbjj} [organizer]; Lihong Li [organizer]; Diyi Yang {Diyi Yang Dblphaxbbbef} [organizer]; Yun-Nung Chen {Yun-Nung Chen Dblpaexjihi} [organizer]; Y-Lan Boureau {Y-Lan Boureau Dblpgaxfgia} [organizer]; Asli Celikyilmaz {Asli Celikyilmaz Dblpbfxdhce} [organizer]; Alborz Geramifard {Alborz Geramifard Dblpdjxdcfa} [organizer]; Aman Ahuja {Aman Ahuja Dblpbjexeiai} [organizer]; Haoming Jiang {Haoming Jiang Dblpcdaxdgie} [organizer]

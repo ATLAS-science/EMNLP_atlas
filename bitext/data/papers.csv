@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,paper,Beyond Bitext: Five Open Problems in Machine Translation,Adam Lopez; Matt Post,,,bitext2013.txt
+1,2013,paper,Twenty Flavors of One Text,Daniel Zeman; Ondřej Bojar,,,bitext2013.txt
+1,2013,paper,What SMT Learns,Dekai Wu,,,bitext2013.txt
+1,2013,paper,Violation-Fixing Perceptron and Forced Decoding for Scalable MT Training,Heng Yu; Liang Huang; Haito Mi,,,bitext2013.txt
+1,2013,paper,Aligning Words in Bitexts using the Bilingual Web,Jim Chang; Joseph Chee Chang; Jian-cheng Wu; Jason S. Chang,,,bitext2013.txt
+1,2013,paper,The Pedantic Javadoc Corpus: Comments and Code as Bitext,Jim White,,,bitext2013.txt
+1,2013,paper,Bitexts as Semantic Mirrors,Jörg Tiedemann; Lonneke van der Plas; Begoña Villada Moirón,,,bitext2013.txt
+1,2013,paper,Using Parallel Corpora to Bootstrap Multilingual Semantic Parsers,Kilian Evang; Johan Bos,,,bitext2013.txt
+1,2013,paper,Bitext as Word Sense Annotation: Lessons from Evaluating Machine Translation on Lexical Semantics Tasks,Marine Carpuat,,,bitext2013.txt
+1,2013,paper,Beyond Parallel Data -- A Decipherment Approach to Machine Translation,Qing Dou; Kevin Knight,,,bitext2013.txt
+1,2013,paper,On Applying and Extending Bitext for Entity Translation,Seung-won Hwang,,,bitext2013.txt
+1,2013,paper,Lexicalized Reordering Model in Chart-based Machine Translation,ThuyLinh Nguyen,,,bitext2013.txt
+1,2013,paper,Discrete Log-Linear Autoencoders for Unsupervised Learning of Linguistic Structure,Waleed Ammar; Chris Dyer; Noah A. Smith,,,bitext2013.txt
+1,2013,session,Organizers,,,,bitext2013.txt
+1,2013,talk,Organizing committee,Chris Dyer (organizer); Noah A. Smith (organizer); Phil Blunsom (organizer),Organizers,,bitext2013.txt

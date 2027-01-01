@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,"Multi-modal, Multi-Speaker Dialogue Turns Modeling with Multi-modal LLMs",Lukas Hilgert; Jan Niehues,,,mintdialog2026.txt
+1,2026,paper,From Output Metrics to Cognitive Process: Disfluency and Lexical Entrainment for Evaluating Real-Time AI-Mediated Communication,Wanqing Psyche He; Susan Fussell,,,mintdialog2026.txt
+1,2026,paper,Cadence-Stratified Multimodal Perception for Real-Time Child–Robot Interaction,Marwan Mohammed; Javad Zarrin; Salma ElSayed; Vera Kempe,,,mintdialog2026.txt
+1,2026,paper,Multimodal Code-Mixed Hindi-English Dataset For Humor Recognition in Conversations,Abhishek Singh Bisht; Rakesh Kumar; Amrita Chaturvedi,,,mintdialog2026.txt
+1,2026,paper,Heads That Ask: Prosody of Questionhood in Whispering and Mutual (In)visibility of Speakers,Nasim Mahdinazhad Sardhaei; Marzena Zygis; Hamid Sharifzadeh,,,mintdialog2026.txt
+1,2026,paper,Exploring Multimodal Turn-Taking Cues in Face-to-Face Conversation using Voice Activity Projection,Willem Berner; Julio Cesar Cavalcanti; Kalle Åström; Gabriel Skantze,,,mintdialog2026.txt
+1,2026,paper,Automatic Annotation of Co-speech Gesture for Multimodal Communication Research – A Framework and a Case Study,Ilya Burenko; Peter Uhrig; Anna Wilson,,,mintdialog2026.txt
+1,2026,paper,"Same Motions, Different Winners: The Gesture-Generation Leaderboard and Its Human Agreement Are Configuration-Tunable",Deep Gandhi; Ali Asaria; Tony Salomone,,,mintdialog2026.txt
+1,2026,paper,Behavioral Alignment and the Engagement for Non-Speaking Participants in Online Meetings,Trung Duc Anh Dang; Zhiqing Peng; Patrizia Paggio,,,mintdialog2026.txt
+1,2026,paper,Including Non-Manual Markers in Studies of American Sign Language Dialogue,Jillian Stebbins; Amber Hamilton; Emily Nover; Stephanie Patterson; Allison Fitch; Patrick Boudreault; Raja Kushalnagar; Cecilia O Alm,,,mintdialog2026.txt
+1,2026,paper,Do Motion Tokenizers for Co-Speech Gesture Generation Encode Gesture Semantics?,Varsha Suresh; Divij Jain; Jia Liu; M. Hamza Mughal; Vera Demberg,,,mintdialog2026.txt
+1,2026,paper,Looking for Objects and Looking for Help: Robot Gaze Elicits Human Cooperation,Anna Manaseryan; Thi Lan Anh Bui; Casey Kennington,,,mintdialog2026.txt
+1,2026,paper,Speaker gaze and disfluencies during storytelling toward a robot or a human: The role of partner type and temperamental shyness,Nils Frederik Tolksdorf; Adriana Hanulíková,,,mintdialog2026.txt
+1,2026,paper,FriendBench: Benchmarking Dyadic Familiarity Inference in Humans and Multimodal Large Language Models,Jeffrey M. Girard; Jason Zheng; Jacqueline Romero Vertino; Antony D’Avirro; Benjamin Peloquin,,,mintdialog2026.txt
+1,2026,paper,MentaLED: A Multimodal Conversational Agent for Mental Health Support Using Linguistic and Paralinguistic Speech Cues,Changhyun Kim; Dahye Kim; Eunseon Seong; Harim Lee; Sangyool Lee; Dong-Kyu Chae,,,mintdialog2026.txt
+1,2026,paper,Annotating and Recognizing the Palm Up Open Hand Gesture in Dutch,Fenna Berger; Alan Cienki; Lucia Donatelli,,,mintdialog2026.txt
+1,2026,paper,The Hidden Cost of Personality: How Conditioning Methods Disrupt Gesture Generation in Small Language Models,Tova Radhe; Alessio Galatolo,,,mintdialog2026.txt
+1,2026,paper,Gaze as Evidence for Common Grounding: A Cross-Corpus Analysis of MapTask and MUNDEX,Nan Li; Albert Gatt; Massimo Poesio,,,mintdialog2026.txt
+1,2026,session,Talks and panels,,,,mintdialog2026.txt
+1,2026,invited,Invited talk,Vera Demberg,Talks and panels,,mintdialog2026.txt
+1,2026,invited,Invited talk,Judith Holler,Talks and panels,,mintdialog2026.txt
+1,2026,session,Organizers,,,,mintdialog2026.txt
+1,2026,talk,Organizing committee,Esam Ghaleb (organizer); Ece Takmaz (organizer); Diego Frassinelli (organizer); Bulat Khaertdinov (organizer); Raquel Fernández (organizer); Zerrin Yumak (organizer); Asli Ozyurek (organizer),Organizers,,mintdialog2026.txt

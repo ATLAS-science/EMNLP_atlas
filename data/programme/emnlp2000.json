@@ -1,0 +1,32 @@
+{
+ "year": 2000,
+ "source": "https://www.cs.jhu.edu/~yarowsky/acl2000/sigdat/finalprogram.html",
+ "read": "2027-01-01",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "What's in Store for Question Answering? Prognostications Based on Corpus Analysis of Several Hundred Million Questions",
+     "authors": [
+      "John B. Lowe {John B. Lowe Dblpedxfhha}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Invited talk",
+     "authors": [
+      "Soumen Chakrabarti {Soumen Chakrabarti Dblpcxschakrabarti}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcxschakrabarti": "c/SChakrabarti",
+  "Dblpedxfhha": "43/5770"
+ }
+}

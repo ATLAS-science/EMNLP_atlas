@@ -1,0 +1,43 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexander-loser-dblpdgxjhj, dblp: "36/979"}
+  - {id: name:allyson-ettinger-dblpbgfxahfi, dblp: "165/0758"}
+  - {id: name:ben-bonfil-dblpdhfxheib, dblp: "375/7481"}
+  - {id: name:ben-peters-dblpcafxcddi, dblp: "205/2338"}
+  - {id: name:cory-shain-dblpbjbxgafe, dblp: "191/6054"}
+  - {id: name:daniel-ferres-dblphjxfaij, dblp: "79/5089"}
+  - {id: name:david-king-dblphjxbiej, dblp: "79/1849"}
+  - {id: name:emily-bender-dblpffxfgdi, dblp: "55/5638"}
+  - {id: name:felix-a-gers-dblphjxcgah, dblp: "79/2607"}
+  - {id: name:hal-daume-iii-dblphhxcifg, dblp: "77/2856"}
+  - {id: name:horacio-saggion-dblpdgxcgii, dblp: "36/2688"}
+  - {id: name:ieva-staliunaite-dblpccixfgae, dblp: "228/5604"}
+  - {id: name:jinho-d-choi-dblpbhxibfg, dblp: "17/8156"}
+  - {id: name:jon-dehdari-dblphfxieca, dblp: "75/8420"}
+  - {id: name:josef-van-genabith-dblpicxdeeh, dblp: "82/3447"}
+  - {id: name:kyunghyun-cho-dblpebxjhdg, dblp: "41/9736"}
+  - {id: name:marie-catherine-de-marneffe-dblpdgxgfhi, dblp: "36/6578"}
+  - {id: name:micha-elsner-dblpfcxedba, dblp: "52/4310"}
+  - {id: name:michael-white-dblphgxghgdyb, dblp: "76/6763-1"}
+  - {id: name:radhika-mamidi-dblpbdexghhj, dblp: "134/6779"}
+  - {id: name:rudolf-schneider-dblpbhxgeagyb, dblp: "17/6406-1"}
+  - {id: name:sandeep-sricharan-mukku-dblpbiexcbif, dblp: "184/2185"}
+  - {id: name:sudha-rao-dblpbgfxahgj, dblp: "165/0769"}
+  - {id: name:timothy-baldwin-dblpgfxeigd, dblp: "65/4863"}
+  - {id: name:tobias-klatt-dblpcadxiddd, dblp: "203/8333"}
+  - {id: name:tom-oberhauser-dblpcadxidfd, dblp: "203/8353"}
+  - {id: name:tomasz-jurczyk-dblpgjxbabe, dblp: "69/1014"}
+  - {id: name:trevor-cohn-dblpggxegbd, dblp: "66/4613"}
+  - {id: name:willy-cheung-dblpgcxjgie, dblp: "62/9684"}
+  - {id: name:xavier-gomez-guinovart-dblpbbfxijab, dblp: "115/8901"}
+  - {id: name:yitong-li-dblpbchxacfcyc, dblp: "127/0252-2"}

@@ -1,0 +1,14 @@
+# DIALECTS 2011, held with EMNLP 2011
+# source: https://aclanthology.org/volumes/W11-26/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Dialect Translation: Integrating Bayesian Co-segmentation Models with Pivot-based SMT | Michael Paul {Michael Paul Dblpjexcfag}; Andrew Finch {Andrew Finch Dblpacxcdfe}; Paul R. Dixon {Paul R. Dixon Dblphixegjj}; Eiichiro Sumita {Eiichiro Sumita Dblpjfxfegf}
+Dialectal to Standard Arabic Paraphrasing to Improve Arabic-English Statistical Machine Translation | Wael Salloum {Wael Salloum Dblpbchxacbg}; Nizar Habash {Nizar Habash Dblpdexbjji}
+PaddyWaC: A Minimally-Supervised Web-Corpus of Hiberno-English | Brian Murphy; Egon W. Stemle {Egon W. Stemle Dblpiexcgb}
+Syntactic transformations for Swiss German dialects | Yves Scherrer {Yves Scherrer Dblpgfxgghb}
+Learning word-level dialectal variation as phonological replacement rules using a limited parallel corpus | Mans Hulden {Mans Hulden Dblpgjxbgcf}; Iñaki Alegria {Iñaki Alegria Dblphhxcfbd}; Izaskun Etxeberria {Izaskun Etxeberria Dblpgfxidee}; Montse Maritxalar {Montse Maritxalar Dblpchxgjhj}
+Modeling of Stylistic Variation in Social Media with Stretchy Patterns | Philip Gianfortoni {Philip Gianfortoni Dblpiaxddgd}; David Adamson {David Adamson Dblpcgxbbefj}; Carolyn P. Rosé {Carolyn P. Rosé Dblprxcarolynpensteinrose}
+Adapting Slovak ASR for native Germans speaking Slovak | Štefan Beňuš {Štefan Beňuš Dblpdbxcbcg}; Miloš Cerňak {Miloš Cerňak Dblpgaxcdhi}; Sakhia Darjaa {Sakhia Darjaa Dblpdcxfhhh}; Milan Rusko {Milan Rusko Dblpihxcajj}; Marián Trnka {Marián Trnka Dblpcdxeide}
+Phone set selection for HMM-based dialect speech synthesis | Michael Pucher {Michael Pucher Dblpgbxecda}; Nadja Kerschhofer-Puhalo {Nadja Kerschhofer-Puhalo Dblpbcexjbch}; Dietmar Schabus {Dietmar Schabus Dblpejxhhca}
+WordNet.PT global – Extending WordNet.PT to Portuguese varieties | Palmira Marrafa {Palmira Marrafa Dblpcaxgiah}; Raquel Amaro {Raquel Amaro Dblpbdxdgfh}; Sara Mendes {Sara Mendes Dblpadxfjcb}
+@session Organizers |
+@talk Organizing committee | Jeremy Jancsary {Jeremy Jancsary Dblpbcxfeeh} [organizer]; Friedrich Neubarth {Friedrich Neubarth Dblpgbxeeca} [organizer]; Harald Trost {Harald Trost Dblpacxgdcg} [organizer]

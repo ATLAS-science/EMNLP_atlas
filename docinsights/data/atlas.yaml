@@ -1,0 +1,23 @@
+# Settings of the DocInsights atlas. It has no repository of its own: it lives in
+# the folder docinsights/ of this conference atlas, and its page is docs/docinsights/
+# (build: ATLAS_SUB=docinsights). Made by tools/import_workshops.py.
+id: docinsights
+short: "DocInsights"
+name: "Workshop on Document Intelligence and Understanding"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/EMNLP_atlas
+site: https://atlas-science.github.io/EMNLP_atlas/docinsights/
+intro: >-
+  Every circle is a person who took part in DocInsights (Workshop on Document Intelligence and Understanding).
+  It is about programs that read whole documents with tables and pictures.
+  It was held together with EMNLP, the Conference on Empirical Methods in Natural Language Processing (2026), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and organizers come from the books of the workshop in the ACL Anthology, the open library of the study of
+  language with computers; dblp, the computer science bibliography, gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

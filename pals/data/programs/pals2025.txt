@@ -1,0 +1,10 @@
+# PALS 2025, held with EMNLP 2025
+# source: https://aclanthology.org/volumes/2025.pals-1/ (read 2027-01-01)
+# GAP: the page of the workshop names no papers.
+@session Talks and panels |
+@invited Rethinking Personalization and User Control in LLMs | Diyi Yang {Diyi Yang Dblphaxbbbef}
+@invited Personalising Language Models for the Most of the World: Lessons from Low-Resource Contexts | Vukosi Marivate {Vukosi Marivate Dblphdxbdad}
+@invited Tailoring LLMs for lesser-used language users: challenges and opportunities | Federico Gobbo {Federico Gobbo Dblpiaxfbea}
+@invited Invited talk | Hannah Rose Kirk {Hannah Rose Kirk Dblpciexjede}
+@session Organizers |
+@talk Organizing committee | Andrew Silva {Andrew Silva Dblpfixcjai} [organizer]; Katherine Metcalf {Katherine Metcalf Dblpbebxgeab} [organizer]; Lucie Charlotte Magister {Lucie Charlotte Magister Dblpcjixbadc} [organizer]; Clemencia Siro {Clemencia Siro Dblpciixbfgg} [organizer]; Maartje Ter Hoeve {Maartje Ter Hoeve Dblpccaxedgi} [organizer]
